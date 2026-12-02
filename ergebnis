@@ -1,15 +1,15 @@
 ==============================================================================
- ADVOCATUS-DIABOLI-AUDIT v27.0 (STAGE-3 IAS/CERN SEMINAR-PROOF EDITION): GESCHLOSSENES SO(10) x 2T ORBIFOLD-GESAMTMODELL
+ ADVOCATUS-DIABOLI-AUDIT v27.4 (IO, RFC-4180 CSV & CI-EXIT HARDENED EDITION): GESCHLOSSENES SO(10) x 2T ORBIFOLD-GESAMTMODELL
 ==============================================================================
 Topologische Torus-Basis (Z_D4=282.843): tau = 2.37590, L_T = 1.5605e-33 m, E_T = 1.2645e+17 GeV, v_H,geom = 246.97 GeV
 
 --- 1. PRÜFUNG: 24-ZELL-POLYCHOR & D4-WURZELGITTER ---
-[PASS] Polychor-Ecken, Kanten (96), Dreiecke (96) & Transitivität   | V=24, E=96, F=96, Transitivität=True
-[PASS] Exakte 24-Zell-Schalenverteilung (1-8-6-8-1)                 | Schalen = {0.0: 1, 1.0: 8, 2.0: 6, 3.0: 8, 4.0: 1}
+[PASS] Polychor-Ecken, Kanten (96), Dreiecke (96) & Transitivität      | V=24, E=96, F=96, Transitivität=True
+[PASS] Exakte 24-Zell-Schalenverteilung (1-8-6-8-1)                    | Schalen = {0.0: 1, 1.0: 8, 2.0: 6, 3.0: 8, 4.0: 1}
 
 --- 2. PRÜFUNG: 2-SCHLEIFEN-RGE-INTEGRATION (RK4 & SCHWELLEN) ---
-[PASS] 2-Loop RK4 Starke Kopplung alpha_s(M_Z)                      | alpha_s(M_Z) = 0.11795 vs. PDG = 0.1180
-[PASS] 2-Loop QCD Massenverstärkung bei m_b und 2 GeV               | eff_R(m_b) = 2.334, eff_R(2 GeV) = 2.728
+[PASS] 2-Loop RK4 Starke Kopplung alpha_s(M_Z)                         | alpha_s(M_Z) = 0.11795 vs. PDG = 0.1180
+[PASS] 2-Loop QCD Massenverstärkung bei m_b und 2 GeV                  | eff_R(m_b) = 2.334, eff_R(2 GeV) = 2.728
 
 --- 3. PRÜFUNG: VEREINHEITLICHTES SO(10) x 2T (16_i ~ 2'^(1) + 1^(4)) & PARAMETER-AUDIT ---
 [PASS] Gamma_24 ~= 2T Kovarianz, Hesse === 0 & SO(10)-Symmetrie (Y_10,126^T = Y) | T/S-Err=7.2e-16, Hesse=0.0e+00, SymErr=0.0e+00
@@ -22,66 +22,70 @@ Topologische Torus-Basis (Z_D4=282.843): tau = 2.37590, L_T = 1.5605e-33 m, E_T 
     14 Param. (+ Re(c126_P3) != Im(c126_S3))              | chi^2=   6.31 | Max-Pull= 1.42s (J_CKM  ) -> < 1.5s ERFÜLLT
     15 Param. (+ Re(c126_H1) != -Re(c126_S3))             | chi^2=   6.08 | Max-Pull= 1.43s (J_CKM  ) -> < 1.5s ERFÜLLT
     ---------------------------------------------------------------------------------------------------------
-[PASS] SO(10)x2T Quark-Sektor (6 Massen + CKM + J) mit 14 gemeinsamen Parametern | Max-Quark-Pull=1.42s | m_t=172.72, m_b=4.166, V_us=0.22498, J=3.29e-05
+    Kanonischer 14-DOF-Vektor (15p mit Im det===0) | chi^2=  6.13 | Max-Pull= 1.40s (|Im det|=2.8e-17) -> AKTIVER REFERENZVEKTOR
+[PASS] SO(10)x2T Quark-Sektor (6 Massen + CKM + J) mit 14 effektiven Parametern (15p, Im det=0) | Max-Quark-Pull=1.40s | m_t=172.83, m_b=4.169, V_us=0.22498, J=3.29e-05
 
 --- 4. PRÜFUNG: VEREINHEITLICHTER SO(10) x 2T LEPTON- & TYP-I+II-SEESAW-SEKTOR ---
-[PASS] SO(10)-Seesaw (126_bar_H: Delta_L + Delta_R) & Splittings < 1.5s | m_nu=(2.28,8.93,50.23) meV (Sum=61.45 meV)
-[PASS] SO(10)x2T Leptonmassen, PMNS & eta_B (< 1.5s, Minimum N_min = 13 Param.) | Max-Pull=1.42s, chi^2_19=6.31 | s12^2=0.3087, s23^2=0.5195, s13^2=0.02272, eta_B=5.97e-10
+[PASS] SO(10)-Seesaw (126_bar_H: Delta_L + Delta_R) & Splittings < 1.5s | m_nu=(2.45,8.96,50.25) meV (Sum=61.66 meV)
+[PASS] SO(10)x2T Leptonmassen, PMNS & eta_B (< 1.5s, Arbeitsansatz N_work = 13 aus 11p..15p) | Max-Pull=1.40s, chi^2_19=6.13 | s12^2=0.3060, s23^2=0.5181, s13^2=0.02265, eta_B=6.06e-10
 
 --- 5. PRÜFUNG: ELEKTROSCHWACHE PRÄZISIONSTESTS (S, T & LHC) ---
-[PASS] Peskin-Takeuchi-Parameter (|S| < 0.05, |T| < 0.09)           | S = 4.86e-30, T = 2.36e-29 (vollständig entkoppelt)
+[PASS] Peskin-Takeuchi-Parameter (|S| < 0.05, |T| < 0.09)              | S = 4.86e-30, T = 2.36e-29 (vollständig entkoppelt)
 
 --- 6. PRÜFUNG: 2-LOOP SU(3)'_C-CONFINEMENT, n'_1 & B-L-ERHALTUNG ---
-[PASS] Äquivalenzprinzip (2n=C(4,2)=6, MICROSCOPE < 1e-15)          | Delta_R = 6.66e-16, eps_0=exp(-2*pi*tau)=3.29e-07, eta_WEP = 0
-[PASS] Omega_DM / Omega_b aus 2-Loop SU(3)'_C-RGE (ohne {1,5,10,20}) | 2-Loop SU(3)' RGE -> 5.4110 vs. Planck = 5.32 (1.82 sigma)
+[PASS] Äquivalenzprinzip (2n=C(4,2)=6, MICROSCOPE < 1e-15)             | Delta_R = 6.66e-16, eps_0=exp(-2*pi*tau)=3.29e-07, eta_WEP = 0
+[PASS] Omega_DM / Omega_b aus 2-Loop SU(3)'_C-RGE (ohne {1,5,10,20})   | 2-Loop SU(3)' RGE -> 5.4110 vs. Planck = 5.32 (1.82 sigma)
 [PASS] QED-Isospin-Invertierung & Sphaleron-Gleichgewicht (v'_H,1 > T'_QCD) | m'_n,1=634.1 MeV (RGE), v'_H,1=3.13 GeV > T'_QCD=105.7 MeV, dm=+5.79 MeV
 
 --- 7. PRÜFUNG: NEUTRALER YUKAWA-SIDM-MEDIATOR (SPIN 0/1, Q'_em=0) ---
-[PASS] Neutraler Yukawa-Mediator (Q'_em=0): Zwerggalaxien [0.5, 3.0] | m(V'_{B-L,1}/phi'_1)=1.338 MeV -> eff(10)=2.32, eff(30)=2.317 cm^2/g
-[PASS] Galaxienhaufen-Lensing-Limit (< 0.1 cm^2/g bei 3000 km/s)    | eff(3000 km/s) = 0.0202 cm^2/g < 0.10 (Abfall um Faktor 115)
+[PASS] Neutraler Yukawa-Mediator (Q'_em=0): Zwerggalaxien [0.5, 3.0]   | m(V'_{B-L,1}/phi'_1)=1.338 MeV -> eff(10)=2.32, eff(30)=2.317 cm^2/g
+[PASS] Galaxienhaufen-Lensing-Limit (< 0.1 cm^2/g bei 3000 km/s)       | eff(3000 km/s) = 0.0202 cm^2/g < 0.10 (Abfall um Faktor 115)
 
 --- 8. PRÜFUNG: VEV v'_H,1 & B-L-BAUMZERFALL V'_{B-L,1} -> nu' nubar' ---
 [PASS] B-L-Baumzerfall V'_{B-L,1}/gamma'_1 -> nu'nubar' & p'_1 -> n'_1 << 1 s | tau(V'_BL)=6.75e-14 s, tau(g')=1.09e-04 s, tau(p'->n')=3.59e-08 s
-[PASS] Volles 3-Gen. Delta N_eff (g*=5.25 + e'gamma'-Entropie) < 0.30 | xi_T=0.1013, Delta N_eff = +0.00486 (Planck-Limit < 0.30)
+[PASS] Volles 3-Gen. Delta N_eff (g*=5.25 + e'gamma'-Entropie) < 0.30  | xi_T=0.1013, Delta N_eff = +0.00486 (Planck-Limit < 0.30)
 
 --- 9. PRÜFUNG: KÜHLUNGSSPERRE FÜR NEUTRALE n'_1 IN HALOS & HAUFEN ---
-[PASS] Halo-Kühlungssperre (Q'=0, keine Atome -> PBHs nur primordial) | E_cm=15.87 keV << m_pi'=91521 keV
-[PASS] Subluminale Gruppengeschwindigkeit & v_g * v_p = c^2         | Rel. Fehler = 2.2e-16
+[PASS] Halo-Kühlungssperre (Q'=0, keine Atome -> PBHs nur primordial)  | E_cm=15.87 keV << m_pi'=91521 keV
+[PASS] Subluminale Gruppengeschwindigkeit & v_g * v_p = c^2            | Rel. Fehler = 2.2e-16
 
 --- 10. PRÜFUNG: METASTABILES DE SITTER & 4-FORM-QUANTISIERUNG ---
-[PASS] Moduli-Minimum & metastabile CDL-Barriere (B_CDL >> 10^6)    | B_CDL=1.72e+09
-[PASS] Unimodulare Spurfrei-Invarianz & 24^2*E_T^4*exp(-48*tau^2)   | rho_Lambda = 3.12e-47 GeV^4
+[PASS] Moduli-Minimum & metastabile CDL-Barriere (B_CDL >> 10^6)       | B_CDL=1.72e+09
+[PASS] Unimodulare Spurfrei-Invarianz & 24^2*E_T^4*exp(-48*tau^2)      | rho_Lambda = 3.12e-47 GeV^4
 
 --- 11. PRÜFUNG: MULTI-METRIK (HASSAN-ROSEN-BAUM T_24, b_1 = 0) ---
 [PASS] Reelle Matrix-Quadratwurzel S = sqrt(g^-1 g_bar) (0 < phi <= 0.15) | Min. Eigenwert = 0.7692
-[PASS] Azyklischer Radial-Baum T_24 (V=24, E=23 -> b_1 = 0 Zyklen)  | V=24, E_grav=23, Betti b_1=0
+[PASS] Azyklischer Radial-Baum T_24 (V=24, E=23 -> b_1 = 0 Zyklen)     | V=24, E_grav=23, Betti b_1=0
 
 --- 12. PRÜFUNG: DYNAMISCHE RK4-FELDGLEICHUNG G_munu=0 & SCHUR ---
-[PASS] RK4-Integration der 4D-Feldgleichung + Schur-Projektion      | ODE-Err=1.05e-12
-[PASS] Dynamische Spin-2-Lichtablenkung (gamma_PPN = 1)             | gamma_PPN=1.0000000000
+[PASS] RK4-Integration der 4D-Feldgleichung + Schur-Projektion         | ODE-Err=1.05e-12
+[PASS] Dynamische Spin-2-Lichtablenkung (gamma_PPN = 1)                | gamma_PPN=1.0000000000
 
---- 13. PRÜFUNG: BORN-INFELD / HAYWARD BH-KERN (L_core AUS L_T) ---
-[PASS] Endliches Kretschmann-Skalar K(r -> 0) = 24 / L_core^4 (aus L_T) | K(0)=5.237e+51
+--- 13. PRÜFUNG: UNIVERSELLER PALATINI-EiBI / HAYWARD BH-KERN (L_core === L_T) ---
+    Universelle Kernlänge L_core===L_T: L_T = 1.5605e-33 m, Übergangsradius r_tr(30 M_sun) = (r_s L_T^2)^(1/3) = 5.9977e-21 m
+    Zentraler Kretschmann-Skalar K(0) : 4.0472e+132 m^-4  (6.1362e+69 GeV^4, r_s-Kürzungsfehler = 1.6e-16)
+[PASS] Universelles Kretschmann-Skalar K(r->0) = 24 / L_T^4 (massenunabhängig, SI & GeV^4) | K(0)=4.047e+132 m^-4 (6.136e+69 GeV^4), r_tr=6.00e-21 m
 
 --- 14. PRÜFUNG: GLOBALE CHI^2 / NDF STATISTIK INKL. LEPTOGENESE (21 OBS.) ---
-[PASS] Globaler SO(10)x2T-Fit (21 Obs. - 14 Param. = 7 echte ndf, < 2.0s) | chi^2/ndf_echt = 9.63/7 = 1.375 (Max-Pull 1.82s bei Omega_DM/Omega_b)
+[PASS] Globaler SO(10)x2T-Fit (21 Obs. - 14 Param. = 7 echte ndf, < 2.0s) | chi^2/ndf_echt = 9.45/7 = 1.350 (Max-Pull 1.82s bei Omega_DM/Omega_b)
 
 --- 15. PRÜFUNG: EXAKTER Z_2-SCHUTZ (eps === 0) & DIM-6 RAYLEIGH ---
-[PASS] Exakter Z_2-Schutz (eps === 0) & Dim-6-Rayleigh < LZ         | sigma_SI=8.15e-99 cm^2
+[PASS] Exakter Z_2-Schutz (eps === 0) & Dim-6-Rayleigh < LZ            | sigma_SI=8.15e-99 cm^2
 
 --- 16. PRÜFUNG: 2-LOOP B_ij + 1-LOOP TOP-POL (rho_hat, m_W, M_Z) ---
-[PASS] Orbifold-G_422 (M_LQ=E_T/2) & Proton-Stabilität (> 2.4e34 a) | tau_p=7.56e+39 a
-[PASS] Gekoppelte Higgs-Masse m_H & homogenes MSbar-m_H^2(v_H) < 0  | m_H=125.08 GeV, m_H^2(v_H)=-27928 GeV^2
-[PASS] 2-Loop B_ij + 1-Loop Top-Pol (rho_hat): s^2_OS, m_W & M_Z (< 0.5%) | rho_hat=1.01048, s^2_OS=0.22271 (PDG 0.22305), m_W=80.308, M_Z=91.090 GeV
+[PASS] Orbifold-G_422 (M_LQ=E_T/2) & Proton-Stabilität (> 2.4e34 a)    | tau_p=7.56e+39 a
+[PASS] Gekoppelte Higgs-Masse m_H & homogenes MSbar-m_H^2(v_H) < 0     | m_H=125.29 GeV, m_H^2(v_H)=-27897 GeV^2
+[PASS] 2-Loop B_ij + 1-Loop Top-Pol (rho_hat): s^2_OS, m_W & M_Z (< 0.5%) | rho_hat=1.01049, s^2_OS=0.22270 (PDG 0.22305), m_W=80.309, M_Z=91.090 GeV
+    EW-Pull-Transparenz (UV->IR ohne Fit): dm_W=-0.084% (-5.64s_exp | -0.42s_th,0.2%), dM_Z=-0.107% (-46.27s_exp | -0.53s_th,0.2%)
 
 --- 17. PRÜFUNG: SCHWACHE Z'_1-ENTKOPPLUNG & BIANCHI-IDENTITÄT ---
-[PASS] Schwache Z'_1-Entkopplung & Bianchi-Identität                | M_cut=2.41e-10 M_sun, Bianchi=0.0e+00
+[PASS] Schwache Z'_1-Entkopplung & Bianchi-Identität                   | M_cut=2.41e-10 M_sun, Bianchi=0.0e+00
 
 --- 18. PRÜFUNG: MONTE-CARLO-ROBUSTHEIT INKL. PLANCK (N=1000) ---
-[PASS] 100% Monte-Carlo-Stabilität inkl. Planck-3-Sigma (N=1000)    | Überlebensrate = 100.0%
+[PASS] 100% Monte-Carlo-Stabilität inkl. Planck-3-Sigma (N=1000)       | Überlebensrate = 100.0%
 
 --- 21. PRÜFUNG: FERMI-BALL-PBH-KOLLAPS & SGWB-ENERGIEBILANZ ---
-[PASS] Fermi-Ball-PBH-Kollaps & SGWB < BBN-Limit                    | M_FB=0.469 M_sun, Omega_GW*h^2=1.52e-22
+[PASS] Fermi-Ball-PBH-Kollaps & SGWB < BBN-Limit                       | M_FB=0.469 M_sun, Omega_GW*h^2=1.52e-22
 
 --- 19. PRÜFUNG: 13 FALSIFIZIERBARE KERN-VORHERSAGEN DER v24.2-THEORIE ---
     1. Sub-solare Fermi-Ball-PBHs (LVK / ET)       -> Band 0.052-1.15 M_sun (M_FB=0.47)                    [SU(3)'_1 Fermi-Ball]
@@ -94,79 +98,81 @@ Topologische Torus-Basis (Z_D4=282.843): tau = 2.37590, L_T = 1.5605e-33 m, E_T 
     8. UFD-Kernradius-Turnover (Rubin / ELT)       -> v_turn = 632.7 km/s                                  [Plateau < 30 km/s]
     9. Röntgenlinien-Abwesenheit (XRISM / Athena)  -> 0 Linien bei E = 0.571 keV                           [Z_2-Schutz (eps=0)]
     10. Quadratische LIV-Skala (CTA / LHAASO)      -> xi_dim5 === 0, E_LIV,2 = 6.19e+17 GeV                [D_4-Inversionssymmetrie]
-    11. Leptonische CP-Phase (DUNE / Hyper-K)      -> delta_CP^PMNS = +67.1 deg (Sum m_nu=61.45 meV)       [Re(Om_24) = -2/pi]
-    12. Thermische SO(10)-Leptogenese (Planck)     -> eps_1 = -1.29e-05, eta_B = 5.97e-10                  [M_R1 = 4.34e+09 GeV]
+    11. Leptonische CP-Phase (DUNE / Hyper-K)      -> delta_CP^PMNS = +63.4 deg (Sum m_nu=61.66 meV)       [Re(Om_24) = -2/pi]
+    12. Thermische SO(10)-Leptogenese (Planck)     -> eps_1 = -1.28e-05, eta_B = 6.06e-10                  [M_R1 = 4.31e+09 GeV]
     13. Topologische Tau-Masse (Belle II)          -> m_tau^topo = 1776.955 MeV (10*2^(3/4) m_mu)          [Z_D4 = 200*sqrt(2)]
-[PASS] Alle 13 Kern-Vorhersagen konsistent & falsifizierbar         | Inkl. m_tau^topo, delta_CP & eta_B
+    [Single-Vector Buchhaltung] m_tau(Global-Fit) = 1776.930 MeV vs. m_tau(Topo-Baum) = 1776.955 MeV (Y_126-Shift = -25.4 keV)
+    [NuFIT-6.1 NO Status]       delta_CP(kanonisch) = +63.42 deg, Sum m_nu = 61.66 meV (außerhalb NuFIT-6.1 NO 3s [125, 365] deg -> 5s-Test DUNE/HK)
+[PASS] Alle 13 Kern-Vorhersagen konsistent & falsifizierbar            | Inkl. m_tau^topo, delta_CP & eta_B
 
 --- 20. PRÜFUNG: ECHTER BBN-ZERFALL & NORMALE NEUTRINOHIERARCHIE ---
-[PASS] BBN-Schutz & normale Neutrinohierarchie (m_1 < m_2 < m_3)    | 2.28 < 8.93 < 50.23 meV
+[PASS] BBN-Schutz & normale Neutrinohierarchie (m_1 < m_2 < m_3)       | 2.45 < 8.96 < 50.25 meV
 
 =========================================================================================================================================
  TEILCHENTABELLE (552 ARTEN): VEREINHEITLICHTES SO(10) x 2T (v24.2), HIERARCHISCHES M_R1..3, LEPTOGENESE + 24 GRAVITONEN
 =========================================================================================================================================
 Cluster  | Schale   | Teilchen (Symbol)                | Spin | Phys. Masse   | Breite Gamma  | Lebensdauer tau | Zerfallskanäle & Wahrscheinlichkeit (BR)
 --------------------------------------------------------------------------------------------------------------------------------------------------------------
-C_0      | C_0      | Top-Quark (t)                    | 1/2  | 172.722 GeV   | 1.332 GeV     | 4.94e-25 s     | t -> W+ b (99.83%); t -> W+ s (0.16%); t -> W+ d (0.01%)
-C_0      | C_0      | Bottom-Quark (b)                 | 1/2  | 4.166 GeV     | 2.17e-13 GeV  | 3.04e-12 s     | b -> c W* (98.47%); b -> u W* (1.53%)
+C_0      | C_0      | Top-Quark (t)                    | 1/2  | 172.830 GeV   | 1.335 GeV     | 4.93e-25 s     | t -> W+ b (99.83%); t -> W+ s (0.16%); t -> W+ d (0.01%)
+C_0      | C_0      | Bottom-Quark (b)                 | 1/2  | 4.169 GeV     | 2.18e-13 GeV  | 3.02e-12 s     | b -> c W* (98.47%); b -> u W* (1.53%)
 C_0      | C_0      | Charm-Quark (c)                  | 1/2  | 1.275 GeV     | 6.41e-13 GeV  | 1.03e-12 s     | c -> s W* (94.73%); c -> d W* (5.27%)
-C_0      | C_0      | Strange-Quark (s)                | 1/2  | 92.931 MeV    | 5.94e-19 GeV  | 1.11e-06 s     | s -> u W* (K/Lambda) (100.00%)
+C_0      | C_0      | Strange-Quark (s)                | 1/2  | 92.913 MeV    | 5.94e-19 GeV  | 1.11e-06 s     | s -> u W* (K/Lambda) (100.00%)
 C_0      | C_0      | Down-Quark (d)                   | 1/2  | 4.727 MeV     | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
 C_0      | C_0      | Up-Quark (u)                     | 1/2  | 2.160 MeV     | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
 C_0      | C_0      | Tau-Lepton (tau-)                | 1/2  | 1.777 GeV     | 2.25e-12 GeV  | 2.93e-13 s     | tau -> Hadronen nu_tau (64.82%); tau -> e nubar_e nu_tau (17.83%); tau -> mu nubar_mu nu_tau (17.34%)
 C_0      | C_0      | Myon (mu-)                       | 1/2  | 105.661 MeV   | 2.98e-19 GeV  | 2.21e-06 s     | mu -> e nubar_e nu_mu (100.00%)
 C_0      | C_0      | Elektron (e-)                    | 1/2  | 511.000 keV   | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
-C_0      | C_0      | Tau-Neutrino (nu_3)              | 1/2  | 50.235 meV    | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
-C_0      | C_0      | Myon-Neutrino (nu_2)             | 1/2  | 8.933 meV     | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
-C_0      | C_0      | Elektron-Neutrino (nu_1)         | 1/2  | 2.283 meV     | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
-C_0      | C_0      | Higgs-Boson (H^0)                | 0    | 125.080 GeV   | 4.070 MeV     | 1.62e-22 s     | H -> b bbar (57.93%); H -> W+ W-* (20.90%); H -> g g (8.94%); H -> tau+ tau- (6.29%); H -> c cbar (3.35%); H -> Z Z* (2.31%); H -> Seltene (0.28%)
+C_0      | C_0      | Tau-Neutrino (nu_3)              | 1/2  | 50.247 meV    | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
+C_0      | C_0      | Myon-Neutrino (nu_2)             | 1/2  | 8.963 meV     | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
+C_0      | C_0      | Elektron-Neutrino (nu_1)         | 1/2  | 2.451 meV     | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
+C_0      | C_0      | Higgs-Boson (H^0)                | 0    | 125.287 GeV   | 4.070 MeV     | 1.62e-22 s     | H -> b bbar (57.93%); H -> W+ W-* (20.90%); H -> g g (8.94%); H -> tau+ tau- (6.29%); H -> c cbar (3.35%); H -> Z Z* (2.31%); H -> Seltene (0.28%)
 C_0      | C_0      | Z^0-Boson                        | 1    | 91.090 GeV    | 2.495 GeV     | 2.64e-25 s     | Z -> q qbar (69.92%); Z -> nu nubar (20.02%); Z -> l+ l- (10.07%)
-C_0      | C_0      | W^+-Boson                        | 1    | 80.308 GeV    | 2.085 GeV     | 3.16e-25 s     | W -> q qbar' (67.49%); W -> e nu (10.84%); W -> mu nu (10.84%); W -> tau nu (10.83%)
-C_0      | C_0      | W^- -Boson                       | 1    | 80.308 GeV    | 2.085 GeV     | 3.16e-25 s     | W -> q qbar' (67.49%); W -> e nu (10.84%); W -> mu nu (10.84%); W -> tau nu (10.83%)
+C_0      | C_0      | W^+-Boson                        | 1    | 80.309 GeV    | 2.085 GeV     | 3.16e-25 s     | W -> q qbar' (67.49%); W -> e nu (10.84%); W -> mu nu (10.84%); W -> tau nu (10.83%)
+C_0      | C_0      | W^- -Boson                       | 1    | 80.309 GeV    | 2.085 GeV     | 3.16e-25 s     | W -> q qbar' (67.49%); W -> e nu (10.84%); W -> mu nu (10.84%); W -> tau nu (10.83%)
 C_0      | C_0      | Gluon-Oktett (g_1..8)            | 1    | 0 (masselos)  | 0 (stabil)    | inf (stabil)   | masselos (100.00%)
 C_0      | C_0      | Photon (gamma)                   | 1    | 0 (masselos)  | 0 (stabil)    | inf (stabil)   | masselos (100.00%)
-C_0      | C_0      | Majorana-Neutrino (nu_R3)        | 1/2  | 9.40e+10 GeV  | 2.14e+07 GeV  | 3.08e-32 s     | nu_R3 -> H nu_L (50.00%); nu_R3 -> W l (33.33%); nu_R3 -> Z nu_L (16.67%)
-C_0      | C_0      | Majorana-Neutrino (nu_R2)        | 1/2  | 7.64e+10 GeV  | 9.44e+06 GeV  | 6.97e-32 s     | nu_R2 -> H nu_L (50.00%); nu_R2 -> W l (33.33%); nu_R2 -> Z nu_L (16.67%)
-C_0      | C_0      | Majorana-Neutrino (nu_R1)        | 1/2  | 4.34e+09 GeV  | 6360.924 GeV  | 1.03e-28 s     | nu_R1 -> H nu_L (50.00%); nu_R1 -> W l (33.33%); nu_R1 -> Z nu_L (16.67%)
+C_0      | C_0      | Majorana-Neutrino (nu_R3)        | 1/2  | 9.40e+10 GeV  | 2.20e+07 GeV  | 2.99e-32 s     | nu_R3 -> H nu_L (50.00%); nu_R3 -> W l (33.33%); nu_R3 -> Z nu_L (16.67%)
+C_0      | C_0      | Majorana-Neutrino (nu_R2)        | 1/2  | 7.59e+10 GeV  | 8.73e+06 GeV  | 7.54e-32 s     | nu_R2 -> H nu_L (50.00%); nu_R2 -> W l (33.33%); nu_R2 -> Z nu_L (16.67%)
+C_0      | C_0      | Majorana-Neutrino (nu_R1)        | 1/2  | 4.31e+09 GeV  | 6353.277 GeV  | 1.04e-28 s     | nu_R1 -> H nu_L (50.00%); nu_R1 -> W l (33.33%); nu_R1 -> Z nu_L (16.67%)
 C_0      | C_0      | Torus-Volumen-Modulus (Phi_T)    | 0    | 1.26e+17 GeV  | 2.70e+11 GeV  | 2.44e-36 s     | Phi_T -> SM C_0 (99.87%); Phi_T -> Schatten C_1..23 (0.13%)
 C_1      | Schale 1 | Schatten-Top (t'_1)              | 1/2  | 2.212 GeV     | 88.007 MeV    | 7.48e-24 s     | t'->W'b' (100.00%)
-C_1      | Schale 1 | Schatten-Bottom (b'_1)           | 1/2  | 887.290 MeV   | 4.82e-07 GeV  | 1.36e-18 s     | b'->c'W'* (100.00%)
-C_1      | Schale 1 | Schatten-Charm (c'_1)            | 1/2  | 271.613 MeV   | 1.30e-09 GeV  | 5.08e-16 s     | c'->s'W'* (100.00%)
-C_1      | Schale 1 | Schatten-Strange (s'_1)          | 1/2  | 19.795 MeV    | 1.35e-16 GeV  | 4.88e-09 s     | s'->u'W'* (100.00%)
+C_1      | Schale 1 | Schatten-Bottom (b'_1)           | 1/2  | 888.114 MeV   | 4.85e-07 GeV  | 1.36e-18 s     | b'->c'W'* (100.00%)
+C_1      | Schale 1 | Schatten-Charm (c'_1)            | 1/2  | 271.662 MeV   | 1.30e-09 GeV  | 5.07e-16 s     | c'->s'W'* (100.00%)
+C_1      | Schale 1 | Schatten-Strange (s'_1)          | 1/2  | 19.791 MeV    | 1.35e-16 GeV  | 4.88e-09 s     | s'->u'W'* (100.00%)
 C_1      | Schale 1 | Schatten-Down (d'_1)             | 1/2  | 2.761 MeV     | 0 (stabil)    | inf (stabil)   | stabil in n' (100.00%)
-C_1      | Schale 1 | Schatten-Up (u'_1)               | 1/2  | 1.381 MeV     | 0 (stabil)    | inf (stabil)   | stabil in n' (100.00%)
+C_1      | Schale 1 | Schatten-Up (u'_1)               | 1/2  | 1.380 MeV     | 0 (stabil)    | inf (stabil)   | stabil in n' (100.00%)
 C_1      | Schale 1 | Schatten-Tau (tau'_1-)           | 1/2  | 378.512 MeV   | 6.82e-09 GeV  | 9.66e-17 s     | tau'->Hadr'/l' nu' (100.00%)
 C_1      | Schale 1 | Schatten-Myon (mu'_1-)           | 1/2  | 22.506 MeV    | 4.93e-15 GeV  | 1.34e-10 s     | mu'->e'nu'nu' (100.00%)
 C_1      | Schale 1 | Schatten-Elektron (e'_1-)        | 1/2  | 1.338 MeV     | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
-C_1      | Schale 1 | Schatten-nu_3 (nu'_1,3)          | 1/2  | 636.25 ueV    | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
-C_1      | Schale 1 | Schatten-nu_2 (nu'_1,2)          | 1/2  | 113.15 ueV    | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
-C_1      | Schale 1 | Schatten-nu_1 (nu'_1,1)          | 1/2  | 28.91 ueV     | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
-C_1      | Schale 1 | Schatten-Majorana (nu'_R,1,3)    | 1/2  | 1.21e+09 GeV  | 2.76e+05 GeV  | 2.39e-30 s     | nu'_R3->H'nu' (100.00%)
-C_1      | Schale 1 | Schatten-Majorana (nu'_R,1,2)    | 1/2  | 9.86e+08 GeV  | 1.22e+05 GeV  | 5.41e-30 s     | nu'_R2->H'nu' (100.00%)
-C_1      | Schale 1 | Schatten-Majorana (nu'_R,1,1)    | 1/2  | 5.60e+07 GeV  | 82.053 GeV    | 8.02e-27 s     | nu'_R1->H'nu' (100.00%)
-C_1      | Schale 1 | Schatten-Higgs (H'_1)            | 0    | 1.584 GeV     | 9.91e-06 GeV  | 6.64e-20 s     | H'->W'W'* (100.00%)
+C_1      | Schale 1 | Schatten-nu_3 (nu'_1,3)          | 1/2  | 636.40 ueV    | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
+C_1      | Schale 1 | Schatten-nu_2 (nu'_1,2)          | 1/2  | 113.52 ueV    | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
+C_1      | Schale 1 | Schatten-nu_1 (nu'_1,1)          | 1/2  | 31.05 ueV     | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
+C_1      | Schale 1 | Schatten-Majorana (nu'_R,1,3)    | 1/2  | 1.21e+09 GeV  | 2.84e+05 GeV  | 2.32e-30 s     | nu'_R3->H'nu' (100.00%)
+C_1      | Schale 1 | Schatten-Majorana (nu'_R,1,2)    | 1/2  | 9.78e+08 GeV  | 1.13e+05 GeV  | 5.84e-30 s     | nu'_R2->H'nu' (100.00%)
+C_1      | Schale 1 | Schatten-Majorana (nu'_R,1,1)    | 1/2  | 5.55e+07 GeV  | 81.935 GeV    | 8.03e-27 s     | nu'_R1->H'nu' (100.00%)
+C_1      | Schale 1 | Schatten-Higgs (H'_1)            | 0    | 1.587 GeV     | 1.01e-05 GeV  | 6.49e-20 s     | H'->W'W'* (100.00%)
 C_1      | Schale 1 | Schatten-Z^0 (Z'_1)              | 1*   | 1.154 GeV     | 12.489 MeV    | 5.27e-23 s     | Z'->f'fbar' (100.00%)
-C_1      | Schale 1 | Schatten-W^+ (W'_1+)             | 1*   | 1.017 GeV     | 8.558 MeV     | 7.69e-23 s     | W'+->f'fbar' (100.00%)
-C_1      | Schale 1 | Schatten-W^- (W'_1-)             | 1*   | 1.017 GeV     | 8.558 MeV     | 7.69e-23 s     | W'-->f'fbar' (100.00%)
+C_1      | Schale 1 | Schatten-W^+ (W'_1+)             | 1*   | 1.017 GeV     | 8.559 MeV     | 7.69e-23 s     | W'+->f'fbar' (100.00%)
+C_1      | Schale 1 | Schatten-W^- (W'_1-)             | 1*   | 1.017 GeV     | 8.559 MeV     | 7.69e-23 s     | W'-->f'fbar' (100.00%)
 C_1      | Schale 1 | Schatten-Gluon (g'_1,1..8)       | 1    | 0 (masselos)  | 0 (stabil)    | inf (stabil)   | masselos (100.00%)
 C_1      | Schale 1 | B-L-Mediator (V'_{B-L},1)        | 1*   | 1.338 MeV     | 9.75e-12 GeV  | 6.75e-14 s     | V'_{B-L}->3 nu'nubar' (100.00%)
 C_1      | Schale 1 | Schatten-Torus-Modulus (Phi'_T,1) | 0    | 1.60e+15 GeV  | 5.48e+05 GeV  | 1.20e-30 s     | Phi'_T->C_c (100.00%)
 C_9      | Schale 2 | Schatten-Top (t'_9)              | 1/2  | 57.398 keV    | 2.28e-06 GeV  | 2.88e-19 s     | t'->W'b' (100.00%)
-C_9      | Schale 2 | Schatten-Bottom (b'_9)           | 1/2  | 23.025 keV    | 1.25e-11 GeV  | 5.26e-14 s     | b'->c'W'* (100.00%)
-C_9      | Schale 2 | Schatten-Charm (c'_9)            | 1/2  | 7.048 keV     | 3.37e-14 GeV  | 1.96e-11 s     | c'->s'W'* (100.00%)
-C_9      | Schale 2 | Schatten-Strange (s'_9)          | 1/2  | 513.6804 eV   | 3.50e-21 GeV  | 1.88e-04 s     | s'->u'W'* (100.00%)
-C_9      | Schale 2 | Schatten-Down (d'_9)             | 1/2  | 71.6521 eV    | 0 (stabil)    | inf (stabil)   | stabil in n' (100.00%)
-C_9      | Schale 2 | Schatten-Up (u'_9)               | 1/2  | 35.8261 eV    | 0 (stabil)    | inf (stabil)   | stabil in n' (100.00%)
+C_9      | Schale 2 | Schatten-Bottom (b'_9)           | 1/2  | 23.047 keV    | 1.26e-11 GeV  | 5.23e-14 s     | b'->c'W'* (100.00%)
+C_9      | Schale 2 | Schatten-Charm (c'_9)            | 1/2  | 7.050 keV     | 3.37e-14 GeV  | 1.95e-11 s     | c'->s'W'* (100.00%)
+C_9      | Schale 2 | Schatten-Strange (s'_9)          | 1/2  | 513.5854 eV   | 3.50e-21 GeV  | 1.88e-04 s     | s'->u'W'* (100.00%)
+C_9      | Schale 2 | Schatten-Down (d'_9)             | 1/2  | 71.6482 eV    | 0 (stabil)    | inf (stabil)   | stabil in n' (100.00%)
+C_9      | Schale 2 | Schatten-Up (u'_9)               | 1/2  | 35.8241 eV    | 0 (stabil)    | inf (stabil)   | stabil in n' (100.00%)
 C_9      | Schale 2 | Schatten-Tau (tau'_9-)           | 1/2  | 9.822 keV     | 1.77e-13 GeV  | 3.72e-12 s     | tau'->Hadr'/l' nu' (100.00%)
-C_9      | Schale 2 | Schatten-Myon (mu'_9-)           | 1/2  | 584.0472 eV   | 1.28e-19 GeV  | 5.15e-06 s     | mu'->e'nu'nu' (100.00%)
+C_9      | Schale 2 | Schatten-Myon (mu'_9-)           | 1/2  | 584.0474 eV   | 1.28e-19 GeV  | 5.15e-06 s     | mu'->e'nu'nu' (100.00%)
 C_9      | Schale 2 | Schatten-Elektron (e'_9-)        | 1/2  | 34.7277 eV    | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
 C_9      | Schale 2 | Schatten-nu_3 (nu'_9,3)          | 1/2  | 0.02 ueV      | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
 C_9      | Schale 2 | Schatten-nu_2 (nu'_9,2)          | 1/2  | 0.00 ueV      | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
 C_9      | Schale 2 | Schatten-nu_1 (nu'_9,1)          | 1/2  | 0.00 ueV      | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
-C_9      | Schale 2 | Schatten-Majorana (nu'_R,9,3)    | 1/2  | 31461.182 GeV | 7.154 GeV     | 9.20e-26 s     | nu'_R3->H'nu' (100.00%)
-C_9      | Schale 2 | Schatten-Majorana (nu'_R,9,2)    | 1/2  | 25586.973 GeV | 3.159 GeV     | 2.08e-25 s     | nu'_R2->H'nu' (100.00%)
-C_9      | Schale 2 | Schatten-Majorana (nu'_R,9,1)    | 1/2  | 1453.879 GeV  | 2.129 MeV     | 3.09e-22 s     | nu'_R1->H'nu' (100.00%)
-C_9      | Schale 2 | Schatten-Higgs (H'_9)            | 0    | 41.110 keV    | 2.57e-10 GeV  | 2.56e-15 s     | H'->W'W'* (100.00%)
+C_9      | Schale 2 | Schatten-Majorana (nu'_R,9,3)    | 1/2  | 31453.599 GeV | 7.369 GeV     | 8.93e-26 s     | nu'_R3->H'nu' (100.00%)
+C_9      | Schale 2 | Schatten-Majorana (nu'_R,9,2)    | 1/2  | 25386.400 GeV | 2.922 GeV     | 2.25e-25 s     | nu'_R2->H'nu' (100.00%)
+C_9      | Schale 2 | Schatten-Majorana (nu'_R,9,1)    | 1/2  | 1441.116 GeV  | 2.126 MeV     | 3.10e-22 s     | nu'_R1->H'nu' (100.00%)
+C_9      | Schale 2 | Schatten-Higgs (H'_9)            | 0    | 41.178 keV    | 2.63e-10 GeV  | 2.50e-15 s     | H'->W'W'* (100.00%)
 C_9      | Schale 2 | Schatten-Z^0 (Z'_9)              | 1*   | 29.939 keV    | 3.24e-07 GeV  | 2.03e-18 s     | Z'->f'fbar' (100.00%)
 C_9      | Schale 2 | Schatten-W^+ (W'_9+)             | 1*   | 26.395 keV    | 2.22e-07 GeV  | 2.96e-18 s     | W'+->f'fbar' (100.00%)
 C_9      | Schale 2 | Schatten-W^- (W'_9-)             | 1*   | 26.395 keV    | 2.22e-07 GeV  | 2.96e-18 s     | W'-->f'fbar' (100.00%)
@@ -174,21 +180,21 @@ C_9      | Schale 2 | Schatten-Gluon (g'_9,1..8)       | 1    | 0 (masselos)  | 
 C_9      | Schale 2 | B-L-Mediator (V'_{B-L},9)        | 1*   | 132.7417 eV   | 2.32e-14 GeV  | 2.83e-11 s     | V'_{B-L}->3 nu'nubar' (60.76%); V'_{B-L}->e'+e'- (39.24%)
 C_9      | Schale 2 | Schatten-Torus-Modulus (Phi'_T,9) | 0    | 4.16e+10 GeV  | 9.58e-09 GeV  | 6.87e-17 s     | Phi'_T->C_c (100.00%)
 C_15     | Schale 3 | Schatten-Top (t'_15)             | 1/2  | 57.398 keV    | 2.28e-06 GeV  | 2.88e-19 s     | t'->W'b' (100.00%)
-C_15     | Schale 3 | Schatten-Bottom (b'_15)          | 1/2  | 23.025 keV    | 1.25e-11 GeV  | 5.26e-14 s     | b'->c'W'* (100.00%)
-C_15     | Schale 3 | Schatten-Charm (c'_15)           | 1/2  | 7.048 keV     | 3.37e-14 GeV  | 1.96e-11 s     | c'->s'W'* (100.00%)
-C_15     | Schale 3 | Schatten-Strange (s'_15)         | 1/2  | 513.6804 eV   | 3.50e-21 GeV  | 1.88e-04 s     | s'->u'W'* (100.00%)
-C_15     | Schale 3 | Schatten-Down (d'_15)            | 1/2  | 71.6521 eV    | 0 (stabil)    | inf (stabil)   | stabil in n' (100.00%)
-C_15     | Schale 3 | Schatten-Up (u'_15)              | 1/2  | 35.8261 eV    | 0 (stabil)    | inf (stabil)   | stabil in n' (100.00%)
+C_15     | Schale 3 | Schatten-Bottom (b'_15)          | 1/2  | 23.047 keV    | 1.26e-11 GeV  | 5.23e-14 s     | b'->c'W'* (100.00%)
+C_15     | Schale 3 | Schatten-Charm (c'_15)           | 1/2  | 7.050 keV     | 3.37e-14 GeV  | 1.95e-11 s     | c'->s'W'* (100.00%)
+C_15     | Schale 3 | Schatten-Strange (s'_15)         | 1/2  | 513.5854 eV   | 3.50e-21 GeV  | 1.88e-04 s     | s'->u'W'* (100.00%)
+C_15     | Schale 3 | Schatten-Down (d'_15)            | 1/2  | 71.6482 eV    | 0 (stabil)    | inf (stabil)   | stabil in n' (100.00%)
+C_15     | Schale 3 | Schatten-Up (u'_15)              | 1/2  | 35.8241 eV    | 0 (stabil)    | inf (stabil)   | stabil in n' (100.00%)
 C_15     | Schale 3 | Schatten-Tau (tau'_15-)          | 1/2  | 9.822 keV     | 1.77e-13 GeV  | 3.72e-12 s     | tau'->Hadr'/l' nu' (100.00%)
-C_15     | Schale 3 | Schatten-Myon (mu'_15-)          | 1/2  | 584.0472 eV   | 1.28e-19 GeV  | 5.15e-06 s     | mu'->e'nu'nu' (100.00%)
+C_15     | Schale 3 | Schatten-Myon (mu'_15-)          | 1/2  | 584.0474 eV   | 1.28e-19 GeV  | 5.15e-06 s     | mu'->e'nu'nu' (100.00%)
 C_15     | Schale 3 | Schatten-Elektron (e'_15-)       | 1/2  | 34.7277 eV    | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
 C_15     | Schale 3 | Schatten-nu_3 (nu'_15,3)         | 1/2  | 0.02 ueV      | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
 C_15     | Schale 3 | Schatten-nu_2 (nu'_15,2)         | 1/2  | 0.00 ueV      | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
 C_15     | Schale 3 | Schatten-nu_1 (nu'_15,1)         | 1/2  | 0.00 ueV      | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
-C_15     | Schale 3 | Schatten-Majorana (nu'_R,15,3)   | 1/2  | 31461.182 GeV | 7.154 GeV     | 9.20e-26 s     | nu'_R3->H'nu' (100.00%)
-C_15     | Schale 3 | Schatten-Majorana (nu'_R,15,2)   | 1/2  | 25586.973 GeV | 3.159 GeV     | 2.08e-25 s     | nu'_R2->H'nu' (100.00%)
-C_15     | Schale 3 | Schatten-Majorana (nu'_R,15,1)   | 1/2  | 1453.879 GeV  | 2.129 MeV     | 3.09e-22 s     | nu'_R1->H'nu' (100.00%)
-C_15     | Schale 3 | Schatten-Higgs (H'_15)           | 0    | 41.110 keV    | 2.57e-10 GeV  | 2.56e-15 s     | H'->W'W'* (100.00%)
+C_15     | Schale 3 | Schatten-Majorana (nu'_R,15,3)   | 1/2  | 31453.599 GeV | 7.369 GeV     | 8.93e-26 s     | nu'_R3->H'nu' (100.00%)
+C_15     | Schale 3 | Schatten-Majorana (nu'_R,15,2)   | 1/2  | 25386.400 GeV | 2.922 GeV     | 2.25e-25 s     | nu'_R2->H'nu' (100.00%)
+C_15     | Schale 3 | Schatten-Majorana (nu'_R,15,1)   | 1/2  | 1441.116 GeV  | 2.126 MeV     | 3.10e-22 s     | nu'_R1->H'nu' (100.00%)
+C_15     | Schale 3 | Schatten-Higgs (H'_15)           | 0    | 41.178 keV    | 2.63e-10 GeV  | 2.50e-15 s     | H'->W'W'* (100.00%)
 C_15     | Schale 3 | Schatten-Z^0 (Z'_15)             | 1*   | 29.939 keV    | 3.24e-07 GeV  | 2.03e-18 s     | Z'->f'fbar' (100.00%)
 C_15     | Schale 3 | Schatten-W^+ (W'_15+)            | 1*   | 26.395 keV    | 2.22e-07 GeV  | 2.96e-18 s     | W'+->f'fbar' (100.00%)
 C_15     | Schale 3 | Schatten-W^- (W'_15-)            | 1*   | 26.395 keV    | 2.22e-07 GeV  | 2.96e-18 s     | W'-->f'fbar' (100.00%)
@@ -196,21 +202,21 @@ C_15     | Schale 3 | Schatten-Gluon (g'_15,1..8)      | 1    | 0 (masselos)  | 
 C_15     | Schale 3 | B-L-Mediator (V'_{B-L},15)       | 1*   | 230.7565 eV   | 1.24e-13 GeV  | 5.33e-12 s     | V'_{B-L}->3 nu'nubar' (60.08%); V'_{B-L}->e'+e'- (39.92%)
 C_15     | Schale 3 | Schatten-Torus-Modulus (Phi'_T,15) | 0    | 4.16e+10 GeV  | 9.58e-09 GeV  | 6.87e-17 s     | Phi'_T->C_c (100.00%)
 C_23     | Schale 4 | Schatten-Top (t'_23)             | 1/2  | 57.398 keV    | 2.28e-06 GeV  | 2.88e-19 s     | t'->W'b' (100.00%)
-C_23     | Schale 4 | Schatten-Bottom (b'_23)          | 1/2  | 23.025 keV    | 1.25e-11 GeV  | 5.26e-14 s     | b'->c'W'* (100.00%)
-C_23     | Schale 4 | Schatten-Charm (c'_23)           | 1/2  | 7.048 keV     | 3.37e-14 GeV  | 1.96e-11 s     | c'->s'W'* (100.00%)
-C_23     | Schale 4 | Schatten-Strange (s'_23)         | 1/2  | 513.6804 eV   | 3.50e-21 GeV  | 1.88e-04 s     | s'->u'W'* (100.00%)
-C_23     | Schale 4 | Schatten-Down (d'_23)            | 1/2  | 71.6521 eV    | 0 (stabil)    | inf (stabil)   | stabil in n' (100.00%)
-C_23     | Schale 4 | Schatten-Up (u'_23)              | 1/2  | 35.8261 eV    | 0 (stabil)    | inf (stabil)   | stabil in n' (100.00%)
+C_23     | Schale 4 | Schatten-Bottom (b'_23)          | 1/2  | 23.047 keV    | 1.26e-11 GeV  | 5.23e-14 s     | b'->c'W'* (100.00%)
+C_23     | Schale 4 | Schatten-Charm (c'_23)           | 1/2  | 7.050 keV     | 3.37e-14 GeV  | 1.95e-11 s     | c'->s'W'* (100.00%)
+C_23     | Schale 4 | Schatten-Strange (s'_23)         | 1/2  | 513.5854 eV   | 3.50e-21 GeV  | 1.88e-04 s     | s'->u'W'* (100.00%)
+C_23     | Schale 4 | Schatten-Down (d'_23)            | 1/2  | 71.6482 eV    | 0 (stabil)    | inf (stabil)   | stabil in n' (100.00%)
+C_23     | Schale 4 | Schatten-Up (u'_23)              | 1/2  | 35.8241 eV    | 0 (stabil)    | inf (stabil)   | stabil in n' (100.00%)
 C_23     | Schale 4 | Schatten-Tau (tau'_23-)          | 1/2  | 9.822 keV     | 1.77e-13 GeV  | 3.72e-12 s     | tau'->Hadr'/l' nu' (100.00%)
-C_23     | Schale 4 | Schatten-Myon (mu'_23-)          | 1/2  | 584.0472 eV   | 1.28e-19 GeV  | 5.15e-06 s     | mu'->e'nu'nu' (100.00%)
+C_23     | Schale 4 | Schatten-Myon (mu'_23-)          | 1/2  | 584.0474 eV   | 1.28e-19 GeV  | 5.15e-06 s     | mu'->e'nu'nu' (100.00%)
 C_23     | Schale 4 | Schatten-Elektron (e'_23-)       | 1/2  | 34.7277 eV    | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
 C_23     | Schale 4 | Schatten-nu_3 (nu'_23,3)         | 1/2  | 0.02 ueV      | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
 C_23     | Schale 4 | Schatten-nu_2 (nu'_23,2)         | 1/2  | 0.00 ueV      | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
 C_23     | Schale 4 | Schatten-nu_1 (nu'_23,1)         | 1/2  | 0.00 ueV      | 0 (stabil)    | inf (stabil)   | stabil (100.00%)
-C_23     | Schale 4 | Schatten-Majorana (nu'_R,23,3)   | 1/2  | 31461.182 GeV | 7.154 GeV     | 9.20e-26 s     | nu'_R3->H'nu' (100.00%)
-C_23     | Schale 4 | Schatten-Majorana (nu'_R,23,2)   | 1/2  | 25586.973 GeV | 3.159 GeV     | 2.08e-25 s     | nu'_R2->H'nu' (100.00%)
-C_23     | Schale 4 | Schatten-Majorana (nu'_R,23,1)   | 1/2  | 1453.879 GeV  | 2.129 MeV     | 3.09e-22 s     | nu'_R1->H'nu' (100.00%)
-C_23     | Schale 4 | Schatten-Higgs (H'_23)           | 0    | 41.110 keV    | 2.57e-10 GeV  | 2.56e-15 s     | H'->W'W'* (100.00%)
+C_23     | Schale 4 | Schatten-Majorana (nu'_R,23,3)   | 1/2  | 31453.599 GeV | 7.369 GeV     | 8.93e-26 s     | nu'_R3->H'nu' (100.00%)
+C_23     | Schale 4 | Schatten-Majorana (nu'_R,23,2)   | 1/2  | 25386.400 GeV | 2.922 GeV     | 2.25e-25 s     | nu'_R2->H'nu' (100.00%)
+C_23     | Schale 4 | Schatten-Majorana (nu'_R,23,1)   | 1/2  | 1441.116 GeV  | 2.126 MeV     | 3.10e-22 s     | nu'_R1->H'nu' (100.00%)
+C_23     | Schale 4 | Schatten-Higgs (H'_23)           | 0    | 41.178 keV    | 2.63e-10 GeV  | 2.50e-15 s     | H'->W'W'* (100.00%)
 C_23     | Schale 4 | Schatten-Z^0 (Z'_23)             | 1*   | 29.939 keV    | 3.24e-07 GeV  | 2.03e-18 s     | Z'->f'fbar' (100.00%)
 C_23     | Schale 4 | Schatten-W^+ (W'_23+)            | 1*   | 26.395 keV    | 2.22e-07 GeV  | 2.96e-18 s     | W'+->f'fbar' (100.00%)
 C_23     | Schale 4 | Schatten-W^- (W'_23-)            | 1*   | 26.395 keV    | 2.22e-07 GeV  | 2.96e-18 s     | W'-->f'fbar' (100.00%)
@@ -224,109 +230,112 @@ C_15     | Schale 3 | Polychor-Graviton (G_15)         | 2*   | 2.38e+07 GeV  | 
 C_23     | Schale 4 | Polychor-Graviton (G_23)         | 2*   | 2.38e+07 GeV  | 4.63e-16 GeV  | 1.42e-09 s     | G_c->C_0..23 (100.00%)
 --------------------------------------------------------------------------------------------------------------------------------------------------------------
 BERECHNETE & IN CSV GESPEICHERTE GESAMTARTEN: 552 eindeutige Teilchenarten (mit Antiteilchen 1053 Zustände).
-CSV-Datei '24cell_alle_teilchen_v24_2.csv' (alle 552 Arten) gespeichert.
+CSV-Datei '24cell_alle_teilchen_v24_2.csv' (alle 552 Arten, 12 RFC-4180-Spalten) gespeichert.
 
 --- 23. PRÜFUNG: SO(10) x 2T LAGRANGE-DICHTE L_Yuk = 16^T (Y_10 10_H + Y_126 126_bar_H + Y_120 120_H) 16 ---
 [PASS] SO(10)x2T-Lagrangedichte (Y_10^T=Y_10, Y_126^T=Y_126, Y_120^T=-Y_120) | SymErr=0.0e+00, AsymErr=0.0e+00, L_SO10=-6.085e-02
 
---- 24. PRÜFUNG: RAUMZEITKRÜMMUNGSFUNKTION R(r) ---
-[PASS] Regulierte 4D-Krümmung R(0)=-12/L^2 & K(0)=24/L^4            | R(0)=-1.773e+26, K(0)=5.237e+51
+--- 24. PRÜFUNG: RAUMZEITKRÜMMUNGSFUNKTION R(r) & K(r) (UNIVERSELL L_core === L_T) ---
+    Ursprungskrümmung (SI)         : R(0) = -4.9278e+66 m^-2, K(0) = 4.0472e+132 m^-4 (Modul-13-Diff = 0.0e+00)
+    Ursprungskrümmung (Nat. Einh.) : R(0) = -1.9188e+35 GeV^2, K(0) = 6.1362e+69 GeV^4 | Schwarzschild-Match K(r_s)-Err = 1.2e-16
+[PASS] Exakte Hayward-EiBI-Funktionen R(r), K(r): K(0)=24/L_T^4 & K(r_s)=12/r_s^4 | K(0)=4.047e+132 m^-4, Mod13-Diff=0.0e+00, K(r_s)-Err=1.2e-16
 
 --- 25. PRÜFUNG: EULER-LAGRANGE & ENERGIEPOSITIVITÄT ---
-[PASS] Hamilton-Energiedichte positiv & stabil                      | H_med=1.395e-18 GeV^4
+[PASS] Hamilton-Energiedichte positiv & stabil                         | H_med=1.395e-18 GeV^4
 
---- 26. PRÜFUNG: RADIALES KRÜMMUNGSPROFIL & LVK-PBH-RATE ---
-[PASS] Kern-Glättung & PBH-Rate < LVK-Limit (249)                   | Rate=28.81 < 249
+--- 26. PRÜFUNG: RADIALES KRÜMMUNGSPROFIL (UNIVERSELL L_T) & LVK-PBH-RATE ---
+[PASS] Kern-Glättung K(0.1 r_tr) << K_Schw & PBH-Rate < LVK-Limit (249) | K_reg/K_Schw=1.99e-06, Rate=28.81 < 249
 
 --- 27. PRÜFUNG: SUB-SOLARE CHIRP-MASSE & CMB-S4-NEFF ---
-[PASS] Chirp-Masse in [0.1, 0.9] & Delta N_eff < 0.06               | M_chirp=0.408 M_sun
+[PASS] Chirp-Masse in [0.1, 0.9] & Delta N_eff < 0.06                  | M_chirp=0.408 M_sun
 
 --- 28. PRÜFUNG: D4-SCHALENSUMMENREGEL & RESONANZHIERARCHIE ---
-[PASS] 24-Zell-Summenregel & monotone Resonanzhierarchie            | 1+8+6+8+1 = 24
+[PASS] 24-Zell-Summenregel & monotone Resonanzhierarchie               | 1+8+6+8+1 = 24
 
 --- 29. PRÜFUNG: PM-GLÄTTUNGSKONVERGENZ & MC-FEHLERGRENZE ---
-[PASS] Nyquist-Glättungsdämpfung (< 1e-4)                           | Dämpfung=1.51e-05
+[PASS] Nyquist-Glättungsdämpfung (< 1e-4)                              | Dämpfung=1.51e-05
 
 --- 30. PRÜFUNG: ANOMALIEFREIHEIT & DIM-6 LIV ---
-[PASS] Witten-Parität (288), Dim-5-LIV=0 & E_LIV,2 > LHAASO         | E_LIV,2=6.19e+17 GeV
+[PASS] Witten-Parität (288), Dim-5-LIV=0 & E_LIV,2 > LHAASO            | E_LIV,2=6.19e+17 GeV
 
 --- 31. PRÜFUNG: SCHALLHORIZONT & LYMAN-ALPHA ---
-[PASS] Dunkler Cutoff k_cut >> Lyman-alpha (10 Mpc^-1)              | k_cut=1.31e+07 Mpc^-1
+[PASS] Dunkler Cutoff k_cut >> Lyman-alpha (10 Mpc^-1)                 | k_cut=1.31e+07 Mpc^-1
 
 --- 32. PRÜFUNG: GRAVOTHERMISCHE KERN-KOLLAPS-ZEITSKALA ---
-[PASS] t_relax < t_0 < t_coll                                       | t_relax=3.37 Gyr, t_coll=673 Gyr
+[PASS] t_relax < t_0 < t_coll                                          | t_relax=3.37 Gyr, t_coll=673 Gyr
 
 --- 33. PRÜFUNG: PM-SIMULATIONS-SKALIERUNG & TURNOVER ---
-[PASS] PM-Auflösung & Turnover 30 < v_turn < 3000 km/s              | v_turn=632.7 km/s
+[PASS] PM-Auflösung & Turnover 30 < v_turn < 3000 km/s                 | v_turn=632.7 km/s
 
 --- 34. PRÜFUNG: CLUSTER C_0 VERHALTEN & SKALENHIERARCHIE ---
-[PASS] 4. Gen. instabil, MSbar-m_H^2 < 0 & M_R1 < M_R2 < M_R3 <= M_LR | M_R=(4.34e+09, 7.64e+10, 9.40e+10) GeV
+[PASS] 4. Gen. instabil, MSbar-m_H^2 < 0 & M_R1 < M_R2 < M_R3 <= M_LR  | M_R=(4.31e+09, 7.59e+10, 9.40e+10) GeV
 
 --- 35. PRÜFUNG: 552 SYMBOLE & DYNAMISCHE BR-SUMME = 100% ---
-[PASS] 552 eindeutige Teilchenarten & BR-Summe = 100%               | 552/552 verifiziert
+[PASS] 552 eindeutige Teilchenarten & BR-Summe = 100%                  | 552/552 verifiziert
+[PASS] On-Disk RFC-4180 CSV-Spaltenintegrität (12 Spalten x 552 Zeilen exakt) | Header=12, Zeilenbreiten={12: 552}
 
 --- 36. PRÜFUNG: GENERATIONENHIERARCHIE & SCHMALE RESONANZEN ---
-[PASS] Perturbative Resonanzbreiten Gamma / M < 0.05 (552 Arten)    | Max Gamma/M = 0.0398
+[PASS] Perturbative Resonanzbreiten Gamma / M < 0.05 (552 Arten)       | Max Gamma/M = 0.0398
 
 --- 37. PRÜFUNG: VEREINHEITLICHTE SO(10) x 2T PARAMETERBILANZ ---
-[PASS] SO(10)x2T Reduktion: 14 statt 18 Flavour-Parameter (N_min=13) | N_flav=14 (< 18, echte ndf=7), Max-Pull=1.42s, v_F=246.55 GeV
+[PASS] SO(10)x2T Reduktion: 14 statt 18 Flavour-Parameter (N_min=13)   | N_flav=14 (< 18, echte ndf=7), Max-Pull=1.40s, v_F=246.55 GeV
 
 --- 38. PRÜFUNG: THEORETISCHES FEHLERBUDGET (2-LOOP HIGGS & BORN) ---
-[PASS] 2-Loop Higgs-Polmasse (< 0.7 GeV) & Born-Näherung (< 0.2)    | m_H(1L)=125.08 -> m_H(2L)=124.80 GeV (PDG 125.25), eta_Born=0.0877
+[PASS] 2-Loop Higgs-Polmasse (< 0.7 GeV) & Born-Näherung (< 0.2)       | m_H(1L)=125.29 -> m_H(2L)=125.00 GeV (PDG 125.25), eta_Born=0.0877
 
 --- 39. PRÜFUNG: ALLE VIER K.O.-REPARATUREN BESTANDEN ---
 [PASS] R1 (tau_p>1e39a), R2 (Q'=0 SIDM), R3 (SU3'-RGE), R4 (MSbar-m_H^2) | Alle 4 K.o.-Punkte behoben
 
 --- 40. PRÜFUNG: THERMISCHE SO(10) x 2T LEPTOGENESE (epsilon_1 & eta_B AUS M_R1 < M_R2 < M_R3) ---
-    Majorana-Spektrum (<126_bar_H>): M_R1 = 4.343e+09 GeV < M_R2 = 7.644e+10 GeV < M_R3 = 9.399e+10 GeV
-    Flavoured CP-Asymmetrien       : eps_1e = -1.820e-08, eps_1mu = -1.309e-07, eps_1tau = -1.270e-05 (Sum = -1.285e-05)
-    Washout & Effizienz            : m_tilde_1 = 258.47 meV (K_1 = 240.02), w_tau = 1.000
-    Baryon-zu-Photon-Verhältnis    : eta_B = 5.971e-10 vs. Planck = 6.12e-10 (0.17 sigma_th)
-[PASS] Takagi-Diagonalisierung, Hierarchie M_R1 >= 1e9 GeV & Spur-Summenregel | Takagi-Err=5.1e-16, SumRule-Err=0.0e+00, M_R2/M_R1=17.6
-[PASS] Perturbativität & Hambye-Senjanovic-Konsistenz |eps_1| <= |eps_1^HS| | |eps_1| = 1.285e-05 <= |eps_1^HS| = 1.666e-05 (max|Y_nu|=0.066)
-[PASS] Beobachtete Baryonenasymmetrie eta_B > 0 innerhalb < 1.5 Sigma (Planck) | eta_B = 5.971e-10 vs. Planck = 6.12e-10 +- 9.00e-11 (0.17s)
+    Majorana-Spektrum (<126_bar_H>): M_R1 = 4.306e+09 GeV < M_R2 = 7.586e+10 GeV < M_R3 = 9.399e+10 GeV
+    Flavoured CP-Asymmetrien       : eps_1e = -1.872e-08, eps_1mu = -1.509e-07, eps_1tau = -1.258e-05 (Sum = -1.275e-05)
+    Washout & Effizienz            : m_tilde_1 = 262.62 meV (K_1 = 243.87), w_tau = 1.000
+    Baryon-zu-Photon-Verhältnis    : eta_B = 6.056e-10 vs. Planck = 6.12e-10 (0.07 sigma_th)
+[PASS] Takagi-Diagonalisierung, Hierarchie M_R1 >= 1e9 GeV & Spur-Summenregel | Takagi-Err=3.7e-16, SumRule-Err=1.7e-21, M_R2/M_R1=17.6
+[PASS] Perturbativität & Hambye-Senjanovic-Konsistenz |eps_1| <= |eps_1^HS| | |eps_1| = 1.275e-05 <= |eps_1^HS| = 1.702e-05 (max|Y_nu|=0.067)
+[PASS] Beobachtete Baryonenasymmetrie eta_B > 0 innerhalb < 1.5 Sigma (Planck) | eta_B = 6.056e-10 vs. Planck = 6.12e-10 +- 9.00e-11 (0.07s)
 
 --- 41. PRÜFUNG: 0nu2beta MAJORANA-MASSE m_betabeta, PHASEN & KAMLAND-ZEN / LEGEND-1000 ---
-    Einzel-Amplituden |m_k U_ek^2| : |A_1| = 1.542 meV, |A_2| = 2.695 meV, |A_3| = 1.141 meV
-    Exakte Majorana-Phasen (PDG)   : alpha_21 = -126.8 deg, alpha_31 = -107.9 deg (Delta_32 = -115.3 deg)
-    SO(10)x2T Vorhersage m_betabeta: 1.298 meV  [freies NO-Phasenband 0.01 .. 5.38 meV]
-    Halbwertszeit-Projektionen     : T_1/2(76Ge) = 6.78e+29..3.22e+30 a | T_1/2(136Xe) = 2.33e+29..1.83e+30 a
-[PASS] Basisinvarianz |(U_eL^T M_nu U_eL)_ee| === |sum m_k U_ek^{*2}| & NO-Band | m_bb = 1.298 meV (in [0.01, 5.38] meV), Inv-Err = 3.8e-15 meV
-[PASS] KamLAND-Zen (< 28-122 meV) bestanden & klare Trennung von IO / LEGEND-1000 | m_bb=1.30 meV < 9 meV (LEGEND-1000) << 28 meV (KamLAND-Zen)
+    Einzel-Amplituden |m_k U_ek^2| : |A_1| = 1.663 meV, |A_2| = 2.681 meV, |A_3| = 1.138 meV
+    Exakte Majorana-Phasen (PDG)   : alpha_21 = -126.7 deg, alpha_31 = -112.4 deg (Delta_32 = -112.5 deg)
+    SO(10)x2T Vorhersage m_betabeta: 1.282 meV  [freies NO-Phasenband 0.00 .. 5.48 meV]
+    Halbwertszeit-Projektionen     : T_1/2(76Ge) = 6.95e+29..3.30e+30 a | T_1/2(136Xe) = 2.39e+29..1.87e+30 a
+[PASS] Basisinvarianz |(U_eL^T M_nu U_eL)_ee| === |sum m_k U_ek^{*2}| & NO-Band | m_bb = 1.282 meV (in [0.00, 5.48] meV), Inv-Err = 3.6e-15 meV
+[PASS] KamLAND-Zen (< 28-122 meV) bestanden & klare Trennung von IO / LEGEND-1000 | m_bb=1.28 meV < 9 meV (LEGEND-1000) << 28 meV (KamLAND-Zen)
 
 --- 42. PRÜFUNG: cLFV-ZERFÄLLE (mu->egamma, tau->mugamma) & mu-e-KONVERSION (MEG II / Mu2e) ---
-    Kanal-Aufschlüsselung mu->eg   : Seesaw-N = 9.18e-46 | Delta_L(M_15) = 1.03e-69 | PS-VLQ(M_15) = 7.78e-56
-    Strahlungszerfälle (Gesamt)    : BR(mu->eg) = 9.181e-46 [< 1.5e-13] | BR(tau->mug) = 2.243e-44
-    Kohärente mu-e-Konversion      : CR(mu-Al)  = 1.620e-46 [< 8.0e-17] | CR(Al)/BR(mu->eg)_tot = 1.76e-01
-[PASS] MEG II, Belle II, SINDRUM II & Mu2e-Nulltest konsistent erfüllt | BR(mu->eg)=9.18e-46 << 1.5e-13, CR(Al)=1.62e-46 << 8e-17
-[PASS] SU(4)_c-VLQ-Signatur (CR/BR_VLQ >> 10^3) & KKO-Dipol-Konsistenz (CR/BR_tot) | CR/BR_VLQ = 2.08e+09 (>> 10^3), CR/BR_tot = 1.76e-01
+    Kanal-Aufschlüsselung mu->eg   : Seesaw-N = 9.28e-46 | Delta_L(M_15) = 1.02e-69 | PS-VLQ(M_15) = 7.78e-56
+    Strahlungszerfälle (Gesamt)    : BR(mu->eg) = 9.275e-46 [< 1.5e-13] | BR(tau->mug) = 2.295e-44
+    Kohärente mu-e-Konversion      : CR(mu-Al)  = 1.646e-46 [< 8.0e-17] | CR(Al)/BR(mu->eg)_tot = 1.77e-01
+[PASS] MEG II, Belle II, SINDRUM II & Mu2e-Nulltest konsistent erfüllt | BR(mu->eg)=9.28e-46 << 1.5e-13, CR(Al)=1.65e-46 << 8e-17
+[PASS] SU(4)_c-VLQ-Signatur (CR/BR_VLQ >> 10^3) & KKO-Dipol-Konsistenz (CR/BR_tot) | CR/BR_VLQ = 2.11e+09 (>> 10^3), CR/BR_tot = 1.77e-01
 
 --- 43. PRÜFUNG: EXAKTE PROTONZERFALLS-KANÄLE & BRs AUS SO(10) x 2T (SUPER-K / HYPER-K) ---
-    p -> e+ pi0        | BR =  42.29% | tau/BR = 7.26e+39 a  [Super-K > 2.4e+34 a]
-    p -> pi+ nubar     | BR =  34.20% | tau/BR = 8.97e+39 a  [Super-K > 3.9e+32 a]
-    p -> mu+ pi0       | BR =   6.44% | tau/BR = 4.76e+40 a  [Super-K > 1.6e+34 a]
-    p -> K+ nubar      | BR =   3.38% | tau/BR = 9.07e+40 a  [Super-K > 5.9e+33 a]
-    p -> K0 mu+        | BR =   5.01% | tau/BR = 6.13e+40 a  [Super-K > 1.6e+33 a]
-    p -> K0 e+         | BR =   8.41% | tau/BR = 3.65e+40 a  [Super-K > 1.0e+33 a]
-[PASS] Alle 8 partiellen Lebensdauern tau/BR > Super-K & Hyper-K Sensitivität | tau(e+pi0)=7.26e+39 a >> HK (1.4e+35 a), BR-Summe=100.00%
-[PASS] Nicht-SUSY Dim-6-Signatur: Pionen (e+pi0 + pi+nu) >> Kaonen (K+nu) | (e+pi0+pi+nu)/K+nu = 22.6, e+pi0/K+nu = 12.50
+    p -> e+ pi0        | BR =  43.80% | tau/BR = 6.74e+39 a  [Super-K > 2.4e+34 a]
+    p -> pi+ nubar     | BR =  32.42% | tau/BR = 9.11e+39 a  [Super-K > 3.9e+32 a]
+    p -> mu+ pi0       | BR =   7.72% | tau/BR = 3.83e+40 a  [Super-K > 1.6e+34 a]
+    p -> K+ nubar      | BR =   3.54% | tau/BR = 8.33e+40 a  [Super-K > 5.9e+33 a]
+    p -> K0 mu+        | BR =   5.09% | tau/BR = 5.80e+40 a  [Super-K > 1.6e+33 a]
+    p -> K0 e+         | BR =   7.14% | tau/BR = 4.13e+40 a  [Super-K > 1.0e+33 a]
+[PASS] Alle 8 partiellen Lebensdauern tau/BR > Super-K & Hyper-K Sensitivität | tau(e+pi0)=6.74e+39 a >> HK (1.4e+35 a), BR-Summe=100.00%
+[PASS] Nicht-SUSY Dim-6-Signatur: Pionen (e+pi0 + pi+nu) >> Kaonen (K+nu) | (e+pi0+pi+nu)/K+nu = 21.5, e+pi0/K+nu = 12.36
 
 --- 44. PRÜFUNG: TOPOLOGISCHE ABLEITUNG VON tau^2 OHNE m_tau/m_mu-ANKER ---
     Topologische D4-Zustandssumme  : Z_D4 = 8 * 25 * sqrt(2) = 282.842712 -> tau^2 = 5.644891
     Vorhersage m_tau = 10*2^(3/4)m_mu: 1776.955 MeV vs. PDG-2024 = 1776.93 +- 0.09 MeV (0.28s!)
 [PASS] Eindeutiges Fluss-Potentialminimum dV/dtau = 0 & d^2V/dtau^2 > 0 bei Z_D4 | dV/dtau = 1.54e-13, d^2V/dtau^2 = 45.16 > 0
-[PASS] Topologische Vorhersage m_tau = 10*2^(3/4) m_mu < 0.5 Sigma (PDG 2024) | m_tau^topo = 1776.955 MeV (0.28s), v_F-Err = 0.13%
+[PASS] Topologische Vorhersage m_tau = 10*2^(3/4) m_mu < 0.5 Sigma (PDG 2024) | m_tau^topo = 1776.955 MeV (0.28s), v_F-Err = 0.14%
 
 --- 45. PRÜFUNG: CHEN-RATZ-TRAUTNER KÄHLER-METRIK-STABILITÄT AUF 2'^(1) + 1^(4) ---
-    1-Loop Kähler-Skala kappa_1L   : 1.661e-03 -> Worst-Pull ohne Re-Fit = 1.44s (kappa_crit = 0.0140, Margin = 8.4x)
+    1-Loop Kähler-Skala kappa_1L   : 1.661e-03 -> Worst-Pull ohne Re-Fit = 1.42s (kappa_crit = 0.0150, Margin = 9.0x)
 [PASS] Exakte Hermitizität der 4 2T-Kähler-Operatoren & Delta-k=3-Unterdrückung | Herm-Err=0.0e+00, |O_1(12)|=0.176, |O_3(23)|=0.0216
-[PASS] Chen-Ratz-Trautner-Test bestanden: 1-Loop-Kähler ohne Re-Fit stabil (< 1.5s) | Worst-1L-Pull=1.44s (Basis 1.42s), Sicherheitsfaktor 8.4x
+[PASS] Chen-Ratz-Trautner-Test bestanden: 1-Loop-Kähler ohne Re-Fit stabil (< 1.5s) | Worst-1L-Pull=1.42s (Basis 1.40s), Sicherheitsfaktor 9.0x
 
 --- 46. PRÜFUNG: GEKOPPELTE 1-LOOP 3x3-MATRIX-RGE (ANTUSCH-KERSTEN-LINDNER-RATZ, E_T -> M_Z) ---
-    CKM-Offdiagonal-RGE (E_T->M_Z) : d|V_us| = +0.016%, d|V_cb| = +9.81%, d|V_ub| = +9.80% | R_RG,nu(AKLR) = 0.852
-    13-Param. Voll-Matrix-RGE-Fit  : chi^2_19 = 7.83, Max-Pull = 1.37s, eta_B(RGE) = 6.49e-10
-[PASS] AKLR-Fluss-Invarianten: kappa^T=kappa, d|V_cb|>0 (Top-Loop) & PMNS-Stabilität | SymErr(kap)=1.7e-16, d|V_cb|=+9.8%, d(PMNS)=1.3e-05
-[PASS] Geschlossener 15-Param.-Fit auf vollen 3x3-RGE-Matrizen (< 1.5s inkl. eta_B) | Max-Pull=1.37s, chi^2_19=7.83, eta_B=6.49e-10
+    CKM-Offdiagonal-RGE (E_T->M_Z) : d|V_us| = +0.015%, d|V_cb| = +9.82%, d|V_ub| = +9.81% | R_RG,nu(AKLR) = 0.852
+    Separater AKLR-Schema-Kreuztest: chi^2_19 = 7.79, Max-Pull = 1.37s, eta_B(RGE) = 6.50e-10
+[PASS] AKLR-Fluss-Invarianten: kappa^T=kappa, d|V_cb|>0 (Top-Loop) & PMNS-Stabilität | SymErr(kap)=2.2e-16, d|V_cb|=+9.8%, d(PMNS)=1.3e-05
+[PASS] Geschlossener 15-Param.-Fit auf vollen 3x3-RGE-Matrizen (< 1.5s inkl. eta_B) | Max-Pull=1.37s, chi^2_19=7.79, eta_B=6.50e-10
 
 --- 47. PRÜFUNG: MAGNETISIERTE THETA-NULLMODEN & 2T-PROJEKTION AUF 2'^(1) (+) 1^(4) ---
 [PASS] SU(2)-Darstellung von Gamma_24 ~= 2T & Charakter-Orthonormalität | Unit-Err=0.0e+00, Ortho-Err=2.4e-16
@@ -341,20 +350,20 @@ CSV-Datei '24cell_alle_teilchen_v24_2.csv' (alle 552 Arten) gespeichert.
 [PASS] CP-Spiegelungstheorem hat_Y(-conj(Om)) = conj(hat_Y(Om)) & Vorzeichenfixierung | CP-Conj-Err = 7.1e-15 -> Vorzeichen c_1 = -1 erzwingt Materie (eta_B > 0)
 
 --- 50. PRÜFUNG: WASHOUT-KOMPENSIERTES FREEZE-IN BARYON-SHARING (n_{B',c} === n_B & Delta N_eff) ---
-    Effektiver C_0-Washout vs. Kalt: kappa_vis = 1.9260e-03, kappa_sh(T'_1<<M_R1) = 0.999949
-    24-Zell-Bulk-Verzweigung N_R1  : BR(N_1->C_0) = 95.76%, BR(N_1->C_c) = 0.1844% (Summe 23 Cluster = 4.24%)
-    Komovierende Baryonen-Gleichh. : |n_{B',c} - n_B| / n_B = 1.64e-16 | eta_B(korr.) = 5.541e-10 (0.64s)
-    Gesamte Dunkle Strahlung       : Delta N_eff(Basis) = 0.00486 + Delta N_eff(N_1) = 0.00199 -> Gesamt = +0.00685
-[PASS] Exakte Baryonen-Gleichheit n_{B',c} === n_B (c=1..23) & eta_B < 1.5s erhalten | |dn_B|/n_B=1.6e-16, BR_c=1.844e-03, eta_B=5.54e-10 (0.64s)
-[PASS] Kombiniertes Delta N_eff (Reheating + N_R1-Freeze-in) < CMB-S4 (0.06) | Delta N_eff_tot = +0.00685 < 0.06, exp(-M_R1/T'_1) = 5.14e-05
+    Effektiver C_0-Washout vs. Kalt: kappa_vis = 1.9667e-03, kappa_sh(T'_1<<M_R1) = 0.999949
+    24-Zell-Bulk-Verzweigung N_R1  : BR(N_1->C_0) = 95.67%, BR(N_1->C_c) = 0.1882% (Summe 23 Cluster = 4.33%)
+    Komovierende Baryonen-Gleichh. : |n_{B',c} - n_B| / n_B = 1.62e-16 | eta_B(korr.) = 5.608e-10 (0.57s)
+    Gesamte Dunkle Strahlung       : Delta N_eff(Basis) = 0.00486 + Delta N_eff(N_1) = 0.00203 -> Gesamt = +0.00689
+[PASS] Exakte Baryonen-Gleichheit n_{B',c} === n_B (c=1..23) & eta_B < 1.5s erhalten | |dn_B|/n_B=1.6e-16, BR_c=1.882e-03, eta_B=5.61e-10 (0.57s)
+[PASS] Kombiniertes Delta N_eff (Reheating + N_R1-Freeze-in) < CMB-S4 (0.06) | Delta N_eff_tot = +0.00689 < 0.06, exp(-M_R1/T'_1) = 5.14e-05
 
 --- 51. PRÜFUNG: UV-AUSWAHLREGELN (2O = 2T x| Z_2^gCP, Z_2^gen x Z_4^Hu & ALGEBRAISCHES y_b/y_tau) ---
     Binäre Oktaedergruppe 2O       : |2O| = 48 (= |2T x| Z_2^gCP|), Gruppenschluss = True
-    Symmetrie-Projektor P_sym (35D): Rang(P_sym) = 14, ||P^2-P|| = 1.1e-16, Symmetrie-Defekt = 5.2e-18
+    Symmetrie-Projektor P_sym (35D): Rang(P_sym) = 14, ||P^2-P|| = 1.1e-16, Symmetrie-Defekt = 3.5e-18
     Algebraischer b-tau-Winkel 2O  : x_* = -tan(pi/12)/sqrt(3) = -0.154701 -> (1+x_*)/(1-3x_*) = 0.57735027 === 1/sqrt(3)
-    1-Loop QED Pol-Schwelle tau/mu : d_QED = -0.983% (absorbiert in |Y_126(3,3)| = 1.88%)
-[PASS] Binäre Oktaedergruppe |2O|=48, Z_2^gen-Invarianz (P Y_10 P = Y_10) & Rang(P_sym)=14 | |2O|=48, Rang=14, Z_2^gen-Err=0.0e+00, Leak=5.2e-18
-[PASS] Exakte 4D-SO(10)-Identität (1+x_*)/(1-3x_*)=1/sqrt(3) [x_*=-tan(pi/12)/sqrt(3)] & QED-Budget | Alg-Err=2.8e-17, d_QED=0.0098 < |Y_126(3,3)|=0.0188
+    1-Loop QED Pol-Schwelle tau/mu : d_QED = -0.983% (absorbiert in |Y_126(3,3)| = 1.91%)
+[PASS] Binäre Oktaedergruppe |2O|=48, Z_2^gen-Invarianz (P Y_10 P = Y_10) & Rang(P_sym)=14 | |2O|=48, Rang=14, Z_2^gen-Err=0.0e+00, Leak=3.5e-18
+[PASS] Exakte 4D-SO(10)-Identität (1+x_*)/(1-3x_*)=1/sqrt(3) [x_*=-tan(pi/12)/sqrt(3)] & QED-Budget | Alg-Err=2.8e-17, d_QED=0.0098 < |Y_126(3,3)|=0.0191
 
 --- 52. PRÜFUNG: ORBIFOLD D-T-SPLITTING, HOSOTANI-UV-ENDLICHKEIT & TOPOLOGISCHE EXPONENTEN ---
     Orbifold D-T-Projektion 10_H   : Bidublett-Nullmoden = 4 (aktiv), Farb-Triplett-Nullmoden = 0 (exakt 0!)
@@ -370,12 +379,12 @@ CSV-Datei '24cell_alle_teilchen_v24_2.csv' (alle 552 Arten) gespeichert.
 [PASS] Exakte Palatini-EiBI-Vakuumreduktion q === g (T=0) & reguläre Kernsignatur (-,+,+,+) | ||q-g||_vac=1.8e-15, Signatur_OK=True, det_BI(0)=5.062
 [PASS] Exakte Hassan-Rosen + EiBI + HT Freiheitsgradzählung: 117 FG (0 BD-/Ostrogradski-Geister) | DOF_phys = 117 (1x2 masselos + 23x5 massiv), n_Geister = 0
 
---- 54. PRÜFUNG: ANOMALIEFREIES STRONG-CP OHNE CHIRALE UMEICHUNG (Im det(M_u M_d) === 0) ---
-    Echte Yukawa-Wurzel (0 Rotat.) : |sin(arg det(M_u M_d))| = 9.71e-17 (Zweig theta_0=0*pi), Max-Pull = 1.40s (d_eff=14)
-    2-Loop Radiatives theta_bar_QCD: 3.190e-16 << 1e-10 (ABJ-anomaliefrei, 0 chirale Umeichung, 0 Axionen!)
-    Vorhersage Neutron-EDM |d_n|   : 7.657e-32 e*cm  [PSI-nEDM Limit < 1.8e-26 e*cm]
-[PASS] ABJ-anomaliefreie Yukawa-Nullung Im det(M_u M_d)=0 ohne Umeichung (d_eff=14, <1.5s) | d_eff=14, |Im(det/|det|)|=9.7e-17, Max-Pull=1.40s
-[PASS] Radiatives 2-Loop theta_bar_QCD < 1e-10 & Neutron-EDM |d_n| << PSI-Limit (ohne Axion) | theta_bar=3.19e-16, |d_n|=7.66e-32 e*cm << 1.8e-26
+--- 54. PRÜFUNG: STRONG-CP & STAPEL-INVARIANTE NEUTRON-EDM-VORHERSAGE (AUF KANONISCHEM VEKTOR) ---
+    Kanonischer Vektor (kein Refit): re_sign = +1.000000 (theta_0 = 0), num. Residuum |Im det| = 2.78e-17, Max-Pull = 1.40s (d_eff=14)
+    Physikalisches 2-Loop theta_bar: 1.219022e-16 (stapel-invariant, 0 Offset!) | num. Wurzel-Unschärfe +- 2.78e-17
+    Physikalische Vorhersage |d_n| : 2.9257e-32 +- 6.7e-33 (num) e*cm  [PSI Limit < 1.8e-26 e*cm]
+[PASS] Einziger kanonischer Vektor: re_sign=+1 (theta_0=0), |Im det|_num < 1e-14 & Max-Pull < 1.5s | d_eff=14, |Im det|_num=2.8e-17, Max-Pull=1.40s
+[PASS] Stapel-invariantes 2-Loop |d_n| (ohne Root-Noise/Offset) << PSI-Limit | theta_phys=1.2190e-16, |d_n|=2.9257e-32 e*cm
 
 --- 55. PRÜFUNG: SO(12)-GHU-EINBETTUNG (10_H IN ADJ. 66) & NATÜRLICHKEIT (Delta_BG ~ O(1)) ---
     Lie-Algebra-Zerlegung so(12)   : dim(66) = 46 (45_0 + 1_0) + 10 (10_+2) + 10 (10_-2) -> 10_H exakt in A_m!
@@ -387,15 +396,15 @@ CSV-Datei '24cell_alle_teilchen_v24_2.csv' (alle 552 Arten) gespeichert.
 --- 56. PRÜFUNG: 8D-KK-UNITARITÄT (KEINE Lambda_3-MAUER UNTER E_T) & SPECIES-SCALE ---
     Fundamentale 8D-Planck-Skala   : M_8 = 3.416e+17 GeV > E_T = 1.265e+17 GeV | Species-Scale = 3.762e+17 GeV
     Schalen-Unitarität (Lambda_3)  : min_c(Lambda_3^(c) / E_T^(c)) = 40.8x > 1 (störungsstabil in allen 24 Clustern)
-    1-Loop N_R1-Bulk-Rückwirkung   : delta(m_G^2) / m_G,min^2 = 2.66e-17 << 1 (0 1-Loop-Geister unter M_8!)
+    1-Loop N_R1-Bulk-Rückwirkung   : delta(m_G^2) / m_G,min^2 = 2.57e-17 << 1 (0 1-Loop-Geister unter M_8!)
 [PASS] 8D-Planck-Skala M_8 > E_T & Dvali Species-Scale Lambda_sp > E_T (Swampland-sicher) | M_8=3.42e+17 > E_T, Lambda_sp=3.76e+17 > E_T
-[PASS] 8D-kovariante N_R1-Schleife unterdrückt (delta m_G^2 / m_G^2 << 1e-10, geistfrei bis M_8) | dm_G^2 / m_G,9^2 = 2.66e-17
+[PASS] 8D-kovariante N_R1-Schleife unterdrückt (delta m_G^2 / m_G^2 << 1e-10, geistfrei bis M_8) | dm_G^2 / m_G,9^2 = 2.57e-17
 
 --- 57. PRÜFUNG: REHEATING-FENSTER M_R1 < T_RH < M_LR (0 MONOPOLE, 0 DOMÄNENWÄNDE, 0 MODULI) ---
     Moduli-Einfrierung (Inflation) : H_inf,max / m_Phi_T = 3.72e-04 ((H/m)^2 = 1.38e-07 -> 0 Moduli-Problem)
-    Goldenes Reheating-Fenster     : M_R1 (4.34e+09) < T_RH (2.02e+10) < M_LR (9.40e+10) << M_15 (4.47e+14 GeV)
+    Goldenes Reheating-Fenster     : M_R1 (4.31e+09) < T_RH (2.01e+10) < M_LR (9.40e+10) << M_15 (4.47e+14 GeV)
     Defekt-Unterdrückung & Wandzeit: exp(-M_15/T_RH) = 0.0e+00, t_coll(DW) = 2.07e-15 s << 1 s (BBN)
-[PASS] Kein Phi_T-Moduli-Problem (H_inf << E_T), 0 PS-Monopole & 0 LR-Domänenwände | T_RH=2.02e+10 GeV, K_1=240.0, LR-Restaurierung=False
+[PASS] Kein Phi_T-Moduli-Problem (H_inf << E_T), 0 PS-Monopole & 0 LR-Domänenwände | T_RH=2.01e+10 GeV, K_1=243.9, LR-Restaurierung=False
 [PASS] Transiente Z_2/Z_4-Wände zerfallen vor Dominanz & weit vor BBN (t_coll << 1 s) | t_coll=2.07e-15 s << 1 s, Delta_V >> sigma^2/M_Pl^2 (True)
 
 --- 58. PRÜFUNG: UNIVERSELLES L_T IM EiBI-LAGRANGIAN & UNTWISTED/TWISTED (k=1 vs. k=4) URSPRUNG ---
@@ -419,6 +428,30 @@ CSV-Datei '24cell_alle_teilchen_v24_2.csv' (alle 552 Arten) gespeichert.
 [PASS] Exakte V'_{B-L}-Schwellenkinematik: Schale 1 (0% e'e') vs. Schale 2..4 (offenes e'+e'-, Summe=100%) | m_V1 < 2m_e1 (True), BR(e'+e'-)_2..4 = 39.2%..40.0%
 [PASS] Symmetrische Schatten-Elektron-Reliktdichte Omega_{e',tot} / Omega_DM < 1e-4 (rein n'_c-DM!) | f(e'_1)=8.35e-12, f(e'_9..23)<=1.52e-05
 
+--- 61. PRÜFUNG: AUTONNE-TAKAGI FAKTORISIERUNG (DIECI-PAPINI-PUGLIESE UNIT-TESTS) ---
+    Repro [[2,1,0],[1,2,0],[0,0,4]] & 1e-16: s = [1. 3. 4.] (Rel-Res=2.1e-16, Weinberg-Err=6.2e-16)
+    Indefinit & 3-fach Entartung + Nullmode: Indef-Res = 2.5e-16, Deg3-Res = 2.4e-15, Unit-Err = 5.6e-16
+    50 Zufalls-/Hierarchie-Tests (3x3..6x6): Max Rel-Res = 3.17e-15, Max Unit-Err = 1.44e-15
+[PASS] Autonne-Takagi Exakt-Tests (SPD [1,3,4], 1e-16 Weinberg-Skala, Indefinit & Entartung < 1e-14) | SPD=2.1e-16, Kap1e-16=7.8e-17, Deg3=2.4e-15
+[PASS] Autonne-Takagi 50x Komplex-Symmetrisch & Hierarchie-Stresstest (< 1e-14) | Max-Rel-Res=3.2e-15, Max-Unit-Err=1.4e-15
+
+--- 62. PRÜFUNG: SINGLE-VECTOR BOOKKEEPING, EDM-STAPELINVARIANZ & TAU-/EW-TRANSPARENZ ---
+    Single-Vector Drift-Test       : |d(Sum m_nu)|=0.0e+00 meV, |d(m_bb)|=2.4e-15 meV, |d(eta_B)|=0.0e+00, |d(d_CP)|=0.0e+00 deg
+    Einheitliche Kern-Observablen  : d_CP=+63.42 deg, arg_det=-1.6e-15 deg, Sum_mnu=61.66 meV, m_bb=1.2822 meV, |d_n|=2.9257e-32 e*cm
+    Tau-Massen-Buchhaltung         : m_tau(Global-Fit) = 1776.930 MeV vs. m_tau(Topo-Baum) = 1776.955 MeV (Delta = -25.4 keV)
+[PASS] Null Split-Brain: 1 einziger kanonischer 14-DOF-Vektor für CKM, PMNS, m_bb, eta_B & Strong-CP | arg_det=-1.6e-15 deg, m_bb=1.2822 meV, Sum_mnu=61.66 meV, d_CP=+63.42 deg
+[PASS] Stapel-invariantes EDM (0% Root-Noise/Offset) & konsistente m_tau-Buchhaltung (< 50 keV) | |d_n|=2.9257e-32 e*cm, |m_tau^fit - m_tau^topo| = 25.4 keV
+    BH-Kernkrümmungs-Konsistenz    : K(0)_Mod13 = K(0)_Mod24 = K(0)_Mod58 = 4.0472e+132 m^-4 (Rel-Drift = 0.0e+00)
+[PASS] Einheitliches BH-Kernkrümmungsgesetz K(0)=24/L_T^4 über Modul 13, 24 & 58 (0 Diskrepanz) | L_core===L_T=1.5605e-33 m, K(0)=4.0472e+132 m^-4, Drift=0.0e+00
+
+--- 63. PRÜFUNG: RFC-4180 CSV-INTEGRITÄT, OS-SCHREIBFEHLER & CI-EXIT-CODE ---
+    CSV-Parser-Breitentest (Disk)  : Header = 12, Breiten = {12: 552} (gequotete Teilchennamen-Zeilen: 207)
+    OS-Schreibfehler-Test (Dir)    : OSError geworfen = True, stderr = 'ERROR: Failed to write particle catalog CSV '/tmp/tmp2weh0bkc': [Err...'
+    CI-Runner Exit-Code-Test       : Fehlermodus liefert Returncode = 1 (erwartet: 1)
+[PASS] RFC-4180 CSV ({12: 552} Zeilen) & ununterdrückte OSError-Diagnose auf stderr | Widths={12: 552}, QuotedNameRows=207, OSError+stderr=True
+[PASS] Strikter CI-Exit-Status: Fehlgeschlagener Check erzwingt sys.exit(1) | Subprozess-Returncode bei [FAIL] = 1
+
 ==============================================================================
- GESAMTERGEBNIS: 59/59 PRÜFMODULE BESTANDEN (SO(10)x2T MIT N_min=13 PARAM., 552 ARTEN, 0 OFFENE ANKER).
+ GESAMTERGEBNIS: 62/62 PRÜFMODULE BESTANDEN (SO(10)x2T MIT d_eff=14 KANON. PARAM. [N_work=13], 552 ARTEN, 0 OFFENE ANKER).
 ==============================================================================
+EXIT_CODE=0
