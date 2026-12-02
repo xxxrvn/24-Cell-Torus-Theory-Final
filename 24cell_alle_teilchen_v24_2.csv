@@ -1,529 +1,529 @@
 Cluster,Schale,Teilchen,Antiteilchen,Spin,BareMasse_GeV,Resonanz_R,PhysMasse_GeV,Breite_GeV,Lebensdauer_s,Zerfallskanaele_BR,Wechselwirkung
-C_0,C_0,Top-Quark (t),Anti-Top (t_bar),1/2,1.728303e+02,1.000000e+00,1.728303e+02,1.335381e+00,4.929018e-25,t -> W+ b (99.83%); t -> W+ s (0.16%); t -> W+ d (0.01%),SM
-C_0,C_0,Bottom-Quark (b),Anti-Bottom (b_bar),1/2,4.169412e+00,1.000000e+00,4.169412e+00,2.179188e-13,3.020446e-12,b -> c W* (98.47%); b -> u W* (1.53%),SM
-C_0,C_0,Charm-Quark (c),Anti-Charm (c_bar),1/2,1.275368e+00,1.000000e+00,1.275368e+00,6.413840e-13,1.026237e-12,c -> s W* (94.73%); c -> d W* (5.27%),SM
-C_0,C_0,Strange-Quark (s),Anti-Strange (s_bar),1/2,9.291334e-02,1.000000e+00,9.291334e-02,5.940443e-19,1.108018e-06,s -> u W* (K/Lambda) (100.00%),SM
-C_0,C_0,Down-Quark (d),Anti-Down (d_bar),1/2,4.727176e-03,1.000000e+00,4.727176e-03,0.000000e+00,inf,stabil (100.00%),SM
-C_0,C_0,Up-Quark (u),Anti-Up (u_bar),1/2,2.160326e-03,1.000000e+00,2.160326e-03,0.000000e+00,inf,stabil (100.00%),SM
-C_0,C_0,Tau-Lepton (tau-),Anti-Tau (tau+),1/2,1.776930e+00,1.000000e+00,1.776930e+00,2.248956e-12,2.926744e-13,tau -> Hadronen nu_tau (64.82%); tau -> e nubar_e nu_tau (17.83%); tau -> mu nubar_mu nu_tau (17.34%),SM
-C_0,C_0,Myon (mu-),Anti-Myon (mu+),1/2,1.056607e-01,1.000000e+00,1.056607e-01,2.980141e-19,2.208660e-06,mu -> e nubar_e nu_mu (100.00%),SM
-C_0,C_0,Elektron (e-),Positron (e+),1/2,5.110002e-04,1.000000e+00,5.110002e-04,0.000000e+00,inf,stabil (100.00%),SM
-C_0,C_0,Tau-Neutrino (nu_3),Anti-nu_3,1/2,5.024681e-11,1.000000e+00,5.024681e-11,0.000000e+00,inf,stabil (100.00%),SM
-C_0,C_0,Myon-Neutrino (nu_2),Anti-nu_2,1/2,8.962573e-12,1.000000e+00,8.962573e-12,0.000000e+00,inf,stabil (100.00%),SM
-C_0,C_0,Elektron-Neutrino (nu_1),Anti-nu_1,1/2,2.451376e-12,1.000000e+00,2.451376e-12,0.000000e+00,inf,stabil (100.00%),SM
-C_0,C_0,Higgs-Boson (H^0),selbstkonjugiert,0,1.252867e+02,1.000000e+00,1.252867e+02,4.070000e-03,1.617228e-22,H -> b bbar (57.93%); H -> W+ W-* (20.90%); H -> g g (8.94%); H -> tau+ tau- (6.29%); H -> c cbar (3.35%); H -> Z Z* (2.31%); H -> Seltene (0.28%),SM
-C_0,C_0,Z^0-Boson,selbstkonjugiert,1,9.109043e+01,1.000000e+00,9.109043e+01,2.494790e+00,2.638346e-25,Z -> q qbar (69.92%); Z -> nu nubar (20.02%); Z -> l+ l- (10.07%),SM
-C_0,C_0,W^+-Boson,W^- -Boson,1,8.030935e+01,1.000000e+00,8.030935e+01,2.084934e+00,3.156992e-25,W -> q qbar' (67.49%); W -> e nu (10.84%); W -> mu nu (10.84%); W -> tau nu (10.83%),SM
-C_0,C_0,W^- -Boson,W^+-Boson,1,8.030935e+01,1.000000e+00,8.030935e+01,2.084934e+00,3.156992e-25,W -> q qbar' (67.49%); W -> e nu (10.84%); W -> mu nu (10.84%); W -> tau nu (10.83%),SM
+C_0,C_0,Top-Quark (t),Anti-Top (t_bar),1/2,1.728093e+02,1.000000e+00,1.728093e+02,1.334823e+00,4.931080e-25,t -> W+ b (99.83%); t -> W+ s (0.16%); t -> W+ d (0.01%),SM
+C_0,C_0,Bottom-Quark (b),Anti-Bottom (b_bar),1/2,4.167717e+00,1.000000e+00,4.167717e+00,2.168191e-13,3.035765e-12,b -> c W* (98.46%); b -> u W* (1.54%),SM
+C_0,C_0,Charm-Quark (c),Anti-Charm (c_bar),1/2,1.278268e+00,1.000000e+00,1.278268e+00,6.487510e-13,1.014583e-12,c -> s W* (94.74%); c -> d W* (5.26%),SM
+C_0,C_0,Strange-Quark (s),Anti-Strange (s_bar),1/2,9.291976e-02,1.000000e+00,9.291976e-02,5.941731e-19,1.107778e-06,s -> u W* (K/Lambda) (100.00%),SM
+C_0,C_0,Down-Quark (d),Anti-Down (d_bar),1/2,4.726036e-03,1.000000e+00,4.726036e-03,0.000000e+00,inf,stabil (100.00%),SM
+C_0,C_0,Up-Quark (u),Anti-Up (u_bar),1/2,2.160305e-03,1.000000e+00,2.160305e-03,0.000000e+00,inf,stabil (100.00%),SM
+C_0,C_0,Tau-Lepton (tau-),Anti-Tau (tau+),1/2,1.776929e+00,1.000000e+00,1.776929e+00,2.248983e-12,2.926710e-13,tau -> Hadronen nu_tau (64.82%); tau -> e nubar_e nu_tau (17.83%); tau -> mu nubar_mu nu_tau (17.34%),SM
+C_0,C_0,Myon (mu-),Anti-Myon (mu+),1/2,1.056609e-01,1.000000e+00,1.056609e-01,2.980184e-19,2.208629e-06,mu -> e nubar_e nu_mu (100.00%),SM
+C_0,C_0,Elektron (e-),Positron (e+),1/2,5.110003e-04,1.000000e+00,5.110003e-04,0.000000e+00,inf,stabil (100.00%),SM
+C_0,C_0,Tau-Neutrino (nu_3),Anti-nu_3,1/2,5.024613e-11,1.000000e+00,5.024613e-11,0.000000e+00,inf,stabil (100.00%),SM
+C_0,C_0,Myon-Neutrino (nu_2),Anti-nu_2,1/2,8.960859e-12,1.000000e+00,8.960859e-12,0.000000e+00,inf,stabil (100.00%),SM
+C_0,C_0,Elektron-Neutrino (nu_1),Anti-nu_1,1/2,2.438449e-12,1.000000e+00,2.438449e-12,0.000000e+00,inf,stabil (100.00%),SM
+C_0,C_0,Higgs-Boson (H^0),selbstkonjugiert,0,1.252470e+02,1.000000e+00,1.252470e+02,4.070000e-03,1.617228e-22,H -> b bbar (57.93%); H -> W+ W-* (20.90%); H -> g g (8.94%); H -> tau+ tau- (6.29%); H -> c cbar (3.35%); H -> Z Z* (2.31%); H -> Seltene (0.28%),SM
+C_0,C_0,Z^0-Boson,selbstkonjugiert,1,9.109028e+01,1.000000e+00,9.109028e+01,2.494779e+00,2.638358e-25,Z -> q qbar (69.92%); Z -> nu nubar (20.02%); Z -> l+ l- (10.07%),SM
+C_0,C_0,W^+-Boson,W^- -Boson,1,8.030913e+01,1.000000e+00,8.030913e+01,2.084923e+00,3.157009e-25,W -> q qbar' (67.49%); W -> e nu (10.84%); W -> mu nu (10.84%); W -> tau nu (10.83%),SM
+C_0,C_0,W^- -Boson,W^+-Boson,1,8.030913e+01,1.000000e+00,8.030913e+01,2.084923e+00,3.157009e-25,W -> q qbar' (67.49%); W -> e nu (10.84%); W -> mu nu (10.84%); W -> tau nu (10.83%),SM
 C_0,C_0,Gluon-Oktett (g_1..8),Oktett,1,0.000000e+00,1.000000e+00,0.000000e+00,0.000000e+00,inf,masselos (100.00%),SM
 C_0,C_0,Photon (gamma),selbstkonjugiert,1,0.000000e+00,1.000000e+00,0.000000e+00,0.000000e+00,inf,masselos (100.00%),SM
-C_0,C_0,Majorana-Neutrino (nu_R3),selbstkonjugiert,1/2,9.398508e+10,1.000000e+00,9.398508e+10,2.201928e+07,2.989253e-32,nu_R3 -> H nu_L (50.00%); nu_R3 -> W l (33.33%); nu_R3 -> Z nu_L (16.67%),Seesaw
-C_0,C_0,Majorana-Neutrino (nu_R2),selbstkonjugiert,1/2,7.585596e+10,1.000000e+00,7.585596e+10,8.732204e+06,7.537753e-32,nu_R2 -> H nu_L (50.00%); nu_R2 -> W l (33.33%); nu_R2 -> Z nu_L (16.67%),Seesaw
-C_0,C_0,Majorana-Neutrino (nu_R1),selbstkonjugiert,1/2,4.306133e+09,1.000000e+00,4.306133e+09,6.353277e+03,1.036020e-28,nu_R1 -> H nu_L (50.00%); nu_R1 -> W l (33.33%); nu_R1 -> Z nu_L (16.67%),Leptogenese
+C_0,C_0,Majorana-Neutrino (nu_R3),selbstkonjugiert,1/2,9.398508e+10,1.000000e+00,9.398508e+10,2.198928e+07,2.993331e-32,nu_R3 -> H nu_L (50.00%); nu_R3 -> W l (33.33%); nu_R3 -> Z nu_L (16.67%),Seesaw
+C_0,C_0,Majorana-Neutrino (nu_R2),selbstkonjugiert,1/2,7.586984e+10,1.000000e+00,7.586984e+10,8.784101e+06,7.493219e-32,nu_R2 -> H nu_L (50.00%); nu_R2 -> W l (33.33%); nu_R2 -> Z nu_L (16.67%),Seesaw
+C_0,C_0,Majorana-Neutrino (nu_R1),selbstkonjugiert,1/2,4.310728e+09,1.000000e+00,4.310728e+09,6.360035e+03,1.034919e-28,nu_R1 -> H nu_L (50.00%); nu_R1 -> W l (33.33%); nu_R1 -> Z nu_L (16.67%),Leptogenese
 C_0,C_0,Torus-Volumen-Modulus (Phi_T),selbstkonjugiert,0,1.264508e+17,1.000000e+00,1.264508e+17,2.698617e+11,2.439071e-36,Phi_T -> SM C_0 (99.87%); Phi_T -> Schatten C_1..23 (0.13%),Grav
 C_1,Schale 1,Schatten-Top (t'_1),Anti-t'_1,1/2,1.746371e+02,1.266548e-02,2.211862e+00,8.800719e-02,7.479071e-24,t'->W'b' (100.00%),Schatten
-C_1,Schale 1,Schatten-Bottom (b'_1),Anti-b'_1,1/2,7.012087e+01,1.266548e-02,8.881142e-01,4.846981e-07,1.357983e-18,b'->c'W'* (100.00%),Schatten
-C_1,Schale 1,Schatten-Charm (c'_1),Anti-c'_1,1/2,2.144905e+01,1.266548e-02,2.716625e-01,1.298002e-09,5.070962e-16,c'->s'W'* (100.00%),Schatten
-C_1,Schale 1,Schatten-Strange (s'_1),Anti-s'_1,1/2,1.562610e+00,1.266548e-02,1.979120e-02,1.348302e-16,4.881784e-09,s'->u'W'* (100.00%),Schatten
-C_1,Schale 1,Schatten-Down (d'_1),Anti-d'_1,1/2,2.179932e-01,1.266548e-02,2.760988e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_1,Schale 1,Schatten-Up (u'_1),Anti-u'_1,1/2,1.089966e-01,1.266548e-02,1.380494e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_1,Schale 1,Schatten-Tau (tau'_1-),Anti-tau'_1+,1/2,2.988536e+01,1.266548e-02,3.785123e-01,6.815966e-09,9.656914e-17,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_1,Schale 1,Schatten-Myon (mu'_1-),Anti-mu'_1+,1/2,1.776994e+00,1.266548e-02,2.250648e-02,4.927000e-15,1.335928e-10,mu'->e'nu'nu' (100.00%),Schatten
-C_1,Schale 1,Schatten-Elektron (e'_1-),Positron e'_1+,1/2,1.056607e-01,1.266548e-02,1.338243e-03,0.000000e+00,inf,stabil (100.00%),Schatten
-C_1,Schale 1,"Schatten-nu_3 (nu'_1,3)","Anti-nu'_1,3",1/2,5.024681e-11,1.266548e-02,6.363997e-13,0.000000e+00,inf,stabil (100.00%),Schatten
-C_1,Schale 1,"Schatten-nu_2 (nu'_1,2)","Anti-nu'_1,2",1/2,8.962573e-12,1.266548e-02,1.135153e-13,0.000000e+00,inf,stabil (100.00%),Schatten
-C_1,Schale 1,"Schatten-nu_1 (nu'_1,1)","Anti-nu'_1,1",1/2,2.451376e-12,1.266548e-02,3.104785e-14,0.000000e+00,inf,stabil (100.00%),Schatten
-C_1,Schale 1,"Schatten-Majorana (nu'_R,1,3)",selbstkonjugiert,1/2,9.569919e+10,1.266548e-02,1.212076e+09,2.839709e+05,2.317885e-30,nu'_R3->H'nu' (100.00%),Schatten
-C_1,Schale 1,"Schatten-Majorana (nu'_R,1,2)",selbstkonjugiert,1/2,7.723942e+10,1.266548e-02,9.782741e+08,1.126146e+05,5.844819e-30,nu'_R2->H'nu' (100.00%),Schatten
-C_1,Schale 1,"Schatten-Majorana (nu'_R,1,1)",selbstkonjugiert,1/2,4.384669e+09,1.266548e-02,5.553392e+07,8.193484e+01,8.033359e-27,nu'_R1->H'nu' (100.00%),Schatten
-C_1,Schale 1,Schatten-Higgs (H'_1),selbstkonjugiert,0,1.252867e+02,1.266548e-02,1.586816e+00,1.013967e-05,6.491454e-20,H'->W'W'* (100.00%),Schatten
-C_1,Schale 1,Schatten-Z^0 (Z'_1),selbstkonjugiert,1*,9.109043e+01,1.266548e-02,1.153704e+00,1.248898e-02,5.270341e-23,Z'->f'fbar' (100.00%),Schatten
-C_1,Schale 1,Schatten-W^+ (W'_1+),W'_1-,1*,8.030935e+01,1.266548e-02,1.017156e+00,8.558687e-03,7.690572e-23,W'+->f'fbar' (100.00%),Schatten
-C_1,Schale 1,Schatten-W^- (W'_1-),W'_1+,1*,8.030935e+01,1.266548e-02,1.017156e+00,8.558687e-03,7.690572e-23,W'-->f'fbar' (100.00%),Schatten
+C_1,Schale 1,Schatten-Bottom (b'_1),Anti-b'_1,1/2,7.009236e+01,1.266548e-02,8.877532e-01,4.837137e-07,1.360747e-18,b'->c'W'* (100.00%),Schatten
+C_1,Schale 1,Schatten-Charm (c'_1),Anti-c'_1,1/2,2.149782e+01,1.266548e-02,2.722801e-01,1.312825e-09,5.013707e-16,c'->s'W'* (100.00%),Schatten
+C_1,Schale 1,Schatten-Strange (s'_1),Anti-s'_1,1/2,1.562718e+00,1.266548e-02,1.979257e-02,1.348772e-16,4.880082e-09,s'->u'W'* (100.00%),Schatten
+C_1,Schale 1,Schatten-Down (d'_1),Anti-d'_1,1/2,2.179911e-01,1.266548e-02,2.760961e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_1,Schale 1,Schatten-Up (u'_1),Anti-u'_1,1/2,1.089955e-01,1.266548e-02,1.380481e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_1,Schale 1,Schatten-Tau (tau'_1-),Anti-tau'_1+,1/2,2.988541e+01,1.266548e-02,3.785130e-01,6.816021e-09,9.656835e-17,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_1,Schale 1,Schatten-Myon (mu'_1-),Anti-mu'_1+,1/2,1.776997e+00,1.266548e-02,2.250652e-02,4.927040e-15,1.335918e-10,mu'->e'nu'nu' (100.00%),Schatten
+C_1,Schale 1,Schatten-Elektron (e'_1-),Positron e'_1+,1/2,1.056609e-01,1.266548e-02,1.338245e-03,0.000000e+00,inf,stabil (100.00%),Schatten
+C_1,Schale 1,"Schatten-nu_3 (nu'_1,3)","Anti-nu'_1,3",1/2,5.024613e-11,1.266548e-02,6.363912e-13,0.000000e+00,inf,stabil (100.00%),Schatten
+C_1,Schale 1,"Schatten-nu_2 (nu'_1,2)","Anti-nu'_1,2",1/2,8.960859e-12,1.266548e-02,1.134936e-13,0.000000e+00,inf,stabil (100.00%),Schatten
+C_1,Schale 1,"Schatten-nu_1 (nu'_1,1)","Anti-nu'_1,1",1/2,2.438449e-12,1.266548e-02,3.088412e-14,0.000000e+00,inf,stabil (100.00%),Schatten
+C_1,Schale 1,"Schatten-Majorana (nu'_R,1,3)",selbstkonjugiert,1/2,9.570047e+10,1.266548e-02,1.212092e+09,2.835879e+05,2.321016e-30,nu'_R3->H'nu' (100.00%),Schatten
+C_1,Schale 1,"Schatten-Majorana (nu'_R,1,2)",selbstkonjugiert,1/2,7.725460e+10,1.266548e-02,9.784663e+08,1.132854e+05,5.810209e-30,nu'_R2->H'nu' (100.00%),Schatten
+C_1,Schale 1,"Schatten-Majorana (nu'_R,1,1)",selbstkonjugiert,1/2,4.389406e+09,1.266548e-02,5.559392e+07,8.202310e+01,8.024715e-27,nu'_R1->H'nu' (100.00%),Schatten
+C_1,Schale 1,Schatten-Higgs (H'_1),selbstkonjugiert,0,1.252470e+02,1.266548e-02,1.586313e+00,1.009464e-05,6.520411e-20,H'->W'W'* (100.00%),Schatten
+C_1,Schale 1,Schatten-Z^0 (Z'_1),selbstkonjugiert,1*,9.109028e+01,1.266548e-02,1.153702e+00,1.248892e-02,5.270368e-23,Z'->f'fbar' (100.00%),Schatten
+C_1,Schale 1,Schatten-W^+ (W'_1+),W'_1-,1*,8.030913e+01,1.266548e-02,1.017153e+00,8.558617e-03,7.690635e-23,W'+->f'fbar' (100.00%),Schatten
+C_1,Schale 1,Schatten-W^- (W'_1-),W'_1+,1*,8.030913e+01,1.266548e-02,1.017153e+00,8.558617e-03,7.690635e-23,W'-->f'fbar' (100.00%),Schatten
 C_1,Schale 1,"Schatten-Gluon (g'_1,1..8)",Oktett,1,0.000000e+00,1.266548e-02,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_1,Schale 1,"B-L-Mediator (V'_{B-L},1)",selbstkonjugiert,1*,1.056584e-01,1.266548e-02,1.338214e-03,9.745195e-12,6.754220e-14,V'_{B-L}->3 nu'nubar' (100.00%),Schatten
 C_1,Schale 1,"Schatten-Torus-Modulus (Phi'_T,1)",selbstkonjugiert,0,1.264508e+17,1.266548e-02,1.601559e+15,5.482845e+05,1.200494e-30,Phi'_T->C_c (100.00%),Schatten
 C_2,Schale 1,Schatten-Top (t'_2),Anti-t'_2,1/2,1.746371e+02,1.266548e-02,2.211862e+00,8.800719e-02,7.479071e-24,t'->W'b' (100.00%),Schatten
-C_2,Schale 1,Schatten-Bottom (b'_2),Anti-b'_2,1/2,7.012087e+01,1.266548e-02,8.881142e-01,4.846981e-07,1.357983e-18,b'->c'W'* (100.00%),Schatten
-C_2,Schale 1,Schatten-Charm (c'_2),Anti-c'_2,1/2,2.144905e+01,1.266548e-02,2.716625e-01,1.298002e-09,5.070962e-16,c'->s'W'* (100.00%),Schatten
-C_2,Schale 1,Schatten-Strange (s'_2),Anti-s'_2,1/2,1.562610e+00,1.266548e-02,1.979120e-02,1.348302e-16,4.881784e-09,s'->u'W'* (100.00%),Schatten
-C_2,Schale 1,Schatten-Down (d'_2),Anti-d'_2,1/2,2.179932e-01,1.266548e-02,2.760988e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_2,Schale 1,Schatten-Up (u'_2),Anti-u'_2,1/2,1.089966e-01,1.266548e-02,1.380494e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_2,Schale 1,Schatten-Tau (tau'_2-),Anti-tau'_2+,1/2,2.988536e+01,1.266548e-02,3.785123e-01,6.815966e-09,9.656914e-17,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_2,Schale 1,Schatten-Myon (mu'_2-),Anti-mu'_2+,1/2,1.776994e+00,1.266548e-02,2.250648e-02,4.927000e-15,1.335928e-10,mu'->e'nu'nu' (100.00%),Schatten
-C_2,Schale 1,Schatten-Elektron (e'_2-),Positron e'_2+,1/2,1.056607e-01,1.266548e-02,1.338243e-03,0.000000e+00,inf,stabil (100.00%),Schatten
-C_2,Schale 1,"Schatten-nu_3 (nu'_2,3)","Anti-nu'_2,3",1/2,5.024681e-11,1.266548e-02,6.363997e-13,0.000000e+00,inf,stabil (100.00%),Schatten
-C_2,Schale 1,"Schatten-nu_2 (nu'_2,2)","Anti-nu'_2,2",1/2,8.962573e-12,1.266548e-02,1.135153e-13,0.000000e+00,inf,stabil (100.00%),Schatten
-C_2,Schale 1,"Schatten-nu_1 (nu'_2,1)","Anti-nu'_2,1",1/2,2.451376e-12,1.266548e-02,3.104785e-14,0.000000e+00,inf,stabil (100.00%),Schatten
-C_2,Schale 1,"Schatten-Majorana (nu'_R,2,3)",selbstkonjugiert,1/2,9.569919e+10,1.266548e-02,1.212076e+09,2.839709e+05,2.317885e-30,nu'_R3->H'nu' (100.00%),Schatten
-C_2,Schale 1,"Schatten-Majorana (nu'_R,2,2)",selbstkonjugiert,1/2,7.723942e+10,1.266548e-02,9.782741e+08,1.126146e+05,5.844819e-30,nu'_R2->H'nu' (100.00%),Schatten
-C_2,Schale 1,"Schatten-Majorana (nu'_R,2,1)",selbstkonjugiert,1/2,4.384669e+09,1.266548e-02,5.553392e+07,8.193484e+01,8.033359e-27,nu'_R1->H'nu' (100.00%),Schatten
-C_2,Schale 1,Schatten-Higgs (H'_2),selbstkonjugiert,0,1.252867e+02,1.266548e-02,1.586816e+00,1.013967e-05,6.491454e-20,H'->W'W'* (100.00%),Schatten
-C_2,Schale 1,Schatten-Z^0 (Z'_2),selbstkonjugiert,1*,9.109043e+01,1.266548e-02,1.153704e+00,1.248898e-02,5.270341e-23,Z'->f'fbar' (100.00%),Schatten
-C_2,Schale 1,Schatten-W^+ (W'_2+),W'_2-,1*,8.030935e+01,1.266548e-02,1.017156e+00,8.558687e-03,7.690572e-23,W'+->f'fbar' (100.00%),Schatten
-C_2,Schale 1,Schatten-W^- (W'_2-),W'_2+,1*,8.030935e+01,1.266548e-02,1.017156e+00,8.558687e-03,7.690572e-23,W'-->f'fbar' (100.00%),Schatten
+C_2,Schale 1,Schatten-Bottom (b'_2),Anti-b'_2,1/2,7.009236e+01,1.266548e-02,8.877532e-01,4.837137e-07,1.360747e-18,b'->c'W'* (100.00%),Schatten
+C_2,Schale 1,Schatten-Charm (c'_2),Anti-c'_2,1/2,2.149782e+01,1.266548e-02,2.722801e-01,1.312825e-09,5.013707e-16,c'->s'W'* (100.00%),Schatten
+C_2,Schale 1,Schatten-Strange (s'_2),Anti-s'_2,1/2,1.562718e+00,1.266548e-02,1.979257e-02,1.348772e-16,4.880082e-09,s'->u'W'* (100.00%),Schatten
+C_2,Schale 1,Schatten-Down (d'_2),Anti-d'_2,1/2,2.179911e-01,1.266548e-02,2.760961e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_2,Schale 1,Schatten-Up (u'_2),Anti-u'_2,1/2,1.089955e-01,1.266548e-02,1.380481e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_2,Schale 1,Schatten-Tau (tau'_2-),Anti-tau'_2+,1/2,2.988541e+01,1.266548e-02,3.785130e-01,6.816021e-09,9.656835e-17,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_2,Schale 1,Schatten-Myon (mu'_2-),Anti-mu'_2+,1/2,1.776997e+00,1.266548e-02,2.250652e-02,4.927040e-15,1.335918e-10,mu'->e'nu'nu' (100.00%),Schatten
+C_2,Schale 1,Schatten-Elektron (e'_2-),Positron e'_2+,1/2,1.056609e-01,1.266548e-02,1.338245e-03,0.000000e+00,inf,stabil (100.00%),Schatten
+C_2,Schale 1,"Schatten-nu_3 (nu'_2,3)","Anti-nu'_2,3",1/2,5.024613e-11,1.266548e-02,6.363912e-13,0.000000e+00,inf,stabil (100.00%),Schatten
+C_2,Schale 1,"Schatten-nu_2 (nu'_2,2)","Anti-nu'_2,2",1/2,8.960859e-12,1.266548e-02,1.134936e-13,0.000000e+00,inf,stabil (100.00%),Schatten
+C_2,Schale 1,"Schatten-nu_1 (nu'_2,1)","Anti-nu'_2,1",1/2,2.438449e-12,1.266548e-02,3.088412e-14,0.000000e+00,inf,stabil (100.00%),Schatten
+C_2,Schale 1,"Schatten-Majorana (nu'_R,2,3)",selbstkonjugiert,1/2,9.570047e+10,1.266548e-02,1.212092e+09,2.835879e+05,2.321016e-30,nu'_R3->H'nu' (100.00%),Schatten
+C_2,Schale 1,"Schatten-Majorana (nu'_R,2,2)",selbstkonjugiert,1/2,7.725460e+10,1.266548e-02,9.784663e+08,1.132854e+05,5.810209e-30,nu'_R2->H'nu' (100.00%),Schatten
+C_2,Schale 1,"Schatten-Majorana (nu'_R,2,1)",selbstkonjugiert,1/2,4.389406e+09,1.266548e-02,5.559392e+07,8.202310e+01,8.024715e-27,nu'_R1->H'nu' (100.00%),Schatten
+C_2,Schale 1,Schatten-Higgs (H'_2),selbstkonjugiert,0,1.252470e+02,1.266548e-02,1.586313e+00,1.009464e-05,6.520411e-20,H'->W'W'* (100.00%),Schatten
+C_2,Schale 1,Schatten-Z^0 (Z'_2),selbstkonjugiert,1*,9.109028e+01,1.266548e-02,1.153702e+00,1.248892e-02,5.270368e-23,Z'->f'fbar' (100.00%),Schatten
+C_2,Schale 1,Schatten-W^+ (W'_2+),W'_2-,1*,8.030913e+01,1.266548e-02,1.017153e+00,8.558617e-03,7.690635e-23,W'+->f'fbar' (100.00%),Schatten
+C_2,Schale 1,Schatten-W^- (W'_2-),W'_2+,1*,8.030913e+01,1.266548e-02,1.017153e+00,8.558617e-03,7.690635e-23,W'-->f'fbar' (100.00%),Schatten
 C_2,Schale 1,"Schatten-Gluon (g'_2,1..8)",Oktett,1,0.000000e+00,1.266548e-02,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_2,Schale 1,"B-L-Mediator (V'_{B-L},2)",selbstkonjugiert,1*,1.056584e-01,1.266548e-02,1.338214e-03,9.745195e-12,6.754220e-14,V'_{B-L}->3 nu'nubar' (100.00%),Schatten
 C_2,Schale 1,"Schatten-Torus-Modulus (Phi'_T,2)",selbstkonjugiert,0,1.264508e+17,1.266548e-02,1.601559e+15,5.482845e+05,1.200494e-30,Phi'_T->C_c (100.00%),Schatten
 C_3,Schale 1,Schatten-Top (t'_3),Anti-t'_3,1/2,1.746371e+02,1.266548e-02,2.211862e+00,8.800719e-02,7.479071e-24,t'->W'b' (100.00%),Schatten
-C_3,Schale 1,Schatten-Bottom (b'_3),Anti-b'_3,1/2,7.012087e+01,1.266548e-02,8.881142e-01,4.846981e-07,1.357983e-18,b'->c'W'* (100.00%),Schatten
-C_3,Schale 1,Schatten-Charm (c'_3),Anti-c'_3,1/2,2.144905e+01,1.266548e-02,2.716625e-01,1.298002e-09,5.070962e-16,c'->s'W'* (100.00%),Schatten
-C_3,Schale 1,Schatten-Strange (s'_3),Anti-s'_3,1/2,1.562610e+00,1.266548e-02,1.979120e-02,1.348302e-16,4.881784e-09,s'->u'W'* (100.00%),Schatten
-C_3,Schale 1,Schatten-Down (d'_3),Anti-d'_3,1/2,2.179932e-01,1.266548e-02,2.760988e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_3,Schale 1,Schatten-Up (u'_3),Anti-u'_3,1/2,1.089966e-01,1.266548e-02,1.380494e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_3,Schale 1,Schatten-Tau (tau'_3-),Anti-tau'_3+,1/2,2.988536e+01,1.266548e-02,3.785123e-01,6.815966e-09,9.656914e-17,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_3,Schale 1,Schatten-Myon (mu'_3-),Anti-mu'_3+,1/2,1.776994e+00,1.266548e-02,2.250648e-02,4.927000e-15,1.335928e-10,mu'->e'nu'nu' (100.00%),Schatten
-C_3,Schale 1,Schatten-Elektron (e'_3-),Positron e'_3+,1/2,1.056607e-01,1.266548e-02,1.338243e-03,0.000000e+00,inf,stabil (100.00%),Schatten
-C_3,Schale 1,"Schatten-nu_3 (nu'_3,3)","Anti-nu'_3,3",1/2,5.024681e-11,1.266548e-02,6.363997e-13,0.000000e+00,inf,stabil (100.00%),Schatten
-C_3,Schale 1,"Schatten-nu_2 (nu'_3,2)","Anti-nu'_3,2",1/2,8.962573e-12,1.266548e-02,1.135153e-13,0.000000e+00,inf,stabil (100.00%),Schatten
-C_3,Schale 1,"Schatten-nu_1 (nu'_3,1)","Anti-nu'_3,1",1/2,2.451376e-12,1.266548e-02,3.104785e-14,0.000000e+00,inf,stabil (100.00%),Schatten
-C_3,Schale 1,"Schatten-Majorana (nu'_R,3,3)",selbstkonjugiert,1/2,9.569919e+10,1.266548e-02,1.212076e+09,2.839709e+05,2.317885e-30,nu'_R3->H'nu' (100.00%),Schatten
-C_3,Schale 1,"Schatten-Majorana (nu'_R,3,2)",selbstkonjugiert,1/2,7.723942e+10,1.266548e-02,9.782741e+08,1.126146e+05,5.844819e-30,nu'_R2->H'nu' (100.00%),Schatten
-C_3,Schale 1,"Schatten-Majorana (nu'_R,3,1)",selbstkonjugiert,1/2,4.384669e+09,1.266548e-02,5.553392e+07,8.193484e+01,8.033359e-27,nu'_R1->H'nu' (100.00%),Schatten
-C_3,Schale 1,Schatten-Higgs (H'_3),selbstkonjugiert,0,1.252867e+02,1.266548e-02,1.586816e+00,1.013967e-05,6.491454e-20,H'->W'W'* (100.00%),Schatten
-C_3,Schale 1,Schatten-Z^0 (Z'_3),selbstkonjugiert,1*,9.109043e+01,1.266548e-02,1.153704e+00,1.248898e-02,5.270341e-23,Z'->f'fbar' (100.00%),Schatten
-C_3,Schale 1,Schatten-W^+ (W'_3+),W'_3-,1*,8.030935e+01,1.266548e-02,1.017156e+00,8.558687e-03,7.690572e-23,W'+->f'fbar' (100.00%),Schatten
-C_3,Schale 1,Schatten-W^- (W'_3-),W'_3+,1*,8.030935e+01,1.266548e-02,1.017156e+00,8.558687e-03,7.690572e-23,W'-->f'fbar' (100.00%),Schatten
+C_3,Schale 1,Schatten-Bottom (b'_3),Anti-b'_3,1/2,7.009236e+01,1.266548e-02,8.877532e-01,4.837137e-07,1.360747e-18,b'->c'W'* (100.00%),Schatten
+C_3,Schale 1,Schatten-Charm (c'_3),Anti-c'_3,1/2,2.149782e+01,1.266548e-02,2.722801e-01,1.312825e-09,5.013707e-16,c'->s'W'* (100.00%),Schatten
+C_3,Schale 1,Schatten-Strange (s'_3),Anti-s'_3,1/2,1.562718e+00,1.266548e-02,1.979257e-02,1.348772e-16,4.880082e-09,s'->u'W'* (100.00%),Schatten
+C_3,Schale 1,Schatten-Down (d'_3),Anti-d'_3,1/2,2.179911e-01,1.266548e-02,2.760961e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_3,Schale 1,Schatten-Up (u'_3),Anti-u'_3,1/2,1.089955e-01,1.266548e-02,1.380481e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_3,Schale 1,Schatten-Tau (tau'_3-),Anti-tau'_3+,1/2,2.988541e+01,1.266548e-02,3.785130e-01,6.816021e-09,9.656835e-17,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_3,Schale 1,Schatten-Myon (mu'_3-),Anti-mu'_3+,1/2,1.776997e+00,1.266548e-02,2.250652e-02,4.927040e-15,1.335918e-10,mu'->e'nu'nu' (100.00%),Schatten
+C_3,Schale 1,Schatten-Elektron (e'_3-),Positron e'_3+,1/2,1.056609e-01,1.266548e-02,1.338245e-03,0.000000e+00,inf,stabil (100.00%),Schatten
+C_3,Schale 1,"Schatten-nu_3 (nu'_3,3)","Anti-nu'_3,3",1/2,5.024613e-11,1.266548e-02,6.363912e-13,0.000000e+00,inf,stabil (100.00%),Schatten
+C_3,Schale 1,"Schatten-nu_2 (nu'_3,2)","Anti-nu'_3,2",1/2,8.960859e-12,1.266548e-02,1.134936e-13,0.000000e+00,inf,stabil (100.00%),Schatten
+C_3,Schale 1,"Schatten-nu_1 (nu'_3,1)","Anti-nu'_3,1",1/2,2.438449e-12,1.266548e-02,3.088412e-14,0.000000e+00,inf,stabil (100.00%),Schatten
+C_3,Schale 1,"Schatten-Majorana (nu'_R,3,3)",selbstkonjugiert,1/2,9.570047e+10,1.266548e-02,1.212092e+09,2.835879e+05,2.321016e-30,nu'_R3->H'nu' (100.00%),Schatten
+C_3,Schale 1,"Schatten-Majorana (nu'_R,3,2)",selbstkonjugiert,1/2,7.725460e+10,1.266548e-02,9.784663e+08,1.132854e+05,5.810209e-30,nu'_R2->H'nu' (100.00%),Schatten
+C_3,Schale 1,"Schatten-Majorana (nu'_R,3,1)",selbstkonjugiert,1/2,4.389406e+09,1.266548e-02,5.559392e+07,8.202310e+01,8.024715e-27,nu'_R1->H'nu' (100.00%),Schatten
+C_3,Schale 1,Schatten-Higgs (H'_3),selbstkonjugiert,0,1.252470e+02,1.266548e-02,1.586313e+00,1.009464e-05,6.520411e-20,H'->W'W'* (100.00%),Schatten
+C_3,Schale 1,Schatten-Z^0 (Z'_3),selbstkonjugiert,1*,9.109028e+01,1.266548e-02,1.153702e+00,1.248892e-02,5.270368e-23,Z'->f'fbar' (100.00%),Schatten
+C_3,Schale 1,Schatten-W^+ (W'_3+),W'_3-,1*,8.030913e+01,1.266548e-02,1.017153e+00,8.558617e-03,7.690635e-23,W'+->f'fbar' (100.00%),Schatten
+C_3,Schale 1,Schatten-W^- (W'_3-),W'_3+,1*,8.030913e+01,1.266548e-02,1.017153e+00,8.558617e-03,7.690635e-23,W'-->f'fbar' (100.00%),Schatten
 C_3,Schale 1,"Schatten-Gluon (g'_3,1..8)",Oktett,1,0.000000e+00,1.266548e-02,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_3,Schale 1,"B-L-Mediator (V'_{B-L},3)",selbstkonjugiert,1*,1.056584e-01,1.266548e-02,1.338214e-03,9.745195e-12,6.754220e-14,V'_{B-L}->3 nu'nubar' (100.00%),Schatten
 C_3,Schale 1,"Schatten-Torus-Modulus (Phi'_T,3)",selbstkonjugiert,0,1.264508e+17,1.266548e-02,1.601559e+15,5.482845e+05,1.200494e-30,Phi'_T->C_c (100.00%),Schatten
 C_4,Schale 1,Schatten-Top (t'_4),Anti-t'_4,1/2,1.746371e+02,1.266548e-02,2.211862e+00,8.800719e-02,7.479071e-24,t'->W'b' (100.00%),Schatten
-C_4,Schale 1,Schatten-Bottom (b'_4),Anti-b'_4,1/2,7.012087e+01,1.266548e-02,8.881142e-01,4.846981e-07,1.357983e-18,b'->c'W'* (100.00%),Schatten
-C_4,Schale 1,Schatten-Charm (c'_4),Anti-c'_4,1/2,2.144905e+01,1.266548e-02,2.716625e-01,1.298002e-09,5.070962e-16,c'->s'W'* (100.00%),Schatten
-C_4,Schale 1,Schatten-Strange (s'_4),Anti-s'_4,1/2,1.562610e+00,1.266548e-02,1.979120e-02,1.348302e-16,4.881784e-09,s'->u'W'* (100.00%),Schatten
-C_4,Schale 1,Schatten-Down (d'_4),Anti-d'_4,1/2,2.179932e-01,1.266548e-02,2.760988e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_4,Schale 1,Schatten-Up (u'_4),Anti-u'_4,1/2,1.089966e-01,1.266548e-02,1.380494e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_4,Schale 1,Schatten-Tau (tau'_4-),Anti-tau'_4+,1/2,2.988536e+01,1.266548e-02,3.785123e-01,6.815966e-09,9.656914e-17,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_4,Schale 1,Schatten-Myon (mu'_4-),Anti-mu'_4+,1/2,1.776994e+00,1.266548e-02,2.250648e-02,4.927000e-15,1.335928e-10,mu'->e'nu'nu' (100.00%),Schatten
-C_4,Schale 1,Schatten-Elektron (e'_4-),Positron e'_4+,1/2,1.056607e-01,1.266548e-02,1.338243e-03,0.000000e+00,inf,stabil (100.00%),Schatten
-C_4,Schale 1,"Schatten-nu_3 (nu'_4,3)","Anti-nu'_4,3",1/2,5.024681e-11,1.266548e-02,6.363997e-13,0.000000e+00,inf,stabil (100.00%),Schatten
-C_4,Schale 1,"Schatten-nu_2 (nu'_4,2)","Anti-nu'_4,2",1/2,8.962573e-12,1.266548e-02,1.135153e-13,0.000000e+00,inf,stabil (100.00%),Schatten
-C_4,Schale 1,"Schatten-nu_1 (nu'_4,1)","Anti-nu'_4,1",1/2,2.451376e-12,1.266548e-02,3.104785e-14,0.000000e+00,inf,stabil (100.00%),Schatten
-C_4,Schale 1,"Schatten-Majorana (nu'_R,4,3)",selbstkonjugiert,1/2,9.569919e+10,1.266548e-02,1.212076e+09,2.839709e+05,2.317885e-30,nu'_R3->H'nu' (100.00%),Schatten
-C_4,Schale 1,"Schatten-Majorana (nu'_R,4,2)",selbstkonjugiert,1/2,7.723942e+10,1.266548e-02,9.782741e+08,1.126146e+05,5.844819e-30,nu'_R2->H'nu' (100.00%),Schatten
-C_4,Schale 1,"Schatten-Majorana (nu'_R,4,1)",selbstkonjugiert,1/2,4.384669e+09,1.266548e-02,5.553392e+07,8.193484e+01,8.033359e-27,nu'_R1->H'nu' (100.00%),Schatten
-C_4,Schale 1,Schatten-Higgs (H'_4),selbstkonjugiert,0,1.252867e+02,1.266548e-02,1.586816e+00,1.013967e-05,6.491454e-20,H'->W'W'* (100.00%),Schatten
-C_4,Schale 1,Schatten-Z^0 (Z'_4),selbstkonjugiert,1*,9.109043e+01,1.266548e-02,1.153704e+00,1.248898e-02,5.270341e-23,Z'->f'fbar' (100.00%),Schatten
-C_4,Schale 1,Schatten-W^+ (W'_4+),W'_4-,1*,8.030935e+01,1.266548e-02,1.017156e+00,8.558687e-03,7.690572e-23,W'+->f'fbar' (100.00%),Schatten
-C_4,Schale 1,Schatten-W^- (W'_4-),W'_4+,1*,8.030935e+01,1.266548e-02,1.017156e+00,8.558687e-03,7.690572e-23,W'-->f'fbar' (100.00%),Schatten
+C_4,Schale 1,Schatten-Bottom (b'_4),Anti-b'_4,1/2,7.009236e+01,1.266548e-02,8.877532e-01,4.837137e-07,1.360747e-18,b'->c'W'* (100.00%),Schatten
+C_4,Schale 1,Schatten-Charm (c'_4),Anti-c'_4,1/2,2.149782e+01,1.266548e-02,2.722801e-01,1.312825e-09,5.013707e-16,c'->s'W'* (100.00%),Schatten
+C_4,Schale 1,Schatten-Strange (s'_4),Anti-s'_4,1/2,1.562718e+00,1.266548e-02,1.979257e-02,1.348772e-16,4.880082e-09,s'->u'W'* (100.00%),Schatten
+C_4,Schale 1,Schatten-Down (d'_4),Anti-d'_4,1/2,2.179911e-01,1.266548e-02,2.760961e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_4,Schale 1,Schatten-Up (u'_4),Anti-u'_4,1/2,1.089955e-01,1.266548e-02,1.380481e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_4,Schale 1,Schatten-Tau (tau'_4-),Anti-tau'_4+,1/2,2.988541e+01,1.266548e-02,3.785130e-01,6.816021e-09,9.656835e-17,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_4,Schale 1,Schatten-Myon (mu'_4-),Anti-mu'_4+,1/2,1.776997e+00,1.266548e-02,2.250652e-02,4.927040e-15,1.335918e-10,mu'->e'nu'nu' (100.00%),Schatten
+C_4,Schale 1,Schatten-Elektron (e'_4-),Positron e'_4+,1/2,1.056609e-01,1.266548e-02,1.338245e-03,0.000000e+00,inf,stabil (100.00%),Schatten
+C_4,Schale 1,"Schatten-nu_3 (nu'_4,3)","Anti-nu'_4,3",1/2,5.024613e-11,1.266548e-02,6.363912e-13,0.000000e+00,inf,stabil (100.00%),Schatten
+C_4,Schale 1,"Schatten-nu_2 (nu'_4,2)","Anti-nu'_4,2",1/2,8.960859e-12,1.266548e-02,1.134936e-13,0.000000e+00,inf,stabil (100.00%),Schatten
+C_4,Schale 1,"Schatten-nu_1 (nu'_4,1)","Anti-nu'_4,1",1/2,2.438449e-12,1.266548e-02,3.088412e-14,0.000000e+00,inf,stabil (100.00%),Schatten
+C_4,Schale 1,"Schatten-Majorana (nu'_R,4,3)",selbstkonjugiert,1/2,9.570047e+10,1.266548e-02,1.212092e+09,2.835879e+05,2.321016e-30,nu'_R3->H'nu' (100.00%),Schatten
+C_4,Schale 1,"Schatten-Majorana (nu'_R,4,2)",selbstkonjugiert,1/2,7.725460e+10,1.266548e-02,9.784663e+08,1.132854e+05,5.810209e-30,nu'_R2->H'nu' (100.00%),Schatten
+C_4,Schale 1,"Schatten-Majorana (nu'_R,4,1)",selbstkonjugiert,1/2,4.389406e+09,1.266548e-02,5.559392e+07,8.202310e+01,8.024715e-27,nu'_R1->H'nu' (100.00%),Schatten
+C_4,Schale 1,Schatten-Higgs (H'_4),selbstkonjugiert,0,1.252470e+02,1.266548e-02,1.586313e+00,1.009464e-05,6.520411e-20,H'->W'W'* (100.00%),Schatten
+C_4,Schale 1,Schatten-Z^0 (Z'_4),selbstkonjugiert,1*,9.109028e+01,1.266548e-02,1.153702e+00,1.248892e-02,5.270368e-23,Z'->f'fbar' (100.00%),Schatten
+C_4,Schale 1,Schatten-W^+ (W'_4+),W'_4-,1*,8.030913e+01,1.266548e-02,1.017153e+00,8.558617e-03,7.690635e-23,W'+->f'fbar' (100.00%),Schatten
+C_4,Schale 1,Schatten-W^- (W'_4-),W'_4+,1*,8.030913e+01,1.266548e-02,1.017153e+00,8.558617e-03,7.690635e-23,W'-->f'fbar' (100.00%),Schatten
 C_4,Schale 1,"Schatten-Gluon (g'_4,1..8)",Oktett,1,0.000000e+00,1.266548e-02,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_4,Schale 1,"B-L-Mediator (V'_{B-L},4)",selbstkonjugiert,1*,1.056584e-01,1.266548e-02,1.338214e-03,9.745195e-12,6.754220e-14,V'_{B-L}->3 nu'nubar' (100.00%),Schatten
 C_4,Schale 1,"Schatten-Torus-Modulus (Phi'_T,4)",selbstkonjugiert,0,1.264508e+17,1.266548e-02,1.601559e+15,5.482845e+05,1.200494e-30,Phi'_T->C_c (100.00%),Schatten
 C_5,Schale 1,Schatten-Top (t'_5),Anti-t'_5,1/2,1.746371e+02,1.266548e-02,2.211862e+00,8.800719e-02,7.479071e-24,t'->W'b' (100.00%),Schatten
-C_5,Schale 1,Schatten-Bottom (b'_5),Anti-b'_5,1/2,7.012087e+01,1.266548e-02,8.881142e-01,4.846981e-07,1.357983e-18,b'->c'W'* (100.00%),Schatten
-C_5,Schale 1,Schatten-Charm (c'_5),Anti-c'_5,1/2,2.144905e+01,1.266548e-02,2.716625e-01,1.298002e-09,5.070962e-16,c'->s'W'* (100.00%),Schatten
-C_5,Schale 1,Schatten-Strange (s'_5),Anti-s'_5,1/2,1.562610e+00,1.266548e-02,1.979120e-02,1.348302e-16,4.881784e-09,s'->u'W'* (100.00%),Schatten
-C_5,Schale 1,Schatten-Down (d'_5),Anti-d'_5,1/2,2.179932e-01,1.266548e-02,2.760988e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_5,Schale 1,Schatten-Up (u'_5),Anti-u'_5,1/2,1.089966e-01,1.266548e-02,1.380494e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_5,Schale 1,Schatten-Tau (tau'_5-),Anti-tau'_5+,1/2,2.988536e+01,1.266548e-02,3.785123e-01,6.815966e-09,9.656914e-17,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_5,Schale 1,Schatten-Myon (mu'_5-),Anti-mu'_5+,1/2,1.776994e+00,1.266548e-02,2.250648e-02,4.927000e-15,1.335928e-10,mu'->e'nu'nu' (100.00%),Schatten
-C_5,Schale 1,Schatten-Elektron (e'_5-),Positron e'_5+,1/2,1.056607e-01,1.266548e-02,1.338243e-03,0.000000e+00,inf,stabil (100.00%),Schatten
-C_5,Schale 1,"Schatten-nu_3 (nu'_5,3)","Anti-nu'_5,3",1/2,5.024681e-11,1.266548e-02,6.363997e-13,0.000000e+00,inf,stabil (100.00%),Schatten
-C_5,Schale 1,"Schatten-nu_2 (nu'_5,2)","Anti-nu'_5,2",1/2,8.962573e-12,1.266548e-02,1.135153e-13,0.000000e+00,inf,stabil (100.00%),Schatten
-C_5,Schale 1,"Schatten-nu_1 (nu'_5,1)","Anti-nu'_5,1",1/2,2.451376e-12,1.266548e-02,3.104785e-14,0.000000e+00,inf,stabil (100.00%),Schatten
-C_5,Schale 1,"Schatten-Majorana (nu'_R,5,3)",selbstkonjugiert,1/2,9.569919e+10,1.266548e-02,1.212076e+09,2.839709e+05,2.317885e-30,nu'_R3->H'nu' (100.00%),Schatten
-C_5,Schale 1,"Schatten-Majorana (nu'_R,5,2)",selbstkonjugiert,1/2,7.723942e+10,1.266548e-02,9.782741e+08,1.126146e+05,5.844819e-30,nu'_R2->H'nu' (100.00%),Schatten
-C_5,Schale 1,"Schatten-Majorana (nu'_R,5,1)",selbstkonjugiert,1/2,4.384669e+09,1.266548e-02,5.553392e+07,8.193484e+01,8.033359e-27,nu'_R1->H'nu' (100.00%),Schatten
-C_5,Schale 1,Schatten-Higgs (H'_5),selbstkonjugiert,0,1.252867e+02,1.266548e-02,1.586816e+00,1.013967e-05,6.491454e-20,H'->W'W'* (100.00%),Schatten
-C_5,Schale 1,Schatten-Z^0 (Z'_5),selbstkonjugiert,1*,9.109043e+01,1.266548e-02,1.153704e+00,1.248898e-02,5.270341e-23,Z'->f'fbar' (100.00%),Schatten
-C_5,Schale 1,Schatten-W^+ (W'_5+),W'_5-,1*,8.030935e+01,1.266548e-02,1.017156e+00,8.558687e-03,7.690572e-23,W'+->f'fbar' (100.00%),Schatten
-C_5,Schale 1,Schatten-W^- (W'_5-),W'_5+,1*,8.030935e+01,1.266548e-02,1.017156e+00,8.558687e-03,7.690572e-23,W'-->f'fbar' (100.00%),Schatten
+C_5,Schale 1,Schatten-Bottom (b'_5),Anti-b'_5,1/2,7.009236e+01,1.266548e-02,8.877532e-01,4.837137e-07,1.360747e-18,b'->c'W'* (100.00%),Schatten
+C_5,Schale 1,Schatten-Charm (c'_5),Anti-c'_5,1/2,2.149782e+01,1.266548e-02,2.722801e-01,1.312825e-09,5.013707e-16,c'->s'W'* (100.00%),Schatten
+C_5,Schale 1,Schatten-Strange (s'_5),Anti-s'_5,1/2,1.562718e+00,1.266548e-02,1.979257e-02,1.348772e-16,4.880082e-09,s'->u'W'* (100.00%),Schatten
+C_5,Schale 1,Schatten-Down (d'_5),Anti-d'_5,1/2,2.179911e-01,1.266548e-02,2.760961e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_5,Schale 1,Schatten-Up (u'_5),Anti-u'_5,1/2,1.089955e-01,1.266548e-02,1.380481e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_5,Schale 1,Schatten-Tau (tau'_5-),Anti-tau'_5+,1/2,2.988541e+01,1.266548e-02,3.785130e-01,6.816021e-09,9.656835e-17,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_5,Schale 1,Schatten-Myon (mu'_5-),Anti-mu'_5+,1/2,1.776997e+00,1.266548e-02,2.250652e-02,4.927040e-15,1.335918e-10,mu'->e'nu'nu' (100.00%),Schatten
+C_5,Schale 1,Schatten-Elektron (e'_5-),Positron e'_5+,1/2,1.056609e-01,1.266548e-02,1.338245e-03,0.000000e+00,inf,stabil (100.00%),Schatten
+C_5,Schale 1,"Schatten-nu_3 (nu'_5,3)","Anti-nu'_5,3",1/2,5.024613e-11,1.266548e-02,6.363912e-13,0.000000e+00,inf,stabil (100.00%),Schatten
+C_5,Schale 1,"Schatten-nu_2 (nu'_5,2)","Anti-nu'_5,2",1/2,8.960859e-12,1.266548e-02,1.134936e-13,0.000000e+00,inf,stabil (100.00%),Schatten
+C_5,Schale 1,"Schatten-nu_1 (nu'_5,1)","Anti-nu'_5,1",1/2,2.438449e-12,1.266548e-02,3.088412e-14,0.000000e+00,inf,stabil (100.00%),Schatten
+C_5,Schale 1,"Schatten-Majorana (nu'_R,5,3)",selbstkonjugiert,1/2,9.570047e+10,1.266548e-02,1.212092e+09,2.835879e+05,2.321016e-30,nu'_R3->H'nu' (100.00%),Schatten
+C_5,Schale 1,"Schatten-Majorana (nu'_R,5,2)",selbstkonjugiert,1/2,7.725460e+10,1.266548e-02,9.784663e+08,1.132854e+05,5.810209e-30,nu'_R2->H'nu' (100.00%),Schatten
+C_5,Schale 1,"Schatten-Majorana (nu'_R,5,1)",selbstkonjugiert,1/2,4.389406e+09,1.266548e-02,5.559392e+07,8.202310e+01,8.024715e-27,nu'_R1->H'nu' (100.00%),Schatten
+C_5,Schale 1,Schatten-Higgs (H'_5),selbstkonjugiert,0,1.252470e+02,1.266548e-02,1.586313e+00,1.009464e-05,6.520411e-20,H'->W'W'* (100.00%),Schatten
+C_5,Schale 1,Schatten-Z^0 (Z'_5),selbstkonjugiert,1*,9.109028e+01,1.266548e-02,1.153702e+00,1.248892e-02,5.270368e-23,Z'->f'fbar' (100.00%),Schatten
+C_5,Schale 1,Schatten-W^+ (W'_5+),W'_5-,1*,8.030913e+01,1.266548e-02,1.017153e+00,8.558617e-03,7.690635e-23,W'+->f'fbar' (100.00%),Schatten
+C_5,Schale 1,Schatten-W^- (W'_5-),W'_5+,1*,8.030913e+01,1.266548e-02,1.017153e+00,8.558617e-03,7.690635e-23,W'-->f'fbar' (100.00%),Schatten
 C_5,Schale 1,"Schatten-Gluon (g'_5,1..8)",Oktett,1,0.000000e+00,1.266548e-02,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_5,Schale 1,"B-L-Mediator (V'_{B-L},5)",selbstkonjugiert,1*,1.056584e-01,1.266548e-02,1.338214e-03,9.745195e-12,6.754220e-14,V'_{B-L}->3 nu'nubar' (100.00%),Schatten
 C_5,Schale 1,"Schatten-Torus-Modulus (Phi'_T,5)",selbstkonjugiert,0,1.264508e+17,1.266548e-02,1.601559e+15,5.482845e+05,1.200494e-30,Phi'_T->C_c (100.00%),Schatten
 C_6,Schale 1,Schatten-Top (t'_6),Anti-t'_6,1/2,1.746371e+02,1.266548e-02,2.211862e+00,8.800719e-02,7.479071e-24,t'->W'b' (100.00%),Schatten
-C_6,Schale 1,Schatten-Bottom (b'_6),Anti-b'_6,1/2,7.012087e+01,1.266548e-02,8.881142e-01,4.846981e-07,1.357983e-18,b'->c'W'* (100.00%),Schatten
-C_6,Schale 1,Schatten-Charm (c'_6),Anti-c'_6,1/2,2.144905e+01,1.266548e-02,2.716625e-01,1.298002e-09,5.070962e-16,c'->s'W'* (100.00%),Schatten
-C_6,Schale 1,Schatten-Strange (s'_6),Anti-s'_6,1/2,1.562610e+00,1.266548e-02,1.979120e-02,1.348302e-16,4.881784e-09,s'->u'W'* (100.00%),Schatten
-C_6,Schale 1,Schatten-Down (d'_6),Anti-d'_6,1/2,2.179932e-01,1.266548e-02,2.760988e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_6,Schale 1,Schatten-Up (u'_6),Anti-u'_6,1/2,1.089966e-01,1.266548e-02,1.380494e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_6,Schale 1,Schatten-Tau (tau'_6-),Anti-tau'_6+,1/2,2.988536e+01,1.266548e-02,3.785123e-01,6.815966e-09,9.656914e-17,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_6,Schale 1,Schatten-Myon (mu'_6-),Anti-mu'_6+,1/2,1.776994e+00,1.266548e-02,2.250648e-02,4.927000e-15,1.335928e-10,mu'->e'nu'nu' (100.00%),Schatten
-C_6,Schale 1,Schatten-Elektron (e'_6-),Positron e'_6+,1/2,1.056607e-01,1.266548e-02,1.338243e-03,0.000000e+00,inf,stabil (100.00%),Schatten
-C_6,Schale 1,"Schatten-nu_3 (nu'_6,3)","Anti-nu'_6,3",1/2,5.024681e-11,1.266548e-02,6.363997e-13,0.000000e+00,inf,stabil (100.00%),Schatten
-C_6,Schale 1,"Schatten-nu_2 (nu'_6,2)","Anti-nu'_6,2",1/2,8.962573e-12,1.266548e-02,1.135153e-13,0.000000e+00,inf,stabil (100.00%),Schatten
-C_6,Schale 1,"Schatten-nu_1 (nu'_6,1)","Anti-nu'_6,1",1/2,2.451376e-12,1.266548e-02,3.104785e-14,0.000000e+00,inf,stabil (100.00%),Schatten
-C_6,Schale 1,"Schatten-Majorana (nu'_R,6,3)",selbstkonjugiert,1/2,9.569919e+10,1.266548e-02,1.212076e+09,2.839709e+05,2.317885e-30,nu'_R3->H'nu' (100.00%),Schatten
-C_6,Schale 1,"Schatten-Majorana (nu'_R,6,2)",selbstkonjugiert,1/2,7.723942e+10,1.266548e-02,9.782741e+08,1.126146e+05,5.844819e-30,nu'_R2->H'nu' (100.00%),Schatten
-C_6,Schale 1,"Schatten-Majorana (nu'_R,6,1)",selbstkonjugiert,1/2,4.384669e+09,1.266548e-02,5.553392e+07,8.193484e+01,8.033359e-27,nu'_R1->H'nu' (100.00%),Schatten
-C_6,Schale 1,Schatten-Higgs (H'_6),selbstkonjugiert,0,1.252867e+02,1.266548e-02,1.586816e+00,1.013967e-05,6.491454e-20,H'->W'W'* (100.00%),Schatten
-C_6,Schale 1,Schatten-Z^0 (Z'_6),selbstkonjugiert,1*,9.109043e+01,1.266548e-02,1.153704e+00,1.248898e-02,5.270341e-23,Z'->f'fbar' (100.00%),Schatten
-C_6,Schale 1,Schatten-W^+ (W'_6+),W'_6-,1*,8.030935e+01,1.266548e-02,1.017156e+00,8.558687e-03,7.690572e-23,W'+->f'fbar' (100.00%),Schatten
-C_6,Schale 1,Schatten-W^- (W'_6-),W'_6+,1*,8.030935e+01,1.266548e-02,1.017156e+00,8.558687e-03,7.690572e-23,W'-->f'fbar' (100.00%),Schatten
+C_6,Schale 1,Schatten-Bottom (b'_6),Anti-b'_6,1/2,7.009236e+01,1.266548e-02,8.877532e-01,4.837137e-07,1.360747e-18,b'->c'W'* (100.00%),Schatten
+C_6,Schale 1,Schatten-Charm (c'_6),Anti-c'_6,1/2,2.149782e+01,1.266548e-02,2.722801e-01,1.312825e-09,5.013707e-16,c'->s'W'* (100.00%),Schatten
+C_6,Schale 1,Schatten-Strange (s'_6),Anti-s'_6,1/2,1.562718e+00,1.266548e-02,1.979257e-02,1.348772e-16,4.880082e-09,s'->u'W'* (100.00%),Schatten
+C_6,Schale 1,Schatten-Down (d'_6),Anti-d'_6,1/2,2.179911e-01,1.266548e-02,2.760961e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_6,Schale 1,Schatten-Up (u'_6),Anti-u'_6,1/2,1.089955e-01,1.266548e-02,1.380481e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_6,Schale 1,Schatten-Tau (tau'_6-),Anti-tau'_6+,1/2,2.988541e+01,1.266548e-02,3.785130e-01,6.816021e-09,9.656835e-17,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_6,Schale 1,Schatten-Myon (mu'_6-),Anti-mu'_6+,1/2,1.776997e+00,1.266548e-02,2.250652e-02,4.927040e-15,1.335918e-10,mu'->e'nu'nu' (100.00%),Schatten
+C_6,Schale 1,Schatten-Elektron (e'_6-),Positron e'_6+,1/2,1.056609e-01,1.266548e-02,1.338245e-03,0.000000e+00,inf,stabil (100.00%),Schatten
+C_6,Schale 1,"Schatten-nu_3 (nu'_6,3)","Anti-nu'_6,3",1/2,5.024613e-11,1.266548e-02,6.363912e-13,0.000000e+00,inf,stabil (100.00%),Schatten
+C_6,Schale 1,"Schatten-nu_2 (nu'_6,2)","Anti-nu'_6,2",1/2,8.960859e-12,1.266548e-02,1.134936e-13,0.000000e+00,inf,stabil (100.00%),Schatten
+C_6,Schale 1,"Schatten-nu_1 (nu'_6,1)","Anti-nu'_6,1",1/2,2.438449e-12,1.266548e-02,3.088412e-14,0.000000e+00,inf,stabil (100.00%),Schatten
+C_6,Schale 1,"Schatten-Majorana (nu'_R,6,3)",selbstkonjugiert,1/2,9.570047e+10,1.266548e-02,1.212092e+09,2.835879e+05,2.321016e-30,nu'_R3->H'nu' (100.00%),Schatten
+C_6,Schale 1,"Schatten-Majorana (nu'_R,6,2)",selbstkonjugiert,1/2,7.725460e+10,1.266548e-02,9.784663e+08,1.132854e+05,5.810209e-30,nu'_R2->H'nu' (100.00%),Schatten
+C_6,Schale 1,"Schatten-Majorana (nu'_R,6,1)",selbstkonjugiert,1/2,4.389406e+09,1.266548e-02,5.559392e+07,8.202310e+01,8.024715e-27,nu'_R1->H'nu' (100.00%),Schatten
+C_6,Schale 1,Schatten-Higgs (H'_6),selbstkonjugiert,0,1.252470e+02,1.266548e-02,1.586313e+00,1.009464e-05,6.520411e-20,H'->W'W'* (100.00%),Schatten
+C_6,Schale 1,Schatten-Z^0 (Z'_6),selbstkonjugiert,1*,9.109028e+01,1.266548e-02,1.153702e+00,1.248892e-02,5.270368e-23,Z'->f'fbar' (100.00%),Schatten
+C_6,Schale 1,Schatten-W^+ (W'_6+),W'_6-,1*,8.030913e+01,1.266548e-02,1.017153e+00,8.558617e-03,7.690635e-23,W'+->f'fbar' (100.00%),Schatten
+C_6,Schale 1,Schatten-W^- (W'_6-),W'_6+,1*,8.030913e+01,1.266548e-02,1.017153e+00,8.558617e-03,7.690635e-23,W'-->f'fbar' (100.00%),Schatten
 C_6,Schale 1,"Schatten-Gluon (g'_6,1..8)",Oktett,1,0.000000e+00,1.266548e-02,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_6,Schale 1,"B-L-Mediator (V'_{B-L},6)",selbstkonjugiert,1*,1.056584e-01,1.266548e-02,1.338214e-03,9.745195e-12,6.754220e-14,V'_{B-L}->3 nu'nubar' (100.00%),Schatten
 C_6,Schale 1,"Schatten-Torus-Modulus (Phi'_T,6)",selbstkonjugiert,0,1.264508e+17,1.266548e-02,1.601559e+15,5.482845e+05,1.200494e-30,Phi'_T->C_c (100.00%),Schatten
 C_7,Schale 1,Schatten-Top (t'_7),Anti-t'_7,1/2,1.746371e+02,1.266548e-02,2.211862e+00,8.800719e-02,7.479071e-24,t'->W'b' (100.00%),Schatten
-C_7,Schale 1,Schatten-Bottom (b'_7),Anti-b'_7,1/2,7.012087e+01,1.266548e-02,8.881142e-01,4.846981e-07,1.357983e-18,b'->c'W'* (100.00%),Schatten
-C_7,Schale 1,Schatten-Charm (c'_7),Anti-c'_7,1/2,2.144905e+01,1.266548e-02,2.716625e-01,1.298002e-09,5.070962e-16,c'->s'W'* (100.00%),Schatten
-C_7,Schale 1,Schatten-Strange (s'_7),Anti-s'_7,1/2,1.562610e+00,1.266548e-02,1.979120e-02,1.348302e-16,4.881784e-09,s'->u'W'* (100.00%),Schatten
-C_7,Schale 1,Schatten-Down (d'_7),Anti-d'_7,1/2,2.179932e-01,1.266548e-02,2.760988e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_7,Schale 1,Schatten-Up (u'_7),Anti-u'_7,1/2,1.089966e-01,1.266548e-02,1.380494e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_7,Schale 1,Schatten-Tau (tau'_7-),Anti-tau'_7+,1/2,2.988536e+01,1.266548e-02,3.785123e-01,6.815966e-09,9.656914e-17,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_7,Schale 1,Schatten-Myon (mu'_7-),Anti-mu'_7+,1/2,1.776994e+00,1.266548e-02,2.250648e-02,4.927000e-15,1.335928e-10,mu'->e'nu'nu' (100.00%),Schatten
-C_7,Schale 1,Schatten-Elektron (e'_7-),Positron e'_7+,1/2,1.056607e-01,1.266548e-02,1.338243e-03,0.000000e+00,inf,stabil (100.00%),Schatten
-C_7,Schale 1,"Schatten-nu_3 (nu'_7,3)","Anti-nu'_7,3",1/2,5.024681e-11,1.266548e-02,6.363997e-13,0.000000e+00,inf,stabil (100.00%),Schatten
-C_7,Schale 1,"Schatten-nu_2 (nu'_7,2)","Anti-nu'_7,2",1/2,8.962573e-12,1.266548e-02,1.135153e-13,0.000000e+00,inf,stabil (100.00%),Schatten
-C_7,Schale 1,"Schatten-nu_1 (nu'_7,1)","Anti-nu'_7,1",1/2,2.451376e-12,1.266548e-02,3.104785e-14,0.000000e+00,inf,stabil (100.00%),Schatten
-C_7,Schale 1,"Schatten-Majorana (nu'_R,7,3)",selbstkonjugiert,1/2,9.569919e+10,1.266548e-02,1.212076e+09,2.839709e+05,2.317885e-30,nu'_R3->H'nu' (100.00%),Schatten
-C_7,Schale 1,"Schatten-Majorana (nu'_R,7,2)",selbstkonjugiert,1/2,7.723942e+10,1.266548e-02,9.782741e+08,1.126146e+05,5.844819e-30,nu'_R2->H'nu' (100.00%),Schatten
-C_7,Schale 1,"Schatten-Majorana (nu'_R,7,1)",selbstkonjugiert,1/2,4.384669e+09,1.266548e-02,5.553392e+07,8.193484e+01,8.033359e-27,nu'_R1->H'nu' (100.00%),Schatten
-C_7,Schale 1,Schatten-Higgs (H'_7),selbstkonjugiert,0,1.252867e+02,1.266548e-02,1.586816e+00,1.013967e-05,6.491454e-20,H'->W'W'* (100.00%),Schatten
-C_7,Schale 1,Schatten-Z^0 (Z'_7),selbstkonjugiert,1*,9.109043e+01,1.266548e-02,1.153704e+00,1.248898e-02,5.270341e-23,Z'->f'fbar' (100.00%),Schatten
-C_7,Schale 1,Schatten-W^+ (W'_7+),W'_7-,1*,8.030935e+01,1.266548e-02,1.017156e+00,8.558687e-03,7.690572e-23,W'+->f'fbar' (100.00%),Schatten
-C_7,Schale 1,Schatten-W^- (W'_7-),W'_7+,1*,8.030935e+01,1.266548e-02,1.017156e+00,8.558687e-03,7.690572e-23,W'-->f'fbar' (100.00%),Schatten
+C_7,Schale 1,Schatten-Bottom (b'_7),Anti-b'_7,1/2,7.009236e+01,1.266548e-02,8.877532e-01,4.837137e-07,1.360747e-18,b'->c'W'* (100.00%),Schatten
+C_7,Schale 1,Schatten-Charm (c'_7),Anti-c'_7,1/2,2.149782e+01,1.266548e-02,2.722801e-01,1.312825e-09,5.013707e-16,c'->s'W'* (100.00%),Schatten
+C_7,Schale 1,Schatten-Strange (s'_7),Anti-s'_7,1/2,1.562718e+00,1.266548e-02,1.979257e-02,1.348772e-16,4.880082e-09,s'->u'W'* (100.00%),Schatten
+C_7,Schale 1,Schatten-Down (d'_7),Anti-d'_7,1/2,2.179911e-01,1.266548e-02,2.760961e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_7,Schale 1,Schatten-Up (u'_7),Anti-u'_7,1/2,1.089955e-01,1.266548e-02,1.380481e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_7,Schale 1,Schatten-Tau (tau'_7-),Anti-tau'_7+,1/2,2.988541e+01,1.266548e-02,3.785130e-01,6.816021e-09,9.656835e-17,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_7,Schale 1,Schatten-Myon (mu'_7-),Anti-mu'_7+,1/2,1.776997e+00,1.266548e-02,2.250652e-02,4.927040e-15,1.335918e-10,mu'->e'nu'nu' (100.00%),Schatten
+C_7,Schale 1,Schatten-Elektron (e'_7-),Positron e'_7+,1/2,1.056609e-01,1.266548e-02,1.338245e-03,0.000000e+00,inf,stabil (100.00%),Schatten
+C_7,Schale 1,"Schatten-nu_3 (nu'_7,3)","Anti-nu'_7,3",1/2,5.024613e-11,1.266548e-02,6.363912e-13,0.000000e+00,inf,stabil (100.00%),Schatten
+C_7,Schale 1,"Schatten-nu_2 (nu'_7,2)","Anti-nu'_7,2",1/2,8.960859e-12,1.266548e-02,1.134936e-13,0.000000e+00,inf,stabil (100.00%),Schatten
+C_7,Schale 1,"Schatten-nu_1 (nu'_7,1)","Anti-nu'_7,1",1/2,2.438449e-12,1.266548e-02,3.088412e-14,0.000000e+00,inf,stabil (100.00%),Schatten
+C_7,Schale 1,"Schatten-Majorana (nu'_R,7,3)",selbstkonjugiert,1/2,9.570047e+10,1.266548e-02,1.212092e+09,2.835879e+05,2.321016e-30,nu'_R3->H'nu' (100.00%),Schatten
+C_7,Schale 1,"Schatten-Majorana (nu'_R,7,2)",selbstkonjugiert,1/2,7.725460e+10,1.266548e-02,9.784663e+08,1.132854e+05,5.810209e-30,nu'_R2->H'nu' (100.00%),Schatten
+C_7,Schale 1,"Schatten-Majorana (nu'_R,7,1)",selbstkonjugiert,1/2,4.389406e+09,1.266548e-02,5.559392e+07,8.202310e+01,8.024715e-27,nu'_R1->H'nu' (100.00%),Schatten
+C_7,Schale 1,Schatten-Higgs (H'_7),selbstkonjugiert,0,1.252470e+02,1.266548e-02,1.586313e+00,1.009464e-05,6.520411e-20,H'->W'W'* (100.00%),Schatten
+C_7,Schale 1,Schatten-Z^0 (Z'_7),selbstkonjugiert,1*,9.109028e+01,1.266548e-02,1.153702e+00,1.248892e-02,5.270368e-23,Z'->f'fbar' (100.00%),Schatten
+C_7,Schale 1,Schatten-W^+ (W'_7+),W'_7-,1*,8.030913e+01,1.266548e-02,1.017153e+00,8.558617e-03,7.690635e-23,W'+->f'fbar' (100.00%),Schatten
+C_7,Schale 1,Schatten-W^- (W'_7-),W'_7+,1*,8.030913e+01,1.266548e-02,1.017153e+00,8.558617e-03,7.690635e-23,W'-->f'fbar' (100.00%),Schatten
 C_7,Schale 1,"Schatten-Gluon (g'_7,1..8)",Oktett,1,0.000000e+00,1.266548e-02,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_7,Schale 1,"B-L-Mediator (V'_{B-L},7)",selbstkonjugiert,1*,1.056584e-01,1.266548e-02,1.338214e-03,9.745195e-12,6.754220e-14,V'_{B-L}->3 nu'nubar' (100.00%),Schatten
 C_7,Schale 1,"Schatten-Torus-Modulus (Phi'_T,7)",selbstkonjugiert,0,1.264508e+17,1.266548e-02,1.601559e+15,5.482845e+05,1.200494e-30,Phi'_T->C_c (100.00%),Schatten
 C_8,Schale 1,Schatten-Top (t'_8),Anti-t'_8,1/2,1.746371e+02,1.266548e-02,2.211862e+00,8.800719e-02,7.479071e-24,t'->W'b' (100.00%),Schatten
-C_8,Schale 1,Schatten-Bottom (b'_8),Anti-b'_8,1/2,7.012087e+01,1.266548e-02,8.881142e-01,4.846981e-07,1.357983e-18,b'->c'W'* (100.00%),Schatten
-C_8,Schale 1,Schatten-Charm (c'_8),Anti-c'_8,1/2,2.144905e+01,1.266548e-02,2.716625e-01,1.298002e-09,5.070962e-16,c'->s'W'* (100.00%),Schatten
-C_8,Schale 1,Schatten-Strange (s'_8),Anti-s'_8,1/2,1.562610e+00,1.266548e-02,1.979120e-02,1.348302e-16,4.881784e-09,s'->u'W'* (100.00%),Schatten
-C_8,Schale 1,Schatten-Down (d'_8),Anti-d'_8,1/2,2.179932e-01,1.266548e-02,2.760988e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_8,Schale 1,Schatten-Up (u'_8),Anti-u'_8,1/2,1.089966e-01,1.266548e-02,1.380494e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_8,Schale 1,Schatten-Tau (tau'_8-),Anti-tau'_8+,1/2,2.988536e+01,1.266548e-02,3.785123e-01,6.815966e-09,9.656914e-17,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_8,Schale 1,Schatten-Myon (mu'_8-),Anti-mu'_8+,1/2,1.776994e+00,1.266548e-02,2.250648e-02,4.927000e-15,1.335928e-10,mu'->e'nu'nu' (100.00%),Schatten
-C_8,Schale 1,Schatten-Elektron (e'_8-),Positron e'_8+,1/2,1.056607e-01,1.266548e-02,1.338243e-03,0.000000e+00,inf,stabil (100.00%),Schatten
-C_8,Schale 1,"Schatten-nu_3 (nu'_8,3)","Anti-nu'_8,3",1/2,5.024681e-11,1.266548e-02,6.363997e-13,0.000000e+00,inf,stabil (100.00%),Schatten
-C_8,Schale 1,"Schatten-nu_2 (nu'_8,2)","Anti-nu'_8,2",1/2,8.962573e-12,1.266548e-02,1.135153e-13,0.000000e+00,inf,stabil (100.00%),Schatten
-C_8,Schale 1,"Schatten-nu_1 (nu'_8,1)","Anti-nu'_8,1",1/2,2.451376e-12,1.266548e-02,3.104785e-14,0.000000e+00,inf,stabil (100.00%),Schatten
-C_8,Schale 1,"Schatten-Majorana (nu'_R,8,3)",selbstkonjugiert,1/2,9.569919e+10,1.266548e-02,1.212076e+09,2.839709e+05,2.317885e-30,nu'_R3->H'nu' (100.00%),Schatten
-C_8,Schale 1,"Schatten-Majorana (nu'_R,8,2)",selbstkonjugiert,1/2,7.723942e+10,1.266548e-02,9.782741e+08,1.126146e+05,5.844819e-30,nu'_R2->H'nu' (100.00%),Schatten
-C_8,Schale 1,"Schatten-Majorana (nu'_R,8,1)",selbstkonjugiert,1/2,4.384669e+09,1.266548e-02,5.553392e+07,8.193484e+01,8.033359e-27,nu'_R1->H'nu' (100.00%),Schatten
-C_8,Schale 1,Schatten-Higgs (H'_8),selbstkonjugiert,0,1.252867e+02,1.266548e-02,1.586816e+00,1.013967e-05,6.491454e-20,H'->W'W'* (100.00%),Schatten
-C_8,Schale 1,Schatten-Z^0 (Z'_8),selbstkonjugiert,1*,9.109043e+01,1.266548e-02,1.153704e+00,1.248898e-02,5.270341e-23,Z'->f'fbar' (100.00%),Schatten
-C_8,Schale 1,Schatten-W^+ (W'_8+),W'_8-,1*,8.030935e+01,1.266548e-02,1.017156e+00,8.558687e-03,7.690572e-23,W'+->f'fbar' (100.00%),Schatten
-C_8,Schale 1,Schatten-W^- (W'_8-),W'_8+,1*,8.030935e+01,1.266548e-02,1.017156e+00,8.558687e-03,7.690572e-23,W'-->f'fbar' (100.00%),Schatten
+C_8,Schale 1,Schatten-Bottom (b'_8),Anti-b'_8,1/2,7.009236e+01,1.266548e-02,8.877532e-01,4.837137e-07,1.360747e-18,b'->c'W'* (100.00%),Schatten
+C_8,Schale 1,Schatten-Charm (c'_8),Anti-c'_8,1/2,2.149782e+01,1.266548e-02,2.722801e-01,1.312825e-09,5.013707e-16,c'->s'W'* (100.00%),Schatten
+C_8,Schale 1,Schatten-Strange (s'_8),Anti-s'_8,1/2,1.562718e+00,1.266548e-02,1.979257e-02,1.348772e-16,4.880082e-09,s'->u'W'* (100.00%),Schatten
+C_8,Schale 1,Schatten-Down (d'_8),Anti-d'_8,1/2,2.179911e-01,1.266548e-02,2.760961e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_8,Schale 1,Schatten-Up (u'_8),Anti-u'_8,1/2,1.089955e-01,1.266548e-02,1.380481e-03,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_8,Schale 1,Schatten-Tau (tau'_8-),Anti-tau'_8+,1/2,2.988541e+01,1.266548e-02,3.785130e-01,6.816021e-09,9.656835e-17,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_8,Schale 1,Schatten-Myon (mu'_8-),Anti-mu'_8+,1/2,1.776997e+00,1.266548e-02,2.250652e-02,4.927040e-15,1.335918e-10,mu'->e'nu'nu' (100.00%),Schatten
+C_8,Schale 1,Schatten-Elektron (e'_8-),Positron e'_8+,1/2,1.056609e-01,1.266548e-02,1.338245e-03,0.000000e+00,inf,stabil (100.00%),Schatten
+C_8,Schale 1,"Schatten-nu_3 (nu'_8,3)","Anti-nu'_8,3",1/2,5.024613e-11,1.266548e-02,6.363912e-13,0.000000e+00,inf,stabil (100.00%),Schatten
+C_8,Schale 1,"Schatten-nu_2 (nu'_8,2)","Anti-nu'_8,2",1/2,8.960859e-12,1.266548e-02,1.134936e-13,0.000000e+00,inf,stabil (100.00%),Schatten
+C_8,Schale 1,"Schatten-nu_1 (nu'_8,1)","Anti-nu'_8,1",1/2,2.438449e-12,1.266548e-02,3.088412e-14,0.000000e+00,inf,stabil (100.00%),Schatten
+C_8,Schale 1,"Schatten-Majorana (nu'_R,8,3)",selbstkonjugiert,1/2,9.570047e+10,1.266548e-02,1.212092e+09,2.835879e+05,2.321016e-30,nu'_R3->H'nu' (100.00%),Schatten
+C_8,Schale 1,"Schatten-Majorana (nu'_R,8,2)",selbstkonjugiert,1/2,7.725460e+10,1.266548e-02,9.784663e+08,1.132854e+05,5.810209e-30,nu'_R2->H'nu' (100.00%),Schatten
+C_8,Schale 1,"Schatten-Majorana (nu'_R,8,1)",selbstkonjugiert,1/2,4.389406e+09,1.266548e-02,5.559392e+07,8.202310e+01,8.024715e-27,nu'_R1->H'nu' (100.00%),Schatten
+C_8,Schale 1,Schatten-Higgs (H'_8),selbstkonjugiert,0,1.252470e+02,1.266548e-02,1.586313e+00,1.009464e-05,6.520411e-20,H'->W'W'* (100.00%),Schatten
+C_8,Schale 1,Schatten-Z^0 (Z'_8),selbstkonjugiert,1*,9.109028e+01,1.266548e-02,1.153702e+00,1.248892e-02,5.270368e-23,Z'->f'fbar' (100.00%),Schatten
+C_8,Schale 1,Schatten-W^+ (W'_8+),W'_8-,1*,8.030913e+01,1.266548e-02,1.017153e+00,8.558617e-03,7.690635e-23,W'+->f'fbar' (100.00%),Schatten
+C_8,Schale 1,Schatten-W^- (W'_8-),W'_8+,1*,8.030913e+01,1.266548e-02,1.017153e+00,8.558617e-03,7.690635e-23,W'-->f'fbar' (100.00%),Schatten
 C_8,Schale 1,"Schatten-Gluon (g'_8,1..8)",Oktett,1,0.000000e+00,1.266548e-02,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_8,Schale 1,"B-L-Mediator (V'_{B-L},8)",selbstkonjugiert,1*,1.056584e-01,1.266548e-02,1.338214e-03,9.745195e-12,6.754220e-14,V'_{B-L}->3 nu'nubar' (100.00%),Schatten
 C_8,Schale 1,"Schatten-Torus-Modulus (Phi'_T,8)",selbstkonjugiert,0,1.264508e+17,1.266548e-02,1.601559e+15,5.482845e+05,1.200494e-30,Phi'_T->C_c (100.00%),Schatten
 C_9,Schale 2,Schatten-Top (t'_9),Anti-t'_9,1/2,1.746371e+02,3.286715e-07,5.739824e-05,2.283803e-06,2.882087e-19,t'->W'b' (100.00%),Schatten
-C_9,Schale 2,Schatten-Bottom (b'_9),Anti-b'_9,1/2,7.012087e+01,3.286715e-07,2.304673e-05,1.257801e-11,5.233038e-14,b'->c'W'* (100.00%),Schatten
-C_9,Schale 2,Schatten-Charm (c'_9),Anti-c'_9,1/2,2.144905e+01,3.286715e-07,7.049693e-06,3.368341e-14,1.954113e-11,c'->s'W'* (100.00%),Schatten
-C_9,Schale 2,Schatten-Strange (s'_9),Anti-s'_9,1/2,1.562610e+00,3.286715e-07,5.135854e-07,3.498869e-21,1.881213e-04,s'->u'W'* (100.00%),Schatten
-C_9,Schale 2,Schatten-Down (d'_9),Anti-d'_9,1/2,2.179932e-01,3.286715e-07,7.164817e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_9,Schale 2,Schatten-Up (u'_9),Anti-u'_9,1/2,1.089966e-01,3.286715e-07,3.582409e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_9,Schale 2,Schatten-Tau (tau'_9-),Anti-tau'_9+,1/2,2.988536e+01,3.286715e-07,9.822468e-06,1.768756e-13,3.721327e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_9,Schale 2,Schatten-Myon (mu'_9-),Anti-mu'_9+,1/2,1.776994e+00,3.286715e-07,5.840474e-07,1.278566e-19,5.148048e-06,mu'->e'nu'nu' (100.00%),Schatten
-C_9,Schale 2,Schatten-Elektron (e'_9-),Positron e'_9+,1/2,1.056607e-01,3.286715e-07,3.472767e-08,0.000000e+00,inf,stabil (100.00%),Schatten
-C_9,Schale 2,"Schatten-nu_3 (nu'_9,3)","Anti-nu'_9,3",1/2,5.024681e-11,3.286715e-07,1.651469e-17,0.000000e+00,inf,stabil (100.00%),Schatten
-C_9,Schale 2,"Schatten-nu_2 (nu'_9,2)","Anti-nu'_9,2",1/2,8.962573e-12,3.286715e-07,2.945743e-18,0.000000e+00,inf,stabil (100.00%),Schatten
-C_9,Schale 2,"Schatten-nu_1 (nu'_9,1)","Anti-nu'_9,1",1/2,2.451376e-12,3.286715e-07,8.056976e-19,0.000000e+00,inf,stabil (100.00%),Schatten
-C_9,Schale 2,"Schatten-Majorana (nu'_R,9,3)",selbstkonjugiert,1/2,9.569919e+10,3.286715e-07,3.145360e+04,7.369100e+00,8.932053e-26,nu'_R3->H'nu' (100.00%),Schatten
-C_9,Schale 2,"Schatten-Majorana (nu'_R,9,2)",selbstkonjugiert,1/2,7.723942e+10,3.286715e-07,2.538640e+04,2.922370e+00,2.252322e-25,nu'_R2->H'nu' (100.00%),Schatten
-C_9,Schale 2,"Schatten-Majorana (nu'_R,9,1)",selbstkonjugiert,1/2,4.384669e+09,3.286715e-07,1.441116e+03,2.126225e-03,3.095684e-22,nu'_R1->H'nu' (100.00%),Schatten
-C_9,Schale 2,Schatten-Higgs (H'_9),selbstkonjugiert,0,1.252867e+02,3.286715e-07,4.117819e-05,2.631263e-10,2.501505e-15,H'->W'W'* (100.00%),Schatten
-C_9,Schale 2,Schatten-Z^0 (Z'_9),selbstkonjugiert,1*,9.109043e+01,3.286715e-07,2.993883e-05,3.240915e-07,2.030945e-18,Z'->f'fbar' (100.00%),Schatten
-C_9,Schale 2,Schatten-W^+ (W'_9+),W'_9-,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'+->f'fbar' (100.00%),Schatten
-C_9,Schale 2,Schatten-W^- (W'_9-),W'_9+,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'-->f'fbar' (100.00%),Schatten
+C_9,Schale 2,Schatten-Bottom (b'_9),Anti-b'_9,1/2,7.009236e+01,3.286715e-07,2.303737e-05,1.255246e-11,5.243688e-14,b'->c'W'* (100.00%),Schatten
+C_9,Schale 2,Schatten-Charm (c'_9),Anti-c'_9,1/2,2.149782e+01,3.286715e-07,7.065721e-06,3.406806e-14,1.932050e-11,c'->s'W'* (100.00%),Schatten
+C_9,Schale 2,Schatten-Strange (s'_9),Anti-s'_9,1/2,1.562718e+00,3.286715e-07,5.136209e-07,3.500090e-21,1.880557e-04,s'->u'W'* (100.00%),Schatten
+C_9,Schale 2,Schatten-Down (d'_9),Anti-d'_9,1/2,2.179911e-01,3.286715e-07,7.164747e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_9,Schale 2,Schatten-Up (u'_9),Anti-u'_9,1/2,1.089955e-01,3.286715e-07,3.582374e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_9,Schale 2,Schatten-Tau (tau'_9-),Anti-tau'_9+,1/2,2.988541e+01,3.286715e-07,9.822484e-06,1.768771e-13,3.721296e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_9,Schale 2,Schatten-Myon (mu'_9-),Anti-mu'_9+,1/2,1.776997e+00,3.286715e-07,5.840484e-07,1.278576e-19,5.148007e-06,mu'->e'nu'nu' (100.00%),Schatten
+C_9,Schale 2,Schatten-Elektron (e'_9-),Positron e'_9+,1/2,1.056609e-01,3.286715e-07,3.472772e-08,0.000000e+00,inf,stabil (100.00%),Schatten
+C_9,Schale 2,"Schatten-nu_3 (nu'_9,3)","Anti-nu'_9,3",1/2,5.024613e-11,3.286715e-07,1.651447e-17,0.000000e+00,inf,stabil (100.00%),Schatten
+C_9,Schale 2,"Schatten-nu_2 (nu'_9,2)","Anti-nu'_9,2",1/2,8.960859e-12,3.286715e-07,2.945179e-18,0.000000e+00,inf,stabil (100.00%),Schatten
+C_9,Schale 2,"Schatten-nu_1 (nu'_9,1)","Anti-nu'_9,1",1/2,2.438449e-12,3.286715e-07,8.014488e-19,0.000000e+00,inf,stabil (100.00%),Schatten
+C_9,Schale 2,"Schatten-Majorana (nu'_R,9,3)",selbstkonjugiert,1/2,9.570047e+10,3.286715e-07,3.145402e+04,7.359161e+00,8.944117e-26,nu'_R3->H'nu' (100.00%),Schatten
+C_9,Schale 2,"Schatten-Majorana (nu'_R,9,2)",selbstkonjugiert,1/2,7.725460e+10,3.286715e-07,2.539139e+04,2.939778e+00,2.238985e-25,nu'_R2->H'nu' (100.00%),Schatten
+C_9,Schale 2,"Schatten-Majorana (nu'_R,9,1)",selbstkonjugiert,1/2,4.389406e+09,3.286715e-07,1.442673e+03,2.128515e-03,3.092353e-22,nu'_R1->H'nu' (100.00%),Schatten
+C_9,Schale 2,Schatten-Higgs (H'_9),selbstkonjugiert,0,1.252470e+02,3.286715e-07,4.116513e-05,2.619578e-10,2.512664e-15,H'->W'W'* (100.00%),Schatten
+C_9,Schale 2,Schatten-Z^0 (Z'_9),selbstkonjugiert,1*,9.109028e+01,3.286715e-07,2.993878e-05,3.240898e-07,2.030955e-18,Z'->f'fbar' (100.00%),Schatten
+C_9,Schale 2,Schatten-W^+ (W'_9+),W'_9-,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'+->f'fbar' (100.00%),Schatten
+C_9,Schale 2,Schatten-W^- (W'_9-),W'_9+,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'-->f'fbar' (100.00%),Schatten
 C_9,Schale 2,"Schatten-Gluon (g'_9,1..8)",Oktett,1,0.000000e+00,3.286715e-07,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_9,Schale 2,"B-L-Mediator (V'_{B-L},9)",selbstkonjugiert,1*,4.038734e-01,3.286715e-07,1.327417e-07,2.324647e-14,2.831449e-11,V'_{B-L}->3 nu'nubar' (60.76%); V'_{B-L}->e'+e'- (39.24%),Schatten
 C_9,Schale 2,"Schatten-Torus-Modulus (Phi'_T,9)",selbstkonjugiert,0,1.264508e+17,3.286715e-07,4.156076e+10,9.581370e-09,6.869706e-17,Phi'_T->C_c (100.00%),Schatten
 C_10,Schale 2,Schatten-Top (t'_10),Anti-t'_10,1/2,1.746371e+02,3.286715e-07,5.739824e-05,2.283803e-06,2.882087e-19,t'->W'b' (100.00%),Schatten
-C_10,Schale 2,Schatten-Bottom (b'_10),Anti-b'_10,1/2,7.012087e+01,3.286715e-07,2.304673e-05,1.257801e-11,5.233038e-14,b'->c'W'* (100.00%),Schatten
-C_10,Schale 2,Schatten-Charm (c'_10),Anti-c'_10,1/2,2.144905e+01,3.286715e-07,7.049693e-06,3.368341e-14,1.954113e-11,c'->s'W'* (100.00%),Schatten
-C_10,Schale 2,Schatten-Strange (s'_10),Anti-s'_10,1/2,1.562610e+00,3.286715e-07,5.135854e-07,3.498869e-21,1.881213e-04,s'->u'W'* (100.00%),Schatten
-C_10,Schale 2,Schatten-Down (d'_10),Anti-d'_10,1/2,2.179932e-01,3.286715e-07,7.164817e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_10,Schale 2,Schatten-Up (u'_10),Anti-u'_10,1/2,1.089966e-01,3.286715e-07,3.582409e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_10,Schale 2,Schatten-Tau (tau'_10-),Anti-tau'_10+,1/2,2.988536e+01,3.286715e-07,9.822468e-06,1.768756e-13,3.721327e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_10,Schale 2,Schatten-Myon (mu'_10-),Anti-mu'_10+,1/2,1.776994e+00,3.286715e-07,5.840474e-07,1.278566e-19,5.148048e-06,mu'->e'nu'nu' (100.00%),Schatten
-C_10,Schale 2,Schatten-Elektron (e'_10-),Positron e'_10+,1/2,1.056607e-01,3.286715e-07,3.472767e-08,0.000000e+00,inf,stabil (100.00%),Schatten
-C_10,Schale 2,"Schatten-nu_3 (nu'_10,3)","Anti-nu'_10,3",1/2,5.024681e-11,3.286715e-07,1.651469e-17,0.000000e+00,inf,stabil (100.00%),Schatten
-C_10,Schale 2,"Schatten-nu_2 (nu'_10,2)","Anti-nu'_10,2",1/2,8.962573e-12,3.286715e-07,2.945743e-18,0.000000e+00,inf,stabil (100.00%),Schatten
-C_10,Schale 2,"Schatten-nu_1 (nu'_10,1)","Anti-nu'_10,1",1/2,2.451376e-12,3.286715e-07,8.056976e-19,0.000000e+00,inf,stabil (100.00%),Schatten
-C_10,Schale 2,"Schatten-Majorana (nu'_R,10,3)",selbstkonjugiert,1/2,9.569919e+10,3.286715e-07,3.145360e+04,7.369100e+00,8.932053e-26,nu'_R3->H'nu' (100.00%),Schatten
-C_10,Schale 2,"Schatten-Majorana (nu'_R,10,2)",selbstkonjugiert,1/2,7.723942e+10,3.286715e-07,2.538640e+04,2.922370e+00,2.252322e-25,nu'_R2->H'nu' (100.00%),Schatten
-C_10,Schale 2,"Schatten-Majorana (nu'_R,10,1)",selbstkonjugiert,1/2,4.384669e+09,3.286715e-07,1.441116e+03,2.126225e-03,3.095684e-22,nu'_R1->H'nu' (100.00%),Schatten
-C_10,Schale 2,Schatten-Higgs (H'_10),selbstkonjugiert,0,1.252867e+02,3.286715e-07,4.117819e-05,2.631263e-10,2.501505e-15,H'->W'W'* (100.00%),Schatten
-C_10,Schale 2,Schatten-Z^0 (Z'_10),selbstkonjugiert,1*,9.109043e+01,3.286715e-07,2.993883e-05,3.240915e-07,2.030945e-18,Z'->f'fbar' (100.00%),Schatten
-C_10,Schale 2,Schatten-W^+ (W'_10+),W'_10-,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'+->f'fbar' (100.00%),Schatten
-C_10,Schale 2,Schatten-W^- (W'_10-),W'_10+,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'-->f'fbar' (100.00%),Schatten
+C_10,Schale 2,Schatten-Bottom (b'_10),Anti-b'_10,1/2,7.009236e+01,3.286715e-07,2.303737e-05,1.255246e-11,5.243688e-14,b'->c'W'* (100.00%),Schatten
+C_10,Schale 2,Schatten-Charm (c'_10),Anti-c'_10,1/2,2.149782e+01,3.286715e-07,7.065721e-06,3.406806e-14,1.932050e-11,c'->s'W'* (100.00%),Schatten
+C_10,Schale 2,Schatten-Strange (s'_10),Anti-s'_10,1/2,1.562718e+00,3.286715e-07,5.136209e-07,3.500090e-21,1.880557e-04,s'->u'W'* (100.00%),Schatten
+C_10,Schale 2,Schatten-Down (d'_10),Anti-d'_10,1/2,2.179911e-01,3.286715e-07,7.164747e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_10,Schale 2,Schatten-Up (u'_10),Anti-u'_10,1/2,1.089955e-01,3.286715e-07,3.582374e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_10,Schale 2,Schatten-Tau (tau'_10-),Anti-tau'_10+,1/2,2.988541e+01,3.286715e-07,9.822484e-06,1.768771e-13,3.721296e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_10,Schale 2,Schatten-Myon (mu'_10-),Anti-mu'_10+,1/2,1.776997e+00,3.286715e-07,5.840484e-07,1.278576e-19,5.148007e-06,mu'->e'nu'nu' (100.00%),Schatten
+C_10,Schale 2,Schatten-Elektron (e'_10-),Positron e'_10+,1/2,1.056609e-01,3.286715e-07,3.472772e-08,0.000000e+00,inf,stabil (100.00%),Schatten
+C_10,Schale 2,"Schatten-nu_3 (nu'_10,3)","Anti-nu'_10,3",1/2,5.024613e-11,3.286715e-07,1.651447e-17,0.000000e+00,inf,stabil (100.00%),Schatten
+C_10,Schale 2,"Schatten-nu_2 (nu'_10,2)","Anti-nu'_10,2",1/2,8.960859e-12,3.286715e-07,2.945179e-18,0.000000e+00,inf,stabil (100.00%),Schatten
+C_10,Schale 2,"Schatten-nu_1 (nu'_10,1)","Anti-nu'_10,1",1/2,2.438449e-12,3.286715e-07,8.014488e-19,0.000000e+00,inf,stabil (100.00%),Schatten
+C_10,Schale 2,"Schatten-Majorana (nu'_R,10,3)",selbstkonjugiert,1/2,9.570047e+10,3.286715e-07,3.145402e+04,7.359161e+00,8.944117e-26,nu'_R3->H'nu' (100.00%),Schatten
+C_10,Schale 2,"Schatten-Majorana (nu'_R,10,2)",selbstkonjugiert,1/2,7.725460e+10,3.286715e-07,2.539139e+04,2.939778e+00,2.238985e-25,nu'_R2->H'nu' (100.00%),Schatten
+C_10,Schale 2,"Schatten-Majorana (nu'_R,10,1)",selbstkonjugiert,1/2,4.389406e+09,3.286715e-07,1.442673e+03,2.128515e-03,3.092353e-22,nu'_R1->H'nu' (100.00%),Schatten
+C_10,Schale 2,Schatten-Higgs (H'_10),selbstkonjugiert,0,1.252470e+02,3.286715e-07,4.116513e-05,2.619578e-10,2.512664e-15,H'->W'W'* (100.00%),Schatten
+C_10,Schale 2,Schatten-Z^0 (Z'_10),selbstkonjugiert,1*,9.109028e+01,3.286715e-07,2.993878e-05,3.240898e-07,2.030955e-18,Z'->f'fbar' (100.00%),Schatten
+C_10,Schale 2,Schatten-W^+ (W'_10+),W'_10-,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'+->f'fbar' (100.00%),Schatten
+C_10,Schale 2,Schatten-W^- (W'_10-),W'_10+,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'-->f'fbar' (100.00%),Schatten
 C_10,Schale 2,"Schatten-Gluon (g'_10,1..8)",Oktett,1,0.000000e+00,3.286715e-07,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_10,Schale 2,"B-L-Mediator (V'_{B-L},10)",selbstkonjugiert,1*,4.038734e-01,3.286715e-07,1.327417e-07,2.324647e-14,2.831449e-11,V'_{B-L}->3 nu'nubar' (60.76%); V'_{B-L}->e'+e'- (39.24%),Schatten
 C_10,Schale 2,"Schatten-Torus-Modulus (Phi'_T,10)",selbstkonjugiert,0,1.264508e+17,3.286715e-07,4.156076e+10,9.581370e-09,6.869706e-17,Phi'_T->C_c (100.00%),Schatten
 C_11,Schale 2,Schatten-Top (t'_11),Anti-t'_11,1/2,1.746371e+02,3.286715e-07,5.739824e-05,2.283803e-06,2.882087e-19,t'->W'b' (100.00%),Schatten
-C_11,Schale 2,Schatten-Bottom (b'_11),Anti-b'_11,1/2,7.012087e+01,3.286715e-07,2.304673e-05,1.257801e-11,5.233038e-14,b'->c'W'* (100.00%),Schatten
-C_11,Schale 2,Schatten-Charm (c'_11),Anti-c'_11,1/2,2.144905e+01,3.286715e-07,7.049693e-06,3.368341e-14,1.954113e-11,c'->s'W'* (100.00%),Schatten
-C_11,Schale 2,Schatten-Strange (s'_11),Anti-s'_11,1/2,1.562610e+00,3.286715e-07,5.135854e-07,3.498869e-21,1.881213e-04,s'->u'W'* (100.00%),Schatten
-C_11,Schale 2,Schatten-Down (d'_11),Anti-d'_11,1/2,2.179932e-01,3.286715e-07,7.164817e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_11,Schale 2,Schatten-Up (u'_11),Anti-u'_11,1/2,1.089966e-01,3.286715e-07,3.582409e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_11,Schale 2,Schatten-Tau (tau'_11-),Anti-tau'_11+,1/2,2.988536e+01,3.286715e-07,9.822468e-06,1.768756e-13,3.721327e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_11,Schale 2,Schatten-Myon (mu'_11-),Anti-mu'_11+,1/2,1.776994e+00,3.286715e-07,5.840474e-07,1.278566e-19,5.148048e-06,mu'->e'nu'nu' (100.00%),Schatten
-C_11,Schale 2,Schatten-Elektron (e'_11-),Positron e'_11+,1/2,1.056607e-01,3.286715e-07,3.472767e-08,0.000000e+00,inf,stabil (100.00%),Schatten
-C_11,Schale 2,"Schatten-nu_3 (nu'_11,3)","Anti-nu'_11,3",1/2,5.024681e-11,3.286715e-07,1.651469e-17,0.000000e+00,inf,stabil (100.00%),Schatten
-C_11,Schale 2,"Schatten-nu_2 (nu'_11,2)","Anti-nu'_11,2",1/2,8.962573e-12,3.286715e-07,2.945743e-18,0.000000e+00,inf,stabil (100.00%),Schatten
-C_11,Schale 2,"Schatten-nu_1 (nu'_11,1)","Anti-nu'_11,1",1/2,2.451376e-12,3.286715e-07,8.056976e-19,0.000000e+00,inf,stabil (100.00%),Schatten
-C_11,Schale 2,"Schatten-Majorana (nu'_R,11,3)",selbstkonjugiert,1/2,9.569919e+10,3.286715e-07,3.145360e+04,7.369100e+00,8.932053e-26,nu'_R3->H'nu' (100.00%),Schatten
-C_11,Schale 2,"Schatten-Majorana (nu'_R,11,2)",selbstkonjugiert,1/2,7.723942e+10,3.286715e-07,2.538640e+04,2.922370e+00,2.252322e-25,nu'_R2->H'nu' (100.00%),Schatten
-C_11,Schale 2,"Schatten-Majorana (nu'_R,11,1)",selbstkonjugiert,1/2,4.384669e+09,3.286715e-07,1.441116e+03,2.126225e-03,3.095684e-22,nu'_R1->H'nu' (100.00%),Schatten
-C_11,Schale 2,Schatten-Higgs (H'_11),selbstkonjugiert,0,1.252867e+02,3.286715e-07,4.117819e-05,2.631263e-10,2.501505e-15,H'->W'W'* (100.00%),Schatten
-C_11,Schale 2,Schatten-Z^0 (Z'_11),selbstkonjugiert,1*,9.109043e+01,3.286715e-07,2.993883e-05,3.240915e-07,2.030945e-18,Z'->f'fbar' (100.00%),Schatten
-C_11,Schale 2,Schatten-W^+ (W'_11+),W'_11-,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'+->f'fbar' (100.00%),Schatten
-C_11,Schale 2,Schatten-W^- (W'_11-),W'_11+,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'-->f'fbar' (100.00%),Schatten
+C_11,Schale 2,Schatten-Bottom (b'_11),Anti-b'_11,1/2,7.009236e+01,3.286715e-07,2.303737e-05,1.255246e-11,5.243688e-14,b'->c'W'* (100.00%),Schatten
+C_11,Schale 2,Schatten-Charm (c'_11),Anti-c'_11,1/2,2.149782e+01,3.286715e-07,7.065721e-06,3.406806e-14,1.932050e-11,c'->s'W'* (100.00%),Schatten
+C_11,Schale 2,Schatten-Strange (s'_11),Anti-s'_11,1/2,1.562718e+00,3.286715e-07,5.136209e-07,3.500090e-21,1.880557e-04,s'->u'W'* (100.00%),Schatten
+C_11,Schale 2,Schatten-Down (d'_11),Anti-d'_11,1/2,2.179911e-01,3.286715e-07,7.164747e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_11,Schale 2,Schatten-Up (u'_11),Anti-u'_11,1/2,1.089955e-01,3.286715e-07,3.582374e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_11,Schale 2,Schatten-Tau (tau'_11-),Anti-tau'_11+,1/2,2.988541e+01,3.286715e-07,9.822484e-06,1.768771e-13,3.721296e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_11,Schale 2,Schatten-Myon (mu'_11-),Anti-mu'_11+,1/2,1.776997e+00,3.286715e-07,5.840484e-07,1.278576e-19,5.148007e-06,mu'->e'nu'nu' (100.00%),Schatten
+C_11,Schale 2,Schatten-Elektron (e'_11-),Positron e'_11+,1/2,1.056609e-01,3.286715e-07,3.472772e-08,0.000000e+00,inf,stabil (100.00%),Schatten
+C_11,Schale 2,"Schatten-nu_3 (nu'_11,3)","Anti-nu'_11,3",1/2,5.024613e-11,3.286715e-07,1.651447e-17,0.000000e+00,inf,stabil (100.00%),Schatten
+C_11,Schale 2,"Schatten-nu_2 (nu'_11,2)","Anti-nu'_11,2",1/2,8.960859e-12,3.286715e-07,2.945179e-18,0.000000e+00,inf,stabil (100.00%),Schatten
+C_11,Schale 2,"Schatten-nu_1 (nu'_11,1)","Anti-nu'_11,1",1/2,2.438449e-12,3.286715e-07,8.014488e-19,0.000000e+00,inf,stabil (100.00%),Schatten
+C_11,Schale 2,"Schatten-Majorana (nu'_R,11,3)",selbstkonjugiert,1/2,9.570047e+10,3.286715e-07,3.145402e+04,7.359161e+00,8.944117e-26,nu'_R3->H'nu' (100.00%),Schatten
+C_11,Schale 2,"Schatten-Majorana (nu'_R,11,2)",selbstkonjugiert,1/2,7.725460e+10,3.286715e-07,2.539139e+04,2.939778e+00,2.238985e-25,nu'_R2->H'nu' (100.00%),Schatten
+C_11,Schale 2,"Schatten-Majorana (nu'_R,11,1)",selbstkonjugiert,1/2,4.389406e+09,3.286715e-07,1.442673e+03,2.128515e-03,3.092353e-22,nu'_R1->H'nu' (100.00%),Schatten
+C_11,Schale 2,Schatten-Higgs (H'_11),selbstkonjugiert,0,1.252470e+02,3.286715e-07,4.116513e-05,2.619578e-10,2.512664e-15,H'->W'W'* (100.00%),Schatten
+C_11,Schale 2,Schatten-Z^0 (Z'_11),selbstkonjugiert,1*,9.109028e+01,3.286715e-07,2.993878e-05,3.240898e-07,2.030955e-18,Z'->f'fbar' (100.00%),Schatten
+C_11,Schale 2,Schatten-W^+ (W'_11+),W'_11-,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'+->f'fbar' (100.00%),Schatten
+C_11,Schale 2,Schatten-W^- (W'_11-),W'_11+,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'-->f'fbar' (100.00%),Schatten
 C_11,Schale 2,"Schatten-Gluon (g'_11,1..8)",Oktett,1,0.000000e+00,3.286715e-07,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_11,Schale 2,"B-L-Mediator (V'_{B-L},11)",selbstkonjugiert,1*,4.038734e-01,3.286715e-07,1.327417e-07,2.324647e-14,2.831449e-11,V'_{B-L}->3 nu'nubar' (60.76%); V'_{B-L}->e'+e'- (39.24%),Schatten
 C_11,Schale 2,"Schatten-Torus-Modulus (Phi'_T,11)",selbstkonjugiert,0,1.264508e+17,3.286715e-07,4.156076e+10,9.581370e-09,6.869706e-17,Phi'_T->C_c (100.00%),Schatten
 C_12,Schale 2,Schatten-Top (t'_12),Anti-t'_12,1/2,1.746371e+02,3.286715e-07,5.739824e-05,2.283803e-06,2.882087e-19,t'->W'b' (100.00%),Schatten
-C_12,Schale 2,Schatten-Bottom (b'_12),Anti-b'_12,1/2,7.012087e+01,3.286715e-07,2.304673e-05,1.257801e-11,5.233038e-14,b'->c'W'* (100.00%),Schatten
-C_12,Schale 2,Schatten-Charm (c'_12),Anti-c'_12,1/2,2.144905e+01,3.286715e-07,7.049693e-06,3.368341e-14,1.954113e-11,c'->s'W'* (100.00%),Schatten
-C_12,Schale 2,Schatten-Strange (s'_12),Anti-s'_12,1/2,1.562610e+00,3.286715e-07,5.135854e-07,3.498869e-21,1.881213e-04,s'->u'W'* (100.00%),Schatten
-C_12,Schale 2,Schatten-Down (d'_12),Anti-d'_12,1/2,2.179932e-01,3.286715e-07,7.164817e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_12,Schale 2,Schatten-Up (u'_12),Anti-u'_12,1/2,1.089966e-01,3.286715e-07,3.582409e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_12,Schale 2,Schatten-Tau (tau'_12-),Anti-tau'_12+,1/2,2.988536e+01,3.286715e-07,9.822468e-06,1.768756e-13,3.721327e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_12,Schale 2,Schatten-Myon (mu'_12-),Anti-mu'_12+,1/2,1.776994e+00,3.286715e-07,5.840474e-07,1.278566e-19,5.148048e-06,mu'->e'nu'nu' (100.00%),Schatten
-C_12,Schale 2,Schatten-Elektron (e'_12-),Positron e'_12+,1/2,1.056607e-01,3.286715e-07,3.472767e-08,0.000000e+00,inf,stabil (100.00%),Schatten
-C_12,Schale 2,"Schatten-nu_3 (nu'_12,3)","Anti-nu'_12,3",1/2,5.024681e-11,3.286715e-07,1.651469e-17,0.000000e+00,inf,stabil (100.00%),Schatten
-C_12,Schale 2,"Schatten-nu_2 (nu'_12,2)","Anti-nu'_12,2",1/2,8.962573e-12,3.286715e-07,2.945743e-18,0.000000e+00,inf,stabil (100.00%),Schatten
-C_12,Schale 2,"Schatten-nu_1 (nu'_12,1)","Anti-nu'_12,1",1/2,2.451376e-12,3.286715e-07,8.056976e-19,0.000000e+00,inf,stabil (100.00%),Schatten
-C_12,Schale 2,"Schatten-Majorana (nu'_R,12,3)",selbstkonjugiert,1/2,9.569919e+10,3.286715e-07,3.145360e+04,7.369100e+00,8.932053e-26,nu'_R3->H'nu' (100.00%),Schatten
-C_12,Schale 2,"Schatten-Majorana (nu'_R,12,2)",selbstkonjugiert,1/2,7.723942e+10,3.286715e-07,2.538640e+04,2.922370e+00,2.252322e-25,nu'_R2->H'nu' (100.00%),Schatten
-C_12,Schale 2,"Schatten-Majorana (nu'_R,12,1)",selbstkonjugiert,1/2,4.384669e+09,3.286715e-07,1.441116e+03,2.126225e-03,3.095684e-22,nu'_R1->H'nu' (100.00%),Schatten
-C_12,Schale 2,Schatten-Higgs (H'_12),selbstkonjugiert,0,1.252867e+02,3.286715e-07,4.117819e-05,2.631263e-10,2.501505e-15,H'->W'W'* (100.00%),Schatten
-C_12,Schale 2,Schatten-Z^0 (Z'_12),selbstkonjugiert,1*,9.109043e+01,3.286715e-07,2.993883e-05,3.240915e-07,2.030945e-18,Z'->f'fbar' (100.00%),Schatten
-C_12,Schale 2,Schatten-W^+ (W'_12+),W'_12-,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'+->f'fbar' (100.00%),Schatten
-C_12,Schale 2,Schatten-W^- (W'_12-),W'_12+,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'-->f'fbar' (100.00%),Schatten
+C_12,Schale 2,Schatten-Bottom (b'_12),Anti-b'_12,1/2,7.009236e+01,3.286715e-07,2.303737e-05,1.255246e-11,5.243688e-14,b'->c'W'* (100.00%),Schatten
+C_12,Schale 2,Schatten-Charm (c'_12),Anti-c'_12,1/2,2.149782e+01,3.286715e-07,7.065721e-06,3.406806e-14,1.932050e-11,c'->s'W'* (100.00%),Schatten
+C_12,Schale 2,Schatten-Strange (s'_12),Anti-s'_12,1/2,1.562718e+00,3.286715e-07,5.136209e-07,3.500090e-21,1.880557e-04,s'->u'W'* (100.00%),Schatten
+C_12,Schale 2,Schatten-Down (d'_12),Anti-d'_12,1/2,2.179911e-01,3.286715e-07,7.164747e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_12,Schale 2,Schatten-Up (u'_12),Anti-u'_12,1/2,1.089955e-01,3.286715e-07,3.582374e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_12,Schale 2,Schatten-Tau (tau'_12-),Anti-tau'_12+,1/2,2.988541e+01,3.286715e-07,9.822484e-06,1.768771e-13,3.721296e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_12,Schale 2,Schatten-Myon (mu'_12-),Anti-mu'_12+,1/2,1.776997e+00,3.286715e-07,5.840484e-07,1.278576e-19,5.148007e-06,mu'->e'nu'nu' (100.00%),Schatten
+C_12,Schale 2,Schatten-Elektron (e'_12-),Positron e'_12+,1/2,1.056609e-01,3.286715e-07,3.472772e-08,0.000000e+00,inf,stabil (100.00%),Schatten
+C_12,Schale 2,"Schatten-nu_3 (nu'_12,3)","Anti-nu'_12,3",1/2,5.024613e-11,3.286715e-07,1.651447e-17,0.000000e+00,inf,stabil (100.00%),Schatten
+C_12,Schale 2,"Schatten-nu_2 (nu'_12,2)","Anti-nu'_12,2",1/2,8.960859e-12,3.286715e-07,2.945179e-18,0.000000e+00,inf,stabil (100.00%),Schatten
+C_12,Schale 2,"Schatten-nu_1 (nu'_12,1)","Anti-nu'_12,1",1/2,2.438449e-12,3.286715e-07,8.014488e-19,0.000000e+00,inf,stabil (100.00%),Schatten
+C_12,Schale 2,"Schatten-Majorana (nu'_R,12,3)",selbstkonjugiert,1/2,9.570047e+10,3.286715e-07,3.145402e+04,7.359161e+00,8.944117e-26,nu'_R3->H'nu' (100.00%),Schatten
+C_12,Schale 2,"Schatten-Majorana (nu'_R,12,2)",selbstkonjugiert,1/2,7.725460e+10,3.286715e-07,2.539139e+04,2.939778e+00,2.238985e-25,nu'_R2->H'nu' (100.00%),Schatten
+C_12,Schale 2,"Schatten-Majorana (nu'_R,12,1)",selbstkonjugiert,1/2,4.389406e+09,3.286715e-07,1.442673e+03,2.128515e-03,3.092353e-22,nu'_R1->H'nu' (100.00%),Schatten
+C_12,Schale 2,Schatten-Higgs (H'_12),selbstkonjugiert,0,1.252470e+02,3.286715e-07,4.116513e-05,2.619578e-10,2.512664e-15,H'->W'W'* (100.00%),Schatten
+C_12,Schale 2,Schatten-Z^0 (Z'_12),selbstkonjugiert,1*,9.109028e+01,3.286715e-07,2.993878e-05,3.240898e-07,2.030955e-18,Z'->f'fbar' (100.00%),Schatten
+C_12,Schale 2,Schatten-W^+ (W'_12+),W'_12-,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'+->f'fbar' (100.00%),Schatten
+C_12,Schale 2,Schatten-W^- (W'_12-),W'_12+,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'-->f'fbar' (100.00%),Schatten
 C_12,Schale 2,"Schatten-Gluon (g'_12,1..8)",Oktett,1,0.000000e+00,3.286715e-07,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_12,Schale 2,"B-L-Mediator (V'_{B-L},12)",selbstkonjugiert,1*,4.038734e-01,3.286715e-07,1.327417e-07,2.324647e-14,2.831449e-11,V'_{B-L}->3 nu'nubar' (60.76%); V'_{B-L}->e'+e'- (39.24%),Schatten
 C_12,Schale 2,"Schatten-Torus-Modulus (Phi'_T,12)",selbstkonjugiert,0,1.264508e+17,3.286715e-07,4.156076e+10,9.581370e-09,6.869706e-17,Phi'_T->C_c (100.00%),Schatten
 C_13,Schale 2,Schatten-Top (t'_13),Anti-t'_13,1/2,1.746371e+02,3.286715e-07,5.739824e-05,2.283803e-06,2.882087e-19,t'->W'b' (100.00%),Schatten
-C_13,Schale 2,Schatten-Bottom (b'_13),Anti-b'_13,1/2,7.012087e+01,3.286715e-07,2.304673e-05,1.257801e-11,5.233038e-14,b'->c'W'* (100.00%),Schatten
-C_13,Schale 2,Schatten-Charm (c'_13),Anti-c'_13,1/2,2.144905e+01,3.286715e-07,7.049693e-06,3.368341e-14,1.954113e-11,c'->s'W'* (100.00%),Schatten
-C_13,Schale 2,Schatten-Strange (s'_13),Anti-s'_13,1/2,1.562610e+00,3.286715e-07,5.135854e-07,3.498869e-21,1.881213e-04,s'->u'W'* (100.00%),Schatten
-C_13,Schale 2,Schatten-Down (d'_13),Anti-d'_13,1/2,2.179932e-01,3.286715e-07,7.164817e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_13,Schale 2,Schatten-Up (u'_13),Anti-u'_13,1/2,1.089966e-01,3.286715e-07,3.582409e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_13,Schale 2,Schatten-Tau (tau'_13-),Anti-tau'_13+,1/2,2.988536e+01,3.286715e-07,9.822468e-06,1.768756e-13,3.721327e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_13,Schale 2,Schatten-Myon (mu'_13-),Anti-mu'_13+,1/2,1.776994e+00,3.286715e-07,5.840474e-07,1.278566e-19,5.148048e-06,mu'->e'nu'nu' (100.00%),Schatten
-C_13,Schale 2,Schatten-Elektron (e'_13-),Positron e'_13+,1/2,1.056607e-01,3.286715e-07,3.472767e-08,0.000000e+00,inf,stabil (100.00%),Schatten
-C_13,Schale 2,"Schatten-nu_3 (nu'_13,3)","Anti-nu'_13,3",1/2,5.024681e-11,3.286715e-07,1.651469e-17,0.000000e+00,inf,stabil (100.00%),Schatten
-C_13,Schale 2,"Schatten-nu_2 (nu'_13,2)","Anti-nu'_13,2",1/2,8.962573e-12,3.286715e-07,2.945743e-18,0.000000e+00,inf,stabil (100.00%),Schatten
-C_13,Schale 2,"Schatten-nu_1 (nu'_13,1)","Anti-nu'_13,1",1/2,2.451376e-12,3.286715e-07,8.056976e-19,0.000000e+00,inf,stabil (100.00%),Schatten
-C_13,Schale 2,"Schatten-Majorana (nu'_R,13,3)",selbstkonjugiert,1/2,9.569919e+10,3.286715e-07,3.145360e+04,7.369100e+00,8.932053e-26,nu'_R3->H'nu' (100.00%),Schatten
-C_13,Schale 2,"Schatten-Majorana (nu'_R,13,2)",selbstkonjugiert,1/2,7.723942e+10,3.286715e-07,2.538640e+04,2.922370e+00,2.252322e-25,nu'_R2->H'nu' (100.00%),Schatten
-C_13,Schale 2,"Schatten-Majorana (nu'_R,13,1)",selbstkonjugiert,1/2,4.384669e+09,3.286715e-07,1.441116e+03,2.126225e-03,3.095684e-22,nu'_R1->H'nu' (100.00%),Schatten
-C_13,Schale 2,Schatten-Higgs (H'_13),selbstkonjugiert,0,1.252867e+02,3.286715e-07,4.117819e-05,2.631263e-10,2.501505e-15,H'->W'W'* (100.00%),Schatten
-C_13,Schale 2,Schatten-Z^0 (Z'_13),selbstkonjugiert,1*,9.109043e+01,3.286715e-07,2.993883e-05,3.240915e-07,2.030945e-18,Z'->f'fbar' (100.00%),Schatten
-C_13,Schale 2,Schatten-W^+ (W'_13+),W'_13-,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'+->f'fbar' (100.00%),Schatten
-C_13,Schale 2,Schatten-W^- (W'_13-),W'_13+,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'-->f'fbar' (100.00%),Schatten
+C_13,Schale 2,Schatten-Bottom (b'_13),Anti-b'_13,1/2,7.009236e+01,3.286715e-07,2.303737e-05,1.255246e-11,5.243688e-14,b'->c'W'* (100.00%),Schatten
+C_13,Schale 2,Schatten-Charm (c'_13),Anti-c'_13,1/2,2.149782e+01,3.286715e-07,7.065721e-06,3.406806e-14,1.932050e-11,c'->s'W'* (100.00%),Schatten
+C_13,Schale 2,Schatten-Strange (s'_13),Anti-s'_13,1/2,1.562718e+00,3.286715e-07,5.136209e-07,3.500090e-21,1.880557e-04,s'->u'W'* (100.00%),Schatten
+C_13,Schale 2,Schatten-Down (d'_13),Anti-d'_13,1/2,2.179911e-01,3.286715e-07,7.164747e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_13,Schale 2,Schatten-Up (u'_13),Anti-u'_13,1/2,1.089955e-01,3.286715e-07,3.582374e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_13,Schale 2,Schatten-Tau (tau'_13-),Anti-tau'_13+,1/2,2.988541e+01,3.286715e-07,9.822484e-06,1.768771e-13,3.721296e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_13,Schale 2,Schatten-Myon (mu'_13-),Anti-mu'_13+,1/2,1.776997e+00,3.286715e-07,5.840484e-07,1.278576e-19,5.148007e-06,mu'->e'nu'nu' (100.00%),Schatten
+C_13,Schale 2,Schatten-Elektron (e'_13-),Positron e'_13+,1/2,1.056609e-01,3.286715e-07,3.472772e-08,0.000000e+00,inf,stabil (100.00%),Schatten
+C_13,Schale 2,"Schatten-nu_3 (nu'_13,3)","Anti-nu'_13,3",1/2,5.024613e-11,3.286715e-07,1.651447e-17,0.000000e+00,inf,stabil (100.00%),Schatten
+C_13,Schale 2,"Schatten-nu_2 (nu'_13,2)","Anti-nu'_13,2",1/2,8.960859e-12,3.286715e-07,2.945179e-18,0.000000e+00,inf,stabil (100.00%),Schatten
+C_13,Schale 2,"Schatten-nu_1 (nu'_13,1)","Anti-nu'_13,1",1/2,2.438449e-12,3.286715e-07,8.014488e-19,0.000000e+00,inf,stabil (100.00%),Schatten
+C_13,Schale 2,"Schatten-Majorana (nu'_R,13,3)",selbstkonjugiert,1/2,9.570047e+10,3.286715e-07,3.145402e+04,7.359161e+00,8.944117e-26,nu'_R3->H'nu' (100.00%),Schatten
+C_13,Schale 2,"Schatten-Majorana (nu'_R,13,2)",selbstkonjugiert,1/2,7.725460e+10,3.286715e-07,2.539139e+04,2.939778e+00,2.238985e-25,nu'_R2->H'nu' (100.00%),Schatten
+C_13,Schale 2,"Schatten-Majorana (nu'_R,13,1)",selbstkonjugiert,1/2,4.389406e+09,3.286715e-07,1.442673e+03,2.128515e-03,3.092353e-22,nu'_R1->H'nu' (100.00%),Schatten
+C_13,Schale 2,Schatten-Higgs (H'_13),selbstkonjugiert,0,1.252470e+02,3.286715e-07,4.116513e-05,2.619578e-10,2.512664e-15,H'->W'W'* (100.00%),Schatten
+C_13,Schale 2,Schatten-Z^0 (Z'_13),selbstkonjugiert,1*,9.109028e+01,3.286715e-07,2.993878e-05,3.240898e-07,2.030955e-18,Z'->f'fbar' (100.00%),Schatten
+C_13,Schale 2,Schatten-W^+ (W'_13+),W'_13-,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'+->f'fbar' (100.00%),Schatten
+C_13,Schale 2,Schatten-W^- (W'_13-),W'_13+,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'-->f'fbar' (100.00%),Schatten
 C_13,Schale 2,"Schatten-Gluon (g'_13,1..8)",Oktett,1,0.000000e+00,3.286715e-07,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_13,Schale 2,"B-L-Mediator (V'_{B-L},13)",selbstkonjugiert,1*,4.038734e-01,3.286715e-07,1.327417e-07,2.324647e-14,2.831449e-11,V'_{B-L}->3 nu'nubar' (60.76%); V'_{B-L}->e'+e'- (39.24%),Schatten
 C_13,Schale 2,"Schatten-Torus-Modulus (Phi'_T,13)",selbstkonjugiert,0,1.264508e+17,3.286715e-07,4.156076e+10,9.581370e-09,6.869706e-17,Phi'_T->C_c (100.00%),Schatten
 C_14,Schale 2,Schatten-Top (t'_14),Anti-t'_14,1/2,1.746371e+02,3.286715e-07,5.739824e-05,2.283803e-06,2.882087e-19,t'->W'b' (100.00%),Schatten
-C_14,Schale 2,Schatten-Bottom (b'_14),Anti-b'_14,1/2,7.012087e+01,3.286715e-07,2.304673e-05,1.257801e-11,5.233038e-14,b'->c'W'* (100.00%),Schatten
-C_14,Schale 2,Schatten-Charm (c'_14),Anti-c'_14,1/2,2.144905e+01,3.286715e-07,7.049693e-06,3.368341e-14,1.954113e-11,c'->s'W'* (100.00%),Schatten
-C_14,Schale 2,Schatten-Strange (s'_14),Anti-s'_14,1/2,1.562610e+00,3.286715e-07,5.135854e-07,3.498869e-21,1.881213e-04,s'->u'W'* (100.00%),Schatten
-C_14,Schale 2,Schatten-Down (d'_14),Anti-d'_14,1/2,2.179932e-01,3.286715e-07,7.164817e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_14,Schale 2,Schatten-Up (u'_14),Anti-u'_14,1/2,1.089966e-01,3.286715e-07,3.582409e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_14,Schale 2,Schatten-Tau (tau'_14-),Anti-tau'_14+,1/2,2.988536e+01,3.286715e-07,9.822468e-06,1.768756e-13,3.721327e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_14,Schale 2,Schatten-Myon (mu'_14-),Anti-mu'_14+,1/2,1.776994e+00,3.286715e-07,5.840474e-07,1.278566e-19,5.148048e-06,mu'->e'nu'nu' (100.00%),Schatten
-C_14,Schale 2,Schatten-Elektron (e'_14-),Positron e'_14+,1/2,1.056607e-01,3.286715e-07,3.472767e-08,0.000000e+00,inf,stabil (100.00%),Schatten
-C_14,Schale 2,"Schatten-nu_3 (nu'_14,3)","Anti-nu'_14,3",1/2,5.024681e-11,3.286715e-07,1.651469e-17,0.000000e+00,inf,stabil (100.00%),Schatten
-C_14,Schale 2,"Schatten-nu_2 (nu'_14,2)","Anti-nu'_14,2",1/2,8.962573e-12,3.286715e-07,2.945743e-18,0.000000e+00,inf,stabil (100.00%),Schatten
-C_14,Schale 2,"Schatten-nu_1 (nu'_14,1)","Anti-nu'_14,1",1/2,2.451376e-12,3.286715e-07,8.056976e-19,0.000000e+00,inf,stabil (100.00%),Schatten
-C_14,Schale 2,"Schatten-Majorana (nu'_R,14,3)",selbstkonjugiert,1/2,9.569919e+10,3.286715e-07,3.145360e+04,7.369100e+00,8.932053e-26,nu'_R3->H'nu' (100.00%),Schatten
-C_14,Schale 2,"Schatten-Majorana (nu'_R,14,2)",selbstkonjugiert,1/2,7.723942e+10,3.286715e-07,2.538640e+04,2.922370e+00,2.252322e-25,nu'_R2->H'nu' (100.00%),Schatten
-C_14,Schale 2,"Schatten-Majorana (nu'_R,14,1)",selbstkonjugiert,1/2,4.384669e+09,3.286715e-07,1.441116e+03,2.126225e-03,3.095684e-22,nu'_R1->H'nu' (100.00%),Schatten
-C_14,Schale 2,Schatten-Higgs (H'_14),selbstkonjugiert,0,1.252867e+02,3.286715e-07,4.117819e-05,2.631263e-10,2.501505e-15,H'->W'W'* (100.00%),Schatten
-C_14,Schale 2,Schatten-Z^0 (Z'_14),selbstkonjugiert,1*,9.109043e+01,3.286715e-07,2.993883e-05,3.240915e-07,2.030945e-18,Z'->f'fbar' (100.00%),Schatten
-C_14,Schale 2,Schatten-W^+ (W'_14+),W'_14-,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'+->f'fbar' (100.00%),Schatten
-C_14,Schale 2,Schatten-W^- (W'_14-),W'_14+,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'-->f'fbar' (100.00%),Schatten
+C_14,Schale 2,Schatten-Bottom (b'_14),Anti-b'_14,1/2,7.009236e+01,3.286715e-07,2.303737e-05,1.255246e-11,5.243688e-14,b'->c'W'* (100.00%),Schatten
+C_14,Schale 2,Schatten-Charm (c'_14),Anti-c'_14,1/2,2.149782e+01,3.286715e-07,7.065721e-06,3.406806e-14,1.932050e-11,c'->s'W'* (100.00%),Schatten
+C_14,Schale 2,Schatten-Strange (s'_14),Anti-s'_14,1/2,1.562718e+00,3.286715e-07,5.136209e-07,3.500090e-21,1.880557e-04,s'->u'W'* (100.00%),Schatten
+C_14,Schale 2,Schatten-Down (d'_14),Anti-d'_14,1/2,2.179911e-01,3.286715e-07,7.164747e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_14,Schale 2,Schatten-Up (u'_14),Anti-u'_14,1/2,1.089955e-01,3.286715e-07,3.582374e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_14,Schale 2,Schatten-Tau (tau'_14-),Anti-tau'_14+,1/2,2.988541e+01,3.286715e-07,9.822484e-06,1.768771e-13,3.721296e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_14,Schale 2,Schatten-Myon (mu'_14-),Anti-mu'_14+,1/2,1.776997e+00,3.286715e-07,5.840484e-07,1.278576e-19,5.148007e-06,mu'->e'nu'nu' (100.00%),Schatten
+C_14,Schale 2,Schatten-Elektron (e'_14-),Positron e'_14+,1/2,1.056609e-01,3.286715e-07,3.472772e-08,0.000000e+00,inf,stabil (100.00%),Schatten
+C_14,Schale 2,"Schatten-nu_3 (nu'_14,3)","Anti-nu'_14,3",1/2,5.024613e-11,3.286715e-07,1.651447e-17,0.000000e+00,inf,stabil (100.00%),Schatten
+C_14,Schale 2,"Schatten-nu_2 (nu'_14,2)","Anti-nu'_14,2",1/2,8.960859e-12,3.286715e-07,2.945179e-18,0.000000e+00,inf,stabil (100.00%),Schatten
+C_14,Schale 2,"Schatten-nu_1 (nu'_14,1)","Anti-nu'_14,1",1/2,2.438449e-12,3.286715e-07,8.014488e-19,0.000000e+00,inf,stabil (100.00%),Schatten
+C_14,Schale 2,"Schatten-Majorana (nu'_R,14,3)",selbstkonjugiert,1/2,9.570047e+10,3.286715e-07,3.145402e+04,7.359161e+00,8.944117e-26,nu'_R3->H'nu' (100.00%),Schatten
+C_14,Schale 2,"Schatten-Majorana (nu'_R,14,2)",selbstkonjugiert,1/2,7.725460e+10,3.286715e-07,2.539139e+04,2.939778e+00,2.238985e-25,nu'_R2->H'nu' (100.00%),Schatten
+C_14,Schale 2,"Schatten-Majorana (nu'_R,14,1)",selbstkonjugiert,1/2,4.389406e+09,3.286715e-07,1.442673e+03,2.128515e-03,3.092353e-22,nu'_R1->H'nu' (100.00%),Schatten
+C_14,Schale 2,Schatten-Higgs (H'_14),selbstkonjugiert,0,1.252470e+02,3.286715e-07,4.116513e-05,2.619578e-10,2.512664e-15,H'->W'W'* (100.00%),Schatten
+C_14,Schale 2,Schatten-Z^0 (Z'_14),selbstkonjugiert,1*,9.109028e+01,3.286715e-07,2.993878e-05,3.240898e-07,2.030955e-18,Z'->f'fbar' (100.00%),Schatten
+C_14,Schale 2,Schatten-W^+ (W'_14+),W'_14-,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'+->f'fbar' (100.00%),Schatten
+C_14,Schale 2,Schatten-W^- (W'_14-),W'_14+,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'-->f'fbar' (100.00%),Schatten
 C_14,Schale 2,"Schatten-Gluon (g'_14,1..8)",Oktett,1,0.000000e+00,3.286715e-07,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_14,Schale 2,"B-L-Mediator (V'_{B-L},14)",selbstkonjugiert,1*,4.038734e-01,3.286715e-07,1.327417e-07,2.324647e-14,2.831449e-11,V'_{B-L}->3 nu'nubar' (60.76%); V'_{B-L}->e'+e'- (39.24%),Schatten
 C_14,Schale 2,"Schatten-Torus-Modulus (Phi'_T,14)",selbstkonjugiert,0,1.264508e+17,3.286715e-07,4.156076e+10,9.581370e-09,6.869706e-17,Phi'_T->C_c (100.00%),Schatten
 C_15,Schale 3,Schatten-Top (t'_15),Anti-t'_15,1/2,1.746371e+02,3.286715e-07,5.739824e-05,2.283803e-06,2.882087e-19,t'->W'b' (100.00%),Schatten
-C_15,Schale 3,Schatten-Bottom (b'_15),Anti-b'_15,1/2,7.012087e+01,3.286715e-07,2.304673e-05,1.257801e-11,5.233038e-14,b'->c'W'* (100.00%),Schatten
-C_15,Schale 3,Schatten-Charm (c'_15),Anti-c'_15,1/2,2.144905e+01,3.286715e-07,7.049693e-06,3.368341e-14,1.954113e-11,c'->s'W'* (100.00%),Schatten
-C_15,Schale 3,Schatten-Strange (s'_15),Anti-s'_15,1/2,1.562610e+00,3.286715e-07,5.135854e-07,3.498869e-21,1.881213e-04,s'->u'W'* (100.00%),Schatten
-C_15,Schale 3,Schatten-Down (d'_15),Anti-d'_15,1/2,2.179932e-01,3.286715e-07,7.164817e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_15,Schale 3,Schatten-Up (u'_15),Anti-u'_15,1/2,1.089966e-01,3.286715e-07,3.582409e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_15,Schale 3,Schatten-Tau (tau'_15-),Anti-tau'_15+,1/2,2.988536e+01,3.286715e-07,9.822468e-06,1.768756e-13,3.721327e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_15,Schale 3,Schatten-Myon (mu'_15-),Anti-mu'_15+,1/2,1.776994e+00,3.286715e-07,5.840474e-07,1.278566e-19,5.148048e-06,mu'->e'nu'nu' (100.00%),Schatten
-C_15,Schale 3,Schatten-Elektron (e'_15-),Positron e'_15+,1/2,1.056607e-01,3.286715e-07,3.472767e-08,0.000000e+00,inf,stabil (100.00%),Schatten
-C_15,Schale 3,"Schatten-nu_3 (nu'_15,3)","Anti-nu'_15,3",1/2,5.024681e-11,3.286715e-07,1.651469e-17,0.000000e+00,inf,stabil (100.00%),Schatten
-C_15,Schale 3,"Schatten-nu_2 (nu'_15,2)","Anti-nu'_15,2",1/2,8.962573e-12,3.286715e-07,2.945743e-18,0.000000e+00,inf,stabil (100.00%),Schatten
-C_15,Schale 3,"Schatten-nu_1 (nu'_15,1)","Anti-nu'_15,1",1/2,2.451376e-12,3.286715e-07,8.056976e-19,0.000000e+00,inf,stabil (100.00%),Schatten
-C_15,Schale 3,"Schatten-Majorana (nu'_R,15,3)",selbstkonjugiert,1/2,9.569919e+10,3.286715e-07,3.145360e+04,7.369100e+00,8.932053e-26,nu'_R3->H'nu' (100.00%),Schatten
-C_15,Schale 3,"Schatten-Majorana (nu'_R,15,2)",selbstkonjugiert,1/2,7.723942e+10,3.286715e-07,2.538640e+04,2.922370e+00,2.252322e-25,nu'_R2->H'nu' (100.00%),Schatten
-C_15,Schale 3,"Schatten-Majorana (nu'_R,15,1)",selbstkonjugiert,1/2,4.384669e+09,3.286715e-07,1.441116e+03,2.126225e-03,3.095684e-22,nu'_R1->H'nu' (100.00%),Schatten
-C_15,Schale 3,Schatten-Higgs (H'_15),selbstkonjugiert,0,1.252867e+02,3.286715e-07,4.117819e-05,2.631263e-10,2.501505e-15,H'->W'W'* (100.00%),Schatten
-C_15,Schale 3,Schatten-Z^0 (Z'_15),selbstkonjugiert,1*,9.109043e+01,3.286715e-07,2.993883e-05,3.240915e-07,2.030945e-18,Z'->f'fbar' (100.00%),Schatten
-C_15,Schale 3,Schatten-W^+ (W'_15+),W'_15-,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'+->f'fbar' (100.00%),Schatten
-C_15,Schale 3,Schatten-W^- (W'_15-),W'_15+,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'-->f'fbar' (100.00%),Schatten
+C_15,Schale 3,Schatten-Bottom (b'_15),Anti-b'_15,1/2,7.009236e+01,3.286715e-07,2.303736e-05,1.255246e-11,5.243688e-14,b'->c'W'* (100.00%),Schatten
+C_15,Schale 3,Schatten-Charm (c'_15),Anti-c'_15,1/2,2.149782e+01,3.286715e-07,7.065721e-06,3.406806e-14,1.932050e-11,c'->s'W'* (100.00%),Schatten
+C_15,Schale 3,Schatten-Strange (s'_15),Anti-s'_15,1/2,1.562718e+00,3.286715e-07,5.136209e-07,3.500090e-21,1.880557e-04,s'->u'W'* (100.00%),Schatten
+C_15,Schale 3,Schatten-Down (d'_15),Anti-d'_15,1/2,2.179911e-01,3.286715e-07,7.164747e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_15,Schale 3,Schatten-Up (u'_15),Anti-u'_15,1/2,1.089955e-01,3.286715e-07,3.582374e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_15,Schale 3,Schatten-Tau (tau'_15-),Anti-tau'_15+,1/2,2.988541e+01,3.286715e-07,9.822484e-06,1.768771e-13,3.721296e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_15,Schale 3,Schatten-Myon (mu'_15-),Anti-mu'_15+,1/2,1.776997e+00,3.286715e-07,5.840484e-07,1.278576e-19,5.148007e-06,mu'->e'nu'nu' (100.00%),Schatten
+C_15,Schale 3,Schatten-Elektron (e'_15-),Positron e'_15+,1/2,1.056609e-01,3.286715e-07,3.472772e-08,0.000000e+00,inf,stabil (100.00%),Schatten
+C_15,Schale 3,"Schatten-nu_3 (nu'_15,3)","Anti-nu'_15,3",1/2,5.024613e-11,3.286715e-07,1.651447e-17,0.000000e+00,inf,stabil (100.00%),Schatten
+C_15,Schale 3,"Schatten-nu_2 (nu'_15,2)","Anti-nu'_15,2",1/2,8.960859e-12,3.286715e-07,2.945179e-18,0.000000e+00,inf,stabil (100.00%),Schatten
+C_15,Schale 3,"Schatten-nu_1 (nu'_15,1)","Anti-nu'_15,1",1/2,2.438449e-12,3.286715e-07,8.014488e-19,0.000000e+00,inf,stabil (100.00%),Schatten
+C_15,Schale 3,"Schatten-Majorana (nu'_R,15,3)",selbstkonjugiert,1/2,9.570047e+10,3.286715e-07,3.145402e+04,7.359161e+00,8.944117e-26,nu'_R3->H'nu' (100.00%),Schatten
+C_15,Schale 3,"Schatten-Majorana (nu'_R,15,2)",selbstkonjugiert,1/2,7.725460e+10,3.286715e-07,2.539139e+04,2.939778e+00,2.238985e-25,nu'_R2->H'nu' (100.00%),Schatten
+C_15,Schale 3,"Schatten-Majorana (nu'_R,15,1)",selbstkonjugiert,1/2,4.389406e+09,3.286715e-07,1.442673e+03,2.128515e-03,3.092353e-22,nu'_R1->H'nu' (100.00%),Schatten
+C_15,Schale 3,Schatten-Higgs (H'_15),selbstkonjugiert,0,1.252470e+02,3.286715e-07,4.116513e-05,2.619578e-10,2.512664e-15,H'->W'W'* (100.00%),Schatten
+C_15,Schale 3,Schatten-Z^0 (Z'_15),selbstkonjugiert,1*,9.109028e+01,3.286715e-07,2.993878e-05,3.240898e-07,2.030955e-18,Z'->f'fbar' (100.00%),Schatten
+C_15,Schale 3,Schatten-W^+ (W'_15+),W'_15-,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'+->f'fbar' (100.00%),Schatten
+C_15,Schale 3,Schatten-W^- (W'_15-),W'_15+,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'-->f'fbar' (100.00%),Schatten
 C_15,Schale 3,"Schatten-Gluon (g'_15,1..8)",Oktett,1,0.000000e+00,3.286715e-07,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_15,Schale 3,"B-L-Mediator (V'_{B-L},15)",selbstkonjugiert,1*,7.020884e-01,3.286715e-07,2.307565e-07,1.235069e-13,5.329352e-12,V'_{B-L}->3 nu'nubar' (60.08%); V'_{B-L}->e'+e'- (39.92%),Schatten
 C_15,Schale 3,"Schatten-Torus-Modulus (Phi'_T,15)",selbstkonjugiert,0,1.264508e+17,3.286715e-07,4.156076e+10,9.581370e-09,6.869706e-17,Phi'_T->C_c (100.00%),Schatten
 C_16,Schale 3,Schatten-Top (t'_16),Anti-t'_16,1/2,1.746371e+02,3.286715e-07,5.739824e-05,2.283803e-06,2.882087e-19,t'->W'b' (100.00%),Schatten
-C_16,Schale 3,Schatten-Bottom (b'_16),Anti-b'_16,1/2,7.012087e+01,3.286715e-07,2.304673e-05,1.257801e-11,5.233038e-14,b'->c'W'* (100.00%),Schatten
-C_16,Schale 3,Schatten-Charm (c'_16),Anti-c'_16,1/2,2.144905e+01,3.286715e-07,7.049693e-06,3.368341e-14,1.954113e-11,c'->s'W'* (100.00%),Schatten
-C_16,Schale 3,Schatten-Strange (s'_16),Anti-s'_16,1/2,1.562610e+00,3.286715e-07,5.135854e-07,3.498869e-21,1.881213e-04,s'->u'W'* (100.00%),Schatten
-C_16,Schale 3,Schatten-Down (d'_16),Anti-d'_16,1/2,2.179932e-01,3.286715e-07,7.164817e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_16,Schale 3,Schatten-Up (u'_16),Anti-u'_16,1/2,1.089966e-01,3.286715e-07,3.582409e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_16,Schale 3,Schatten-Tau (tau'_16-),Anti-tau'_16+,1/2,2.988536e+01,3.286715e-07,9.822468e-06,1.768756e-13,3.721327e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_16,Schale 3,Schatten-Myon (mu'_16-),Anti-mu'_16+,1/2,1.776994e+00,3.286715e-07,5.840474e-07,1.278566e-19,5.148048e-06,mu'->e'nu'nu' (100.00%),Schatten
-C_16,Schale 3,Schatten-Elektron (e'_16-),Positron e'_16+,1/2,1.056607e-01,3.286715e-07,3.472767e-08,0.000000e+00,inf,stabil (100.00%),Schatten
-C_16,Schale 3,"Schatten-nu_3 (nu'_16,3)","Anti-nu'_16,3",1/2,5.024681e-11,3.286715e-07,1.651469e-17,0.000000e+00,inf,stabil (100.00%),Schatten
-C_16,Schale 3,"Schatten-nu_2 (nu'_16,2)","Anti-nu'_16,2",1/2,8.962573e-12,3.286715e-07,2.945743e-18,0.000000e+00,inf,stabil (100.00%),Schatten
-C_16,Schale 3,"Schatten-nu_1 (nu'_16,1)","Anti-nu'_16,1",1/2,2.451376e-12,3.286715e-07,8.056976e-19,0.000000e+00,inf,stabil (100.00%),Schatten
-C_16,Schale 3,"Schatten-Majorana (nu'_R,16,3)",selbstkonjugiert,1/2,9.569919e+10,3.286715e-07,3.145360e+04,7.369100e+00,8.932053e-26,nu'_R3->H'nu' (100.00%),Schatten
-C_16,Schale 3,"Schatten-Majorana (nu'_R,16,2)",selbstkonjugiert,1/2,7.723942e+10,3.286715e-07,2.538640e+04,2.922370e+00,2.252322e-25,nu'_R2->H'nu' (100.00%),Schatten
-C_16,Schale 3,"Schatten-Majorana (nu'_R,16,1)",selbstkonjugiert,1/2,4.384669e+09,3.286715e-07,1.441116e+03,2.126225e-03,3.095684e-22,nu'_R1->H'nu' (100.00%),Schatten
-C_16,Schale 3,Schatten-Higgs (H'_16),selbstkonjugiert,0,1.252867e+02,3.286715e-07,4.117819e-05,2.631263e-10,2.501505e-15,H'->W'W'* (100.00%),Schatten
-C_16,Schale 3,Schatten-Z^0 (Z'_16),selbstkonjugiert,1*,9.109043e+01,3.286715e-07,2.993883e-05,3.240915e-07,2.030945e-18,Z'->f'fbar' (100.00%),Schatten
-C_16,Schale 3,Schatten-W^+ (W'_16+),W'_16-,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'+->f'fbar' (100.00%),Schatten
-C_16,Schale 3,Schatten-W^- (W'_16-),W'_16+,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'-->f'fbar' (100.00%),Schatten
+C_16,Schale 3,Schatten-Bottom (b'_16),Anti-b'_16,1/2,7.009236e+01,3.286715e-07,2.303736e-05,1.255246e-11,5.243688e-14,b'->c'W'* (100.00%),Schatten
+C_16,Schale 3,Schatten-Charm (c'_16),Anti-c'_16,1/2,2.149782e+01,3.286715e-07,7.065721e-06,3.406806e-14,1.932050e-11,c'->s'W'* (100.00%),Schatten
+C_16,Schale 3,Schatten-Strange (s'_16),Anti-s'_16,1/2,1.562718e+00,3.286715e-07,5.136209e-07,3.500090e-21,1.880557e-04,s'->u'W'* (100.00%),Schatten
+C_16,Schale 3,Schatten-Down (d'_16),Anti-d'_16,1/2,2.179911e-01,3.286715e-07,7.164747e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_16,Schale 3,Schatten-Up (u'_16),Anti-u'_16,1/2,1.089955e-01,3.286715e-07,3.582374e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_16,Schale 3,Schatten-Tau (tau'_16-),Anti-tau'_16+,1/2,2.988541e+01,3.286715e-07,9.822484e-06,1.768771e-13,3.721296e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_16,Schale 3,Schatten-Myon (mu'_16-),Anti-mu'_16+,1/2,1.776997e+00,3.286715e-07,5.840484e-07,1.278576e-19,5.148007e-06,mu'->e'nu'nu' (100.00%),Schatten
+C_16,Schale 3,Schatten-Elektron (e'_16-),Positron e'_16+,1/2,1.056609e-01,3.286715e-07,3.472772e-08,0.000000e+00,inf,stabil (100.00%),Schatten
+C_16,Schale 3,"Schatten-nu_3 (nu'_16,3)","Anti-nu'_16,3",1/2,5.024613e-11,3.286715e-07,1.651447e-17,0.000000e+00,inf,stabil (100.00%),Schatten
+C_16,Schale 3,"Schatten-nu_2 (nu'_16,2)","Anti-nu'_16,2",1/2,8.960859e-12,3.286715e-07,2.945179e-18,0.000000e+00,inf,stabil (100.00%),Schatten
+C_16,Schale 3,"Schatten-nu_1 (nu'_16,1)","Anti-nu'_16,1",1/2,2.438449e-12,3.286715e-07,8.014488e-19,0.000000e+00,inf,stabil (100.00%),Schatten
+C_16,Schale 3,"Schatten-Majorana (nu'_R,16,3)",selbstkonjugiert,1/2,9.570047e+10,3.286715e-07,3.145402e+04,7.359161e+00,8.944117e-26,nu'_R3->H'nu' (100.00%),Schatten
+C_16,Schale 3,"Schatten-Majorana (nu'_R,16,2)",selbstkonjugiert,1/2,7.725460e+10,3.286715e-07,2.539139e+04,2.939778e+00,2.238985e-25,nu'_R2->H'nu' (100.00%),Schatten
+C_16,Schale 3,"Schatten-Majorana (nu'_R,16,1)",selbstkonjugiert,1/2,4.389406e+09,3.286715e-07,1.442673e+03,2.128515e-03,3.092353e-22,nu'_R1->H'nu' (100.00%),Schatten
+C_16,Schale 3,Schatten-Higgs (H'_16),selbstkonjugiert,0,1.252470e+02,3.286715e-07,4.116513e-05,2.619578e-10,2.512664e-15,H'->W'W'* (100.00%),Schatten
+C_16,Schale 3,Schatten-Z^0 (Z'_16),selbstkonjugiert,1*,9.109028e+01,3.286715e-07,2.993878e-05,3.240898e-07,2.030955e-18,Z'->f'fbar' (100.00%),Schatten
+C_16,Schale 3,Schatten-W^+ (W'_16+),W'_16-,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'+->f'fbar' (100.00%),Schatten
+C_16,Schale 3,Schatten-W^- (W'_16-),W'_16+,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'-->f'fbar' (100.00%),Schatten
 C_16,Schale 3,"Schatten-Gluon (g'_16,1..8)",Oktett,1,0.000000e+00,3.286715e-07,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_16,Schale 3,"B-L-Mediator (V'_{B-L},16)",selbstkonjugiert,1*,7.020884e-01,3.286715e-07,2.307565e-07,1.235069e-13,5.329352e-12,V'_{B-L}->3 nu'nubar' (60.08%); V'_{B-L}->e'+e'- (39.92%),Schatten
 C_16,Schale 3,"Schatten-Torus-Modulus (Phi'_T,16)",selbstkonjugiert,0,1.264508e+17,3.286715e-07,4.156076e+10,9.581370e-09,6.869706e-17,Phi'_T->C_c (100.00%),Schatten
 C_17,Schale 3,Schatten-Top (t'_17),Anti-t'_17,1/2,1.746371e+02,3.286715e-07,5.739824e-05,2.283803e-06,2.882087e-19,t'->W'b' (100.00%),Schatten
-C_17,Schale 3,Schatten-Bottom (b'_17),Anti-b'_17,1/2,7.012087e+01,3.286715e-07,2.304673e-05,1.257801e-11,5.233038e-14,b'->c'W'* (100.00%),Schatten
-C_17,Schale 3,Schatten-Charm (c'_17),Anti-c'_17,1/2,2.144905e+01,3.286715e-07,7.049693e-06,3.368341e-14,1.954113e-11,c'->s'W'* (100.00%),Schatten
-C_17,Schale 3,Schatten-Strange (s'_17),Anti-s'_17,1/2,1.562610e+00,3.286715e-07,5.135854e-07,3.498869e-21,1.881213e-04,s'->u'W'* (100.00%),Schatten
-C_17,Schale 3,Schatten-Down (d'_17),Anti-d'_17,1/2,2.179932e-01,3.286715e-07,7.164817e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_17,Schale 3,Schatten-Up (u'_17),Anti-u'_17,1/2,1.089966e-01,3.286715e-07,3.582409e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_17,Schale 3,Schatten-Tau (tau'_17-),Anti-tau'_17+,1/2,2.988536e+01,3.286715e-07,9.822468e-06,1.768756e-13,3.721327e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_17,Schale 3,Schatten-Myon (mu'_17-),Anti-mu'_17+,1/2,1.776994e+00,3.286715e-07,5.840474e-07,1.278566e-19,5.148048e-06,mu'->e'nu'nu' (100.00%),Schatten
-C_17,Schale 3,Schatten-Elektron (e'_17-),Positron e'_17+,1/2,1.056607e-01,3.286715e-07,3.472767e-08,0.000000e+00,inf,stabil (100.00%),Schatten
-C_17,Schale 3,"Schatten-nu_3 (nu'_17,3)","Anti-nu'_17,3",1/2,5.024681e-11,3.286715e-07,1.651469e-17,0.000000e+00,inf,stabil (100.00%),Schatten
-C_17,Schale 3,"Schatten-nu_2 (nu'_17,2)","Anti-nu'_17,2",1/2,8.962573e-12,3.286715e-07,2.945743e-18,0.000000e+00,inf,stabil (100.00%),Schatten
-C_17,Schale 3,"Schatten-nu_1 (nu'_17,1)","Anti-nu'_17,1",1/2,2.451376e-12,3.286715e-07,8.056976e-19,0.000000e+00,inf,stabil (100.00%),Schatten
-C_17,Schale 3,"Schatten-Majorana (nu'_R,17,3)",selbstkonjugiert,1/2,9.569919e+10,3.286715e-07,3.145360e+04,7.369100e+00,8.932053e-26,nu'_R3->H'nu' (100.00%),Schatten
-C_17,Schale 3,"Schatten-Majorana (nu'_R,17,2)",selbstkonjugiert,1/2,7.723942e+10,3.286715e-07,2.538640e+04,2.922370e+00,2.252322e-25,nu'_R2->H'nu' (100.00%),Schatten
-C_17,Schale 3,"Schatten-Majorana (nu'_R,17,1)",selbstkonjugiert,1/2,4.384669e+09,3.286715e-07,1.441116e+03,2.126225e-03,3.095684e-22,nu'_R1->H'nu' (100.00%),Schatten
-C_17,Schale 3,Schatten-Higgs (H'_17),selbstkonjugiert,0,1.252867e+02,3.286715e-07,4.117819e-05,2.631263e-10,2.501505e-15,H'->W'W'* (100.00%),Schatten
-C_17,Schale 3,Schatten-Z^0 (Z'_17),selbstkonjugiert,1*,9.109043e+01,3.286715e-07,2.993883e-05,3.240915e-07,2.030945e-18,Z'->f'fbar' (100.00%),Schatten
-C_17,Schale 3,Schatten-W^+ (W'_17+),W'_17-,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'+->f'fbar' (100.00%),Schatten
-C_17,Schale 3,Schatten-W^- (W'_17-),W'_17+,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'-->f'fbar' (100.00%),Schatten
+C_17,Schale 3,Schatten-Bottom (b'_17),Anti-b'_17,1/2,7.009236e+01,3.286715e-07,2.303736e-05,1.255246e-11,5.243688e-14,b'->c'W'* (100.00%),Schatten
+C_17,Schale 3,Schatten-Charm (c'_17),Anti-c'_17,1/2,2.149782e+01,3.286715e-07,7.065721e-06,3.406806e-14,1.932050e-11,c'->s'W'* (100.00%),Schatten
+C_17,Schale 3,Schatten-Strange (s'_17),Anti-s'_17,1/2,1.562718e+00,3.286715e-07,5.136209e-07,3.500090e-21,1.880557e-04,s'->u'W'* (100.00%),Schatten
+C_17,Schale 3,Schatten-Down (d'_17),Anti-d'_17,1/2,2.179911e-01,3.286715e-07,7.164747e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_17,Schale 3,Schatten-Up (u'_17),Anti-u'_17,1/2,1.089955e-01,3.286715e-07,3.582374e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_17,Schale 3,Schatten-Tau (tau'_17-),Anti-tau'_17+,1/2,2.988541e+01,3.286715e-07,9.822484e-06,1.768771e-13,3.721296e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_17,Schale 3,Schatten-Myon (mu'_17-),Anti-mu'_17+,1/2,1.776997e+00,3.286715e-07,5.840484e-07,1.278576e-19,5.148007e-06,mu'->e'nu'nu' (100.00%),Schatten
+C_17,Schale 3,Schatten-Elektron (e'_17-),Positron e'_17+,1/2,1.056609e-01,3.286715e-07,3.472772e-08,0.000000e+00,inf,stabil (100.00%),Schatten
+C_17,Schale 3,"Schatten-nu_3 (nu'_17,3)","Anti-nu'_17,3",1/2,5.024613e-11,3.286715e-07,1.651447e-17,0.000000e+00,inf,stabil (100.00%),Schatten
+C_17,Schale 3,"Schatten-nu_2 (nu'_17,2)","Anti-nu'_17,2",1/2,8.960859e-12,3.286715e-07,2.945179e-18,0.000000e+00,inf,stabil (100.00%),Schatten
+C_17,Schale 3,"Schatten-nu_1 (nu'_17,1)","Anti-nu'_17,1",1/2,2.438449e-12,3.286715e-07,8.014488e-19,0.000000e+00,inf,stabil (100.00%),Schatten
+C_17,Schale 3,"Schatten-Majorana (nu'_R,17,3)",selbstkonjugiert,1/2,9.570047e+10,3.286715e-07,3.145402e+04,7.359161e+00,8.944117e-26,nu'_R3->H'nu' (100.00%),Schatten
+C_17,Schale 3,"Schatten-Majorana (nu'_R,17,2)",selbstkonjugiert,1/2,7.725460e+10,3.286715e-07,2.539139e+04,2.939778e+00,2.238985e-25,nu'_R2->H'nu' (100.00%),Schatten
+C_17,Schale 3,"Schatten-Majorana (nu'_R,17,1)",selbstkonjugiert,1/2,4.389406e+09,3.286715e-07,1.442673e+03,2.128515e-03,3.092353e-22,nu'_R1->H'nu' (100.00%),Schatten
+C_17,Schale 3,Schatten-Higgs (H'_17),selbstkonjugiert,0,1.252470e+02,3.286715e-07,4.116513e-05,2.619578e-10,2.512664e-15,H'->W'W'* (100.00%),Schatten
+C_17,Schale 3,Schatten-Z^0 (Z'_17),selbstkonjugiert,1*,9.109028e+01,3.286715e-07,2.993878e-05,3.240898e-07,2.030955e-18,Z'->f'fbar' (100.00%),Schatten
+C_17,Schale 3,Schatten-W^+ (W'_17+),W'_17-,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'+->f'fbar' (100.00%),Schatten
+C_17,Schale 3,Schatten-W^- (W'_17-),W'_17+,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'-->f'fbar' (100.00%),Schatten
 C_17,Schale 3,"Schatten-Gluon (g'_17,1..8)",Oktett,1,0.000000e+00,3.286715e-07,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_17,Schale 3,"B-L-Mediator (V'_{B-L},17)",selbstkonjugiert,1*,7.020884e-01,3.286715e-07,2.307565e-07,1.235069e-13,5.329352e-12,V'_{B-L}->3 nu'nubar' (60.08%); V'_{B-L}->e'+e'- (39.92%),Schatten
 C_17,Schale 3,"Schatten-Torus-Modulus (Phi'_T,17)",selbstkonjugiert,0,1.264508e+17,3.286715e-07,4.156076e+10,9.581370e-09,6.869706e-17,Phi'_T->C_c (100.00%),Schatten
 C_18,Schale 3,Schatten-Top (t'_18),Anti-t'_18,1/2,1.746371e+02,3.286715e-07,5.739824e-05,2.283803e-06,2.882087e-19,t'->W'b' (100.00%),Schatten
-C_18,Schale 3,Schatten-Bottom (b'_18),Anti-b'_18,1/2,7.012087e+01,3.286715e-07,2.304673e-05,1.257801e-11,5.233038e-14,b'->c'W'* (100.00%),Schatten
-C_18,Schale 3,Schatten-Charm (c'_18),Anti-c'_18,1/2,2.144905e+01,3.286715e-07,7.049693e-06,3.368341e-14,1.954113e-11,c'->s'W'* (100.00%),Schatten
-C_18,Schale 3,Schatten-Strange (s'_18),Anti-s'_18,1/2,1.562610e+00,3.286715e-07,5.135854e-07,3.498869e-21,1.881213e-04,s'->u'W'* (100.00%),Schatten
-C_18,Schale 3,Schatten-Down (d'_18),Anti-d'_18,1/2,2.179932e-01,3.286715e-07,7.164817e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_18,Schale 3,Schatten-Up (u'_18),Anti-u'_18,1/2,1.089966e-01,3.286715e-07,3.582409e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_18,Schale 3,Schatten-Tau (tau'_18-),Anti-tau'_18+,1/2,2.988536e+01,3.286715e-07,9.822468e-06,1.768756e-13,3.721327e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_18,Schale 3,Schatten-Myon (mu'_18-),Anti-mu'_18+,1/2,1.776994e+00,3.286715e-07,5.840474e-07,1.278566e-19,5.148048e-06,mu'->e'nu'nu' (100.00%),Schatten
-C_18,Schale 3,Schatten-Elektron (e'_18-),Positron e'_18+,1/2,1.056607e-01,3.286715e-07,3.472767e-08,0.000000e+00,inf,stabil (100.00%),Schatten
-C_18,Schale 3,"Schatten-nu_3 (nu'_18,3)","Anti-nu'_18,3",1/2,5.024681e-11,3.286715e-07,1.651469e-17,0.000000e+00,inf,stabil (100.00%),Schatten
-C_18,Schale 3,"Schatten-nu_2 (nu'_18,2)","Anti-nu'_18,2",1/2,8.962573e-12,3.286715e-07,2.945743e-18,0.000000e+00,inf,stabil (100.00%),Schatten
-C_18,Schale 3,"Schatten-nu_1 (nu'_18,1)","Anti-nu'_18,1",1/2,2.451376e-12,3.286715e-07,8.056976e-19,0.000000e+00,inf,stabil (100.00%),Schatten
-C_18,Schale 3,"Schatten-Majorana (nu'_R,18,3)",selbstkonjugiert,1/2,9.569919e+10,3.286715e-07,3.145360e+04,7.369100e+00,8.932053e-26,nu'_R3->H'nu' (100.00%),Schatten
-C_18,Schale 3,"Schatten-Majorana (nu'_R,18,2)",selbstkonjugiert,1/2,7.723942e+10,3.286715e-07,2.538640e+04,2.922370e+00,2.252322e-25,nu'_R2->H'nu' (100.00%),Schatten
-C_18,Schale 3,"Schatten-Majorana (nu'_R,18,1)",selbstkonjugiert,1/2,4.384669e+09,3.286715e-07,1.441116e+03,2.126225e-03,3.095684e-22,nu'_R1->H'nu' (100.00%),Schatten
-C_18,Schale 3,Schatten-Higgs (H'_18),selbstkonjugiert,0,1.252867e+02,3.286715e-07,4.117819e-05,2.631263e-10,2.501505e-15,H'->W'W'* (100.00%),Schatten
-C_18,Schale 3,Schatten-Z^0 (Z'_18),selbstkonjugiert,1*,9.109043e+01,3.286715e-07,2.993883e-05,3.240915e-07,2.030945e-18,Z'->f'fbar' (100.00%),Schatten
-C_18,Schale 3,Schatten-W^+ (W'_18+),W'_18-,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'+->f'fbar' (100.00%),Schatten
-C_18,Schale 3,Schatten-W^- (W'_18-),W'_18+,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'-->f'fbar' (100.00%),Schatten
+C_18,Schale 3,Schatten-Bottom (b'_18),Anti-b'_18,1/2,7.009236e+01,3.286715e-07,2.303736e-05,1.255246e-11,5.243688e-14,b'->c'W'* (100.00%),Schatten
+C_18,Schale 3,Schatten-Charm (c'_18),Anti-c'_18,1/2,2.149782e+01,3.286715e-07,7.065721e-06,3.406806e-14,1.932050e-11,c'->s'W'* (100.00%),Schatten
+C_18,Schale 3,Schatten-Strange (s'_18),Anti-s'_18,1/2,1.562718e+00,3.286715e-07,5.136209e-07,3.500090e-21,1.880557e-04,s'->u'W'* (100.00%),Schatten
+C_18,Schale 3,Schatten-Down (d'_18),Anti-d'_18,1/2,2.179911e-01,3.286715e-07,7.164747e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_18,Schale 3,Schatten-Up (u'_18),Anti-u'_18,1/2,1.089955e-01,3.286715e-07,3.582374e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_18,Schale 3,Schatten-Tau (tau'_18-),Anti-tau'_18+,1/2,2.988541e+01,3.286715e-07,9.822484e-06,1.768771e-13,3.721296e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_18,Schale 3,Schatten-Myon (mu'_18-),Anti-mu'_18+,1/2,1.776997e+00,3.286715e-07,5.840484e-07,1.278576e-19,5.148007e-06,mu'->e'nu'nu' (100.00%),Schatten
+C_18,Schale 3,Schatten-Elektron (e'_18-),Positron e'_18+,1/2,1.056609e-01,3.286715e-07,3.472772e-08,0.000000e+00,inf,stabil (100.00%),Schatten
+C_18,Schale 3,"Schatten-nu_3 (nu'_18,3)","Anti-nu'_18,3",1/2,5.024613e-11,3.286715e-07,1.651447e-17,0.000000e+00,inf,stabil (100.00%),Schatten
+C_18,Schale 3,"Schatten-nu_2 (nu'_18,2)","Anti-nu'_18,2",1/2,8.960859e-12,3.286715e-07,2.945179e-18,0.000000e+00,inf,stabil (100.00%),Schatten
+C_18,Schale 3,"Schatten-nu_1 (nu'_18,1)","Anti-nu'_18,1",1/2,2.438449e-12,3.286715e-07,8.014488e-19,0.000000e+00,inf,stabil (100.00%),Schatten
+C_18,Schale 3,"Schatten-Majorana (nu'_R,18,3)",selbstkonjugiert,1/2,9.570047e+10,3.286715e-07,3.145402e+04,7.359161e+00,8.944117e-26,nu'_R3->H'nu' (100.00%),Schatten
+C_18,Schale 3,"Schatten-Majorana (nu'_R,18,2)",selbstkonjugiert,1/2,7.725460e+10,3.286715e-07,2.539139e+04,2.939778e+00,2.238985e-25,nu'_R2->H'nu' (100.00%),Schatten
+C_18,Schale 3,"Schatten-Majorana (nu'_R,18,1)",selbstkonjugiert,1/2,4.389406e+09,3.286715e-07,1.442673e+03,2.128515e-03,3.092353e-22,nu'_R1->H'nu' (100.00%),Schatten
+C_18,Schale 3,Schatten-Higgs (H'_18),selbstkonjugiert,0,1.252470e+02,3.286715e-07,4.116513e-05,2.619578e-10,2.512664e-15,H'->W'W'* (100.00%),Schatten
+C_18,Schale 3,Schatten-Z^0 (Z'_18),selbstkonjugiert,1*,9.109028e+01,3.286715e-07,2.993878e-05,3.240898e-07,2.030955e-18,Z'->f'fbar' (100.00%),Schatten
+C_18,Schale 3,Schatten-W^+ (W'_18+),W'_18-,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'+->f'fbar' (100.00%),Schatten
+C_18,Schale 3,Schatten-W^- (W'_18-),W'_18+,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'-->f'fbar' (100.00%),Schatten
 C_18,Schale 3,"Schatten-Gluon (g'_18,1..8)",Oktett,1,0.000000e+00,3.286715e-07,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_18,Schale 3,"B-L-Mediator (V'_{B-L},18)",selbstkonjugiert,1*,7.020884e-01,3.286715e-07,2.307565e-07,1.235069e-13,5.329352e-12,V'_{B-L}->3 nu'nubar' (60.08%); V'_{B-L}->e'+e'- (39.92%),Schatten
 C_18,Schale 3,"Schatten-Torus-Modulus (Phi'_T,18)",selbstkonjugiert,0,1.264508e+17,3.286715e-07,4.156076e+10,9.581370e-09,6.869706e-17,Phi'_T->C_c (100.00%),Schatten
 C_19,Schale 3,Schatten-Top (t'_19),Anti-t'_19,1/2,1.746371e+02,3.286715e-07,5.739824e-05,2.283803e-06,2.882087e-19,t'->W'b' (100.00%),Schatten
-C_19,Schale 3,Schatten-Bottom (b'_19),Anti-b'_19,1/2,7.012087e+01,3.286715e-07,2.304673e-05,1.257801e-11,5.233038e-14,b'->c'W'* (100.00%),Schatten
-C_19,Schale 3,Schatten-Charm (c'_19),Anti-c'_19,1/2,2.144905e+01,3.286715e-07,7.049693e-06,3.368341e-14,1.954113e-11,c'->s'W'* (100.00%),Schatten
-C_19,Schale 3,Schatten-Strange (s'_19),Anti-s'_19,1/2,1.562610e+00,3.286715e-07,5.135854e-07,3.498869e-21,1.881213e-04,s'->u'W'* (100.00%),Schatten
-C_19,Schale 3,Schatten-Down (d'_19),Anti-d'_19,1/2,2.179932e-01,3.286715e-07,7.164817e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_19,Schale 3,Schatten-Up (u'_19),Anti-u'_19,1/2,1.089966e-01,3.286715e-07,3.582409e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_19,Schale 3,Schatten-Tau (tau'_19-),Anti-tau'_19+,1/2,2.988536e+01,3.286715e-07,9.822468e-06,1.768756e-13,3.721327e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_19,Schale 3,Schatten-Myon (mu'_19-),Anti-mu'_19+,1/2,1.776994e+00,3.286715e-07,5.840474e-07,1.278566e-19,5.148048e-06,mu'->e'nu'nu' (100.00%),Schatten
-C_19,Schale 3,Schatten-Elektron (e'_19-),Positron e'_19+,1/2,1.056607e-01,3.286715e-07,3.472767e-08,0.000000e+00,inf,stabil (100.00%),Schatten
-C_19,Schale 3,"Schatten-nu_3 (nu'_19,3)","Anti-nu'_19,3",1/2,5.024681e-11,3.286715e-07,1.651469e-17,0.000000e+00,inf,stabil (100.00%),Schatten
-C_19,Schale 3,"Schatten-nu_2 (nu'_19,2)","Anti-nu'_19,2",1/2,8.962573e-12,3.286715e-07,2.945743e-18,0.000000e+00,inf,stabil (100.00%),Schatten
-C_19,Schale 3,"Schatten-nu_1 (nu'_19,1)","Anti-nu'_19,1",1/2,2.451376e-12,3.286715e-07,8.056976e-19,0.000000e+00,inf,stabil (100.00%),Schatten
-C_19,Schale 3,"Schatten-Majorana (nu'_R,19,3)",selbstkonjugiert,1/2,9.569919e+10,3.286715e-07,3.145360e+04,7.369100e+00,8.932053e-26,nu'_R3->H'nu' (100.00%),Schatten
-C_19,Schale 3,"Schatten-Majorana (nu'_R,19,2)",selbstkonjugiert,1/2,7.723942e+10,3.286715e-07,2.538640e+04,2.922370e+00,2.252322e-25,nu'_R2->H'nu' (100.00%),Schatten
-C_19,Schale 3,"Schatten-Majorana (nu'_R,19,1)",selbstkonjugiert,1/2,4.384669e+09,3.286715e-07,1.441116e+03,2.126225e-03,3.095684e-22,nu'_R1->H'nu' (100.00%),Schatten
-C_19,Schale 3,Schatten-Higgs (H'_19),selbstkonjugiert,0,1.252867e+02,3.286715e-07,4.117819e-05,2.631263e-10,2.501505e-15,H'->W'W'* (100.00%),Schatten
-C_19,Schale 3,Schatten-Z^0 (Z'_19),selbstkonjugiert,1*,9.109043e+01,3.286715e-07,2.993883e-05,3.240915e-07,2.030945e-18,Z'->f'fbar' (100.00%),Schatten
-C_19,Schale 3,Schatten-W^+ (W'_19+),W'_19-,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'+->f'fbar' (100.00%),Schatten
-C_19,Schale 3,Schatten-W^- (W'_19-),W'_19+,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'-->f'fbar' (100.00%),Schatten
+C_19,Schale 3,Schatten-Bottom (b'_19),Anti-b'_19,1/2,7.009236e+01,3.286715e-07,2.303736e-05,1.255246e-11,5.243688e-14,b'->c'W'* (100.00%),Schatten
+C_19,Schale 3,Schatten-Charm (c'_19),Anti-c'_19,1/2,2.149782e+01,3.286715e-07,7.065721e-06,3.406806e-14,1.932050e-11,c'->s'W'* (100.00%),Schatten
+C_19,Schale 3,Schatten-Strange (s'_19),Anti-s'_19,1/2,1.562718e+00,3.286715e-07,5.136209e-07,3.500090e-21,1.880557e-04,s'->u'W'* (100.00%),Schatten
+C_19,Schale 3,Schatten-Down (d'_19),Anti-d'_19,1/2,2.179911e-01,3.286715e-07,7.164747e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_19,Schale 3,Schatten-Up (u'_19),Anti-u'_19,1/2,1.089955e-01,3.286715e-07,3.582374e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_19,Schale 3,Schatten-Tau (tau'_19-),Anti-tau'_19+,1/2,2.988541e+01,3.286715e-07,9.822484e-06,1.768771e-13,3.721296e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_19,Schale 3,Schatten-Myon (mu'_19-),Anti-mu'_19+,1/2,1.776997e+00,3.286715e-07,5.840484e-07,1.278576e-19,5.148007e-06,mu'->e'nu'nu' (100.00%),Schatten
+C_19,Schale 3,Schatten-Elektron (e'_19-),Positron e'_19+,1/2,1.056609e-01,3.286715e-07,3.472772e-08,0.000000e+00,inf,stabil (100.00%),Schatten
+C_19,Schale 3,"Schatten-nu_3 (nu'_19,3)","Anti-nu'_19,3",1/2,5.024613e-11,3.286715e-07,1.651447e-17,0.000000e+00,inf,stabil (100.00%),Schatten
+C_19,Schale 3,"Schatten-nu_2 (nu'_19,2)","Anti-nu'_19,2",1/2,8.960859e-12,3.286715e-07,2.945179e-18,0.000000e+00,inf,stabil (100.00%),Schatten
+C_19,Schale 3,"Schatten-nu_1 (nu'_19,1)","Anti-nu'_19,1",1/2,2.438449e-12,3.286715e-07,8.014488e-19,0.000000e+00,inf,stabil (100.00%),Schatten
+C_19,Schale 3,"Schatten-Majorana (nu'_R,19,3)",selbstkonjugiert,1/2,9.570047e+10,3.286715e-07,3.145402e+04,7.359161e+00,8.944117e-26,nu'_R3->H'nu' (100.00%),Schatten
+C_19,Schale 3,"Schatten-Majorana (nu'_R,19,2)",selbstkonjugiert,1/2,7.725460e+10,3.286715e-07,2.539139e+04,2.939778e+00,2.238985e-25,nu'_R2->H'nu' (100.00%),Schatten
+C_19,Schale 3,"Schatten-Majorana (nu'_R,19,1)",selbstkonjugiert,1/2,4.389406e+09,3.286715e-07,1.442673e+03,2.128515e-03,3.092353e-22,nu'_R1->H'nu' (100.00%),Schatten
+C_19,Schale 3,Schatten-Higgs (H'_19),selbstkonjugiert,0,1.252470e+02,3.286715e-07,4.116513e-05,2.619578e-10,2.512664e-15,H'->W'W'* (100.00%),Schatten
+C_19,Schale 3,Schatten-Z^0 (Z'_19),selbstkonjugiert,1*,9.109028e+01,3.286715e-07,2.993878e-05,3.240898e-07,2.030955e-18,Z'->f'fbar' (100.00%),Schatten
+C_19,Schale 3,Schatten-W^+ (W'_19+),W'_19-,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'+->f'fbar' (100.00%),Schatten
+C_19,Schale 3,Schatten-W^- (W'_19-),W'_19+,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'-->f'fbar' (100.00%),Schatten
 C_19,Schale 3,"Schatten-Gluon (g'_19,1..8)",Oktett,1,0.000000e+00,3.286715e-07,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_19,Schale 3,"B-L-Mediator (V'_{B-L},19)",selbstkonjugiert,1*,7.020884e-01,3.286715e-07,2.307565e-07,1.235069e-13,5.329352e-12,V'_{B-L}->3 nu'nubar' (60.08%); V'_{B-L}->e'+e'- (39.92%),Schatten
 C_19,Schale 3,"Schatten-Torus-Modulus (Phi'_T,19)",selbstkonjugiert,0,1.264508e+17,3.286715e-07,4.156076e+10,9.581370e-09,6.869706e-17,Phi'_T->C_c (100.00%),Schatten
 C_20,Schale 3,Schatten-Top (t'_20),Anti-t'_20,1/2,1.746371e+02,3.286715e-07,5.739824e-05,2.283803e-06,2.882087e-19,t'->W'b' (100.00%),Schatten
-C_20,Schale 3,Schatten-Bottom (b'_20),Anti-b'_20,1/2,7.012087e+01,3.286715e-07,2.304673e-05,1.257801e-11,5.233038e-14,b'->c'W'* (100.00%),Schatten
-C_20,Schale 3,Schatten-Charm (c'_20),Anti-c'_20,1/2,2.144905e+01,3.286715e-07,7.049693e-06,3.368341e-14,1.954113e-11,c'->s'W'* (100.00%),Schatten
-C_20,Schale 3,Schatten-Strange (s'_20),Anti-s'_20,1/2,1.562610e+00,3.286715e-07,5.135854e-07,3.498869e-21,1.881213e-04,s'->u'W'* (100.00%),Schatten
-C_20,Schale 3,Schatten-Down (d'_20),Anti-d'_20,1/2,2.179932e-01,3.286715e-07,7.164817e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_20,Schale 3,Schatten-Up (u'_20),Anti-u'_20,1/2,1.089966e-01,3.286715e-07,3.582409e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_20,Schale 3,Schatten-Tau (tau'_20-),Anti-tau'_20+,1/2,2.988536e+01,3.286715e-07,9.822468e-06,1.768756e-13,3.721327e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_20,Schale 3,Schatten-Myon (mu'_20-),Anti-mu'_20+,1/2,1.776994e+00,3.286715e-07,5.840474e-07,1.278566e-19,5.148048e-06,mu'->e'nu'nu' (100.00%),Schatten
-C_20,Schale 3,Schatten-Elektron (e'_20-),Positron e'_20+,1/2,1.056607e-01,3.286715e-07,3.472767e-08,0.000000e+00,inf,stabil (100.00%),Schatten
-C_20,Schale 3,"Schatten-nu_3 (nu'_20,3)","Anti-nu'_20,3",1/2,5.024681e-11,3.286715e-07,1.651469e-17,0.000000e+00,inf,stabil (100.00%),Schatten
-C_20,Schale 3,"Schatten-nu_2 (nu'_20,2)","Anti-nu'_20,2",1/2,8.962573e-12,3.286715e-07,2.945743e-18,0.000000e+00,inf,stabil (100.00%),Schatten
-C_20,Schale 3,"Schatten-nu_1 (nu'_20,1)","Anti-nu'_20,1",1/2,2.451376e-12,3.286715e-07,8.056976e-19,0.000000e+00,inf,stabil (100.00%),Schatten
-C_20,Schale 3,"Schatten-Majorana (nu'_R,20,3)",selbstkonjugiert,1/2,9.569919e+10,3.286715e-07,3.145360e+04,7.369100e+00,8.932053e-26,nu'_R3->H'nu' (100.00%),Schatten
-C_20,Schale 3,"Schatten-Majorana (nu'_R,20,2)",selbstkonjugiert,1/2,7.723942e+10,3.286715e-07,2.538640e+04,2.922370e+00,2.252322e-25,nu'_R2->H'nu' (100.00%),Schatten
-C_20,Schale 3,"Schatten-Majorana (nu'_R,20,1)",selbstkonjugiert,1/2,4.384669e+09,3.286715e-07,1.441116e+03,2.126225e-03,3.095684e-22,nu'_R1->H'nu' (100.00%),Schatten
-C_20,Schale 3,Schatten-Higgs (H'_20),selbstkonjugiert,0,1.252867e+02,3.286715e-07,4.117819e-05,2.631263e-10,2.501505e-15,H'->W'W'* (100.00%),Schatten
-C_20,Schale 3,Schatten-Z^0 (Z'_20),selbstkonjugiert,1*,9.109043e+01,3.286715e-07,2.993883e-05,3.240915e-07,2.030945e-18,Z'->f'fbar' (100.00%),Schatten
-C_20,Schale 3,Schatten-W^+ (W'_20+),W'_20-,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'+->f'fbar' (100.00%),Schatten
-C_20,Schale 3,Schatten-W^- (W'_20-),W'_20+,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'-->f'fbar' (100.00%),Schatten
+C_20,Schale 3,Schatten-Bottom (b'_20),Anti-b'_20,1/2,7.009236e+01,3.286715e-07,2.303736e-05,1.255246e-11,5.243688e-14,b'->c'W'* (100.00%),Schatten
+C_20,Schale 3,Schatten-Charm (c'_20),Anti-c'_20,1/2,2.149782e+01,3.286715e-07,7.065721e-06,3.406806e-14,1.932050e-11,c'->s'W'* (100.00%),Schatten
+C_20,Schale 3,Schatten-Strange (s'_20),Anti-s'_20,1/2,1.562718e+00,3.286715e-07,5.136209e-07,3.500090e-21,1.880557e-04,s'->u'W'* (100.00%),Schatten
+C_20,Schale 3,Schatten-Down (d'_20),Anti-d'_20,1/2,2.179911e-01,3.286715e-07,7.164747e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_20,Schale 3,Schatten-Up (u'_20),Anti-u'_20,1/2,1.089955e-01,3.286715e-07,3.582374e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_20,Schale 3,Schatten-Tau (tau'_20-),Anti-tau'_20+,1/2,2.988541e+01,3.286715e-07,9.822484e-06,1.768771e-13,3.721296e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_20,Schale 3,Schatten-Myon (mu'_20-),Anti-mu'_20+,1/2,1.776997e+00,3.286715e-07,5.840484e-07,1.278576e-19,5.148007e-06,mu'->e'nu'nu' (100.00%),Schatten
+C_20,Schale 3,Schatten-Elektron (e'_20-),Positron e'_20+,1/2,1.056609e-01,3.286715e-07,3.472772e-08,0.000000e+00,inf,stabil (100.00%),Schatten
+C_20,Schale 3,"Schatten-nu_3 (nu'_20,3)","Anti-nu'_20,3",1/2,5.024613e-11,3.286715e-07,1.651447e-17,0.000000e+00,inf,stabil (100.00%),Schatten
+C_20,Schale 3,"Schatten-nu_2 (nu'_20,2)","Anti-nu'_20,2",1/2,8.960859e-12,3.286715e-07,2.945179e-18,0.000000e+00,inf,stabil (100.00%),Schatten
+C_20,Schale 3,"Schatten-nu_1 (nu'_20,1)","Anti-nu'_20,1",1/2,2.438449e-12,3.286715e-07,8.014488e-19,0.000000e+00,inf,stabil (100.00%),Schatten
+C_20,Schale 3,"Schatten-Majorana (nu'_R,20,3)",selbstkonjugiert,1/2,9.570047e+10,3.286715e-07,3.145402e+04,7.359161e+00,8.944117e-26,nu'_R3->H'nu' (100.00%),Schatten
+C_20,Schale 3,"Schatten-Majorana (nu'_R,20,2)",selbstkonjugiert,1/2,7.725460e+10,3.286715e-07,2.539139e+04,2.939778e+00,2.238985e-25,nu'_R2->H'nu' (100.00%),Schatten
+C_20,Schale 3,"Schatten-Majorana (nu'_R,20,1)",selbstkonjugiert,1/2,4.389406e+09,3.286715e-07,1.442673e+03,2.128515e-03,3.092353e-22,nu'_R1->H'nu' (100.00%),Schatten
+C_20,Schale 3,Schatten-Higgs (H'_20),selbstkonjugiert,0,1.252470e+02,3.286715e-07,4.116513e-05,2.619578e-10,2.512664e-15,H'->W'W'* (100.00%),Schatten
+C_20,Schale 3,Schatten-Z^0 (Z'_20),selbstkonjugiert,1*,9.109028e+01,3.286715e-07,2.993878e-05,3.240898e-07,2.030955e-18,Z'->f'fbar' (100.00%),Schatten
+C_20,Schale 3,Schatten-W^+ (W'_20+),W'_20-,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'+->f'fbar' (100.00%),Schatten
+C_20,Schale 3,Schatten-W^- (W'_20-),W'_20+,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'-->f'fbar' (100.00%),Schatten
 C_20,Schale 3,"Schatten-Gluon (g'_20,1..8)",Oktett,1,0.000000e+00,3.286715e-07,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_20,Schale 3,"B-L-Mediator (V'_{B-L},20)",selbstkonjugiert,1*,7.020884e-01,3.286715e-07,2.307565e-07,1.235069e-13,5.329352e-12,V'_{B-L}->3 nu'nubar' (60.08%); V'_{B-L}->e'+e'- (39.92%),Schatten
 C_20,Schale 3,"Schatten-Torus-Modulus (Phi'_T,20)",selbstkonjugiert,0,1.264508e+17,3.286715e-07,4.156076e+10,9.581370e-09,6.869706e-17,Phi'_T->C_c (100.00%),Schatten
 C_21,Schale 3,Schatten-Top (t'_21),Anti-t'_21,1/2,1.746371e+02,3.286715e-07,5.739824e-05,2.283803e-06,2.882087e-19,t'->W'b' (100.00%),Schatten
-C_21,Schale 3,Schatten-Bottom (b'_21),Anti-b'_21,1/2,7.012087e+01,3.286715e-07,2.304673e-05,1.257801e-11,5.233038e-14,b'->c'W'* (100.00%),Schatten
-C_21,Schale 3,Schatten-Charm (c'_21),Anti-c'_21,1/2,2.144905e+01,3.286715e-07,7.049693e-06,3.368341e-14,1.954113e-11,c'->s'W'* (100.00%),Schatten
-C_21,Schale 3,Schatten-Strange (s'_21),Anti-s'_21,1/2,1.562610e+00,3.286715e-07,5.135854e-07,3.498869e-21,1.881213e-04,s'->u'W'* (100.00%),Schatten
-C_21,Schale 3,Schatten-Down (d'_21),Anti-d'_21,1/2,2.179932e-01,3.286715e-07,7.164817e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_21,Schale 3,Schatten-Up (u'_21),Anti-u'_21,1/2,1.089966e-01,3.286715e-07,3.582409e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_21,Schale 3,Schatten-Tau (tau'_21-),Anti-tau'_21+,1/2,2.988536e+01,3.286715e-07,9.822468e-06,1.768756e-13,3.721327e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_21,Schale 3,Schatten-Myon (mu'_21-),Anti-mu'_21+,1/2,1.776994e+00,3.286715e-07,5.840474e-07,1.278566e-19,5.148048e-06,mu'->e'nu'nu' (100.00%),Schatten
-C_21,Schale 3,Schatten-Elektron (e'_21-),Positron e'_21+,1/2,1.056607e-01,3.286715e-07,3.472767e-08,0.000000e+00,inf,stabil (100.00%),Schatten
-C_21,Schale 3,"Schatten-nu_3 (nu'_21,3)","Anti-nu'_21,3",1/2,5.024681e-11,3.286715e-07,1.651469e-17,0.000000e+00,inf,stabil (100.00%),Schatten
-C_21,Schale 3,"Schatten-nu_2 (nu'_21,2)","Anti-nu'_21,2",1/2,8.962573e-12,3.286715e-07,2.945743e-18,0.000000e+00,inf,stabil (100.00%),Schatten
-C_21,Schale 3,"Schatten-nu_1 (nu'_21,1)","Anti-nu'_21,1",1/2,2.451376e-12,3.286715e-07,8.056976e-19,0.000000e+00,inf,stabil (100.00%),Schatten
-C_21,Schale 3,"Schatten-Majorana (nu'_R,21,3)",selbstkonjugiert,1/2,9.569919e+10,3.286715e-07,3.145360e+04,7.369100e+00,8.932053e-26,nu'_R3->H'nu' (100.00%),Schatten
-C_21,Schale 3,"Schatten-Majorana (nu'_R,21,2)",selbstkonjugiert,1/2,7.723942e+10,3.286715e-07,2.538640e+04,2.922370e+00,2.252322e-25,nu'_R2->H'nu' (100.00%),Schatten
-C_21,Schale 3,"Schatten-Majorana (nu'_R,21,1)",selbstkonjugiert,1/2,4.384669e+09,3.286715e-07,1.441116e+03,2.126225e-03,3.095684e-22,nu'_R1->H'nu' (100.00%),Schatten
-C_21,Schale 3,Schatten-Higgs (H'_21),selbstkonjugiert,0,1.252867e+02,3.286715e-07,4.117819e-05,2.631263e-10,2.501505e-15,H'->W'W'* (100.00%),Schatten
-C_21,Schale 3,Schatten-Z^0 (Z'_21),selbstkonjugiert,1*,9.109043e+01,3.286715e-07,2.993883e-05,3.240915e-07,2.030945e-18,Z'->f'fbar' (100.00%),Schatten
-C_21,Schale 3,Schatten-W^+ (W'_21+),W'_21-,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'+->f'fbar' (100.00%),Schatten
-C_21,Schale 3,Schatten-W^- (W'_21-),W'_21+,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'-->f'fbar' (100.00%),Schatten
+C_21,Schale 3,Schatten-Bottom (b'_21),Anti-b'_21,1/2,7.009236e+01,3.286715e-07,2.303736e-05,1.255246e-11,5.243688e-14,b'->c'W'* (100.00%),Schatten
+C_21,Schale 3,Schatten-Charm (c'_21),Anti-c'_21,1/2,2.149782e+01,3.286715e-07,7.065721e-06,3.406806e-14,1.932050e-11,c'->s'W'* (100.00%),Schatten
+C_21,Schale 3,Schatten-Strange (s'_21),Anti-s'_21,1/2,1.562718e+00,3.286715e-07,5.136209e-07,3.500090e-21,1.880557e-04,s'->u'W'* (100.00%),Schatten
+C_21,Schale 3,Schatten-Down (d'_21),Anti-d'_21,1/2,2.179911e-01,3.286715e-07,7.164747e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_21,Schale 3,Schatten-Up (u'_21),Anti-u'_21,1/2,1.089955e-01,3.286715e-07,3.582374e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_21,Schale 3,Schatten-Tau (tau'_21-),Anti-tau'_21+,1/2,2.988541e+01,3.286715e-07,9.822484e-06,1.768771e-13,3.721296e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_21,Schale 3,Schatten-Myon (mu'_21-),Anti-mu'_21+,1/2,1.776997e+00,3.286715e-07,5.840484e-07,1.278576e-19,5.148007e-06,mu'->e'nu'nu' (100.00%),Schatten
+C_21,Schale 3,Schatten-Elektron (e'_21-),Positron e'_21+,1/2,1.056609e-01,3.286715e-07,3.472772e-08,0.000000e+00,inf,stabil (100.00%),Schatten
+C_21,Schale 3,"Schatten-nu_3 (nu'_21,3)","Anti-nu'_21,3",1/2,5.024613e-11,3.286715e-07,1.651447e-17,0.000000e+00,inf,stabil (100.00%),Schatten
+C_21,Schale 3,"Schatten-nu_2 (nu'_21,2)","Anti-nu'_21,2",1/2,8.960859e-12,3.286715e-07,2.945179e-18,0.000000e+00,inf,stabil (100.00%),Schatten
+C_21,Schale 3,"Schatten-nu_1 (nu'_21,1)","Anti-nu'_21,1",1/2,2.438449e-12,3.286715e-07,8.014488e-19,0.000000e+00,inf,stabil (100.00%),Schatten
+C_21,Schale 3,"Schatten-Majorana (nu'_R,21,3)",selbstkonjugiert,1/2,9.570047e+10,3.286715e-07,3.145402e+04,7.359161e+00,8.944117e-26,nu'_R3->H'nu' (100.00%),Schatten
+C_21,Schale 3,"Schatten-Majorana (nu'_R,21,2)",selbstkonjugiert,1/2,7.725460e+10,3.286715e-07,2.539139e+04,2.939778e+00,2.238985e-25,nu'_R2->H'nu' (100.00%),Schatten
+C_21,Schale 3,"Schatten-Majorana (nu'_R,21,1)",selbstkonjugiert,1/2,4.389406e+09,3.286715e-07,1.442673e+03,2.128515e-03,3.092353e-22,nu'_R1->H'nu' (100.00%),Schatten
+C_21,Schale 3,Schatten-Higgs (H'_21),selbstkonjugiert,0,1.252470e+02,3.286715e-07,4.116513e-05,2.619578e-10,2.512664e-15,H'->W'W'* (100.00%),Schatten
+C_21,Schale 3,Schatten-Z^0 (Z'_21),selbstkonjugiert,1*,9.109028e+01,3.286715e-07,2.993878e-05,3.240898e-07,2.030955e-18,Z'->f'fbar' (100.00%),Schatten
+C_21,Schale 3,Schatten-W^+ (W'_21+),W'_21-,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'+->f'fbar' (100.00%),Schatten
+C_21,Schale 3,Schatten-W^- (W'_21-),W'_21+,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'-->f'fbar' (100.00%),Schatten
 C_21,Schale 3,"Schatten-Gluon (g'_21,1..8)",Oktett,1,0.000000e+00,3.286715e-07,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_21,Schale 3,"B-L-Mediator (V'_{B-L},21)",selbstkonjugiert,1*,7.020884e-01,3.286715e-07,2.307565e-07,1.235069e-13,5.329352e-12,V'_{B-L}->3 nu'nubar' (60.08%); V'_{B-L}->e'+e'- (39.92%),Schatten
 C_21,Schale 3,"Schatten-Torus-Modulus (Phi'_T,21)",selbstkonjugiert,0,1.264508e+17,3.286715e-07,4.156076e+10,9.581370e-09,6.869706e-17,Phi'_T->C_c (100.00%),Schatten
 C_22,Schale 3,Schatten-Top (t'_22),Anti-t'_22,1/2,1.746371e+02,3.286715e-07,5.739824e-05,2.283803e-06,2.882087e-19,t'->W'b' (100.00%),Schatten
-C_22,Schale 3,Schatten-Bottom (b'_22),Anti-b'_22,1/2,7.012087e+01,3.286715e-07,2.304673e-05,1.257801e-11,5.233038e-14,b'->c'W'* (100.00%),Schatten
-C_22,Schale 3,Schatten-Charm (c'_22),Anti-c'_22,1/2,2.144905e+01,3.286715e-07,7.049693e-06,3.368341e-14,1.954113e-11,c'->s'W'* (100.00%),Schatten
-C_22,Schale 3,Schatten-Strange (s'_22),Anti-s'_22,1/2,1.562610e+00,3.286715e-07,5.135854e-07,3.498869e-21,1.881213e-04,s'->u'W'* (100.00%),Schatten
-C_22,Schale 3,Schatten-Down (d'_22),Anti-d'_22,1/2,2.179932e-01,3.286715e-07,7.164817e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_22,Schale 3,Schatten-Up (u'_22),Anti-u'_22,1/2,1.089966e-01,3.286715e-07,3.582409e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_22,Schale 3,Schatten-Tau (tau'_22-),Anti-tau'_22+,1/2,2.988536e+01,3.286715e-07,9.822468e-06,1.768756e-13,3.721327e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_22,Schale 3,Schatten-Myon (mu'_22-),Anti-mu'_22+,1/2,1.776994e+00,3.286715e-07,5.840474e-07,1.278566e-19,5.148048e-06,mu'->e'nu'nu' (100.00%),Schatten
-C_22,Schale 3,Schatten-Elektron (e'_22-),Positron e'_22+,1/2,1.056607e-01,3.286715e-07,3.472767e-08,0.000000e+00,inf,stabil (100.00%),Schatten
-C_22,Schale 3,"Schatten-nu_3 (nu'_22,3)","Anti-nu'_22,3",1/2,5.024681e-11,3.286715e-07,1.651469e-17,0.000000e+00,inf,stabil (100.00%),Schatten
-C_22,Schale 3,"Schatten-nu_2 (nu'_22,2)","Anti-nu'_22,2",1/2,8.962573e-12,3.286715e-07,2.945743e-18,0.000000e+00,inf,stabil (100.00%),Schatten
-C_22,Schale 3,"Schatten-nu_1 (nu'_22,1)","Anti-nu'_22,1",1/2,2.451376e-12,3.286715e-07,8.056976e-19,0.000000e+00,inf,stabil (100.00%),Schatten
-C_22,Schale 3,"Schatten-Majorana (nu'_R,22,3)",selbstkonjugiert,1/2,9.569919e+10,3.286715e-07,3.145360e+04,7.369100e+00,8.932053e-26,nu'_R3->H'nu' (100.00%),Schatten
-C_22,Schale 3,"Schatten-Majorana (nu'_R,22,2)",selbstkonjugiert,1/2,7.723942e+10,3.286715e-07,2.538640e+04,2.922370e+00,2.252322e-25,nu'_R2->H'nu' (100.00%),Schatten
-C_22,Schale 3,"Schatten-Majorana (nu'_R,22,1)",selbstkonjugiert,1/2,4.384669e+09,3.286715e-07,1.441116e+03,2.126225e-03,3.095684e-22,nu'_R1->H'nu' (100.00%),Schatten
-C_22,Schale 3,Schatten-Higgs (H'_22),selbstkonjugiert,0,1.252867e+02,3.286715e-07,4.117819e-05,2.631263e-10,2.501505e-15,H'->W'W'* (100.00%),Schatten
-C_22,Schale 3,Schatten-Z^0 (Z'_22),selbstkonjugiert,1*,9.109043e+01,3.286715e-07,2.993883e-05,3.240915e-07,2.030945e-18,Z'->f'fbar' (100.00%),Schatten
-C_22,Schale 3,Schatten-W^+ (W'_22+),W'_22-,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'+->f'fbar' (100.00%),Schatten
-C_22,Schale 3,Schatten-W^- (W'_22-),W'_22+,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'-->f'fbar' (100.00%),Schatten
+C_22,Schale 3,Schatten-Bottom (b'_22),Anti-b'_22,1/2,7.009236e+01,3.286715e-07,2.303736e-05,1.255246e-11,5.243688e-14,b'->c'W'* (100.00%),Schatten
+C_22,Schale 3,Schatten-Charm (c'_22),Anti-c'_22,1/2,2.149782e+01,3.286715e-07,7.065721e-06,3.406806e-14,1.932050e-11,c'->s'W'* (100.00%),Schatten
+C_22,Schale 3,Schatten-Strange (s'_22),Anti-s'_22,1/2,1.562718e+00,3.286715e-07,5.136209e-07,3.500090e-21,1.880557e-04,s'->u'W'* (100.00%),Schatten
+C_22,Schale 3,Schatten-Down (d'_22),Anti-d'_22,1/2,2.179911e-01,3.286715e-07,7.164747e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_22,Schale 3,Schatten-Up (u'_22),Anti-u'_22,1/2,1.089955e-01,3.286715e-07,3.582374e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_22,Schale 3,Schatten-Tau (tau'_22-),Anti-tau'_22+,1/2,2.988541e+01,3.286715e-07,9.822484e-06,1.768771e-13,3.721296e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_22,Schale 3,Schatten-Myon (mu'_22-),Anti-mu'_22+,1/2,1.776997e+00,3.286715e-07,5.840484e-07,1.278576e-19,5.148007e-06,mu'->e'nu'nu' (100.00%),Schatten
+C_22,Schale 3,Schatten-Elektron (e'_22-),Positron e'_22+,1/2,1.056609e-01,3.286715e-07,3.472772e-08,0.000000e+00,inf,stabil (100.00%),Schatten
+C_22,Schale 3,"Schatten-nu_3 (nu'_22,3)","Anti-nu'_22,3",1/2,5.024613e-11,3.286715e-07,1.651447e-17,0.000000e+00,inf,stabil (100.00%),Schatten
+C_22,Schale 3,"Schatten-nu_2 (nu'_22,2)","Anti-nu'_22,2",1/2,8.960859e-12,3.286715e-07,2.945179e-18,0.000000e+00,inf,stabil (100.00%),Schatten
+C_22,Schale 3,"Schatten-nu_1 (nu'_22,1)","Anti-nu'_22,1",1/2,2.438449e-12,3.286715e-07,8.014488e-19,0.000000e+00,inf,stabil (100.00%),Schatten
+C_22,Schale 3,"Schatten-Majorana (nu'_R,22,3)",selbstkonjugiert,1/2,9.570047e+10,3.286715e-07,3.145402e+04,7.359161e+00,8.944117e-26,nu'_R3->H'nu' (100.00%),Schatten
+C_22,Schale 3,"Schatten-Majorana (nu'_R,22,2)",selbstkonjugiert,1/2,7.725460e+10,3.286715e-07,2.539139e+04,2.939778e+00,2.238985e-25,nu'_R2->H'nu' (100.00%),Schatten
+C_22,Schale 3,"Schatten-Majorana (nu'_R,22,1)",selbstkonjugiert,1/2,4.389406e+09,3.286715e-07,1.442673e+03,2.128515e-03,3.092353e-22,nu'_R1->H'nu' (100.00%),Schatten
+C_22,Schale 3,Schatten-Higgs (H'_22),selbstkonjugiert,0,1.252470e+02,3.286715e-07,4.116513e-05,2.619578e-10,2.512664e-15,H'->W'W'* (100.00%),Schatten
+C_22,Schale 3,Schatten-Z^0 (Z'_22),selbstkonjugiert,1*,9.109028e+01,3.286715e-07,2.993878e-05,3.240898e-07,2.030955e-18,Z'->f'fbar' (100.00%),Schatten
+C_22,Schale 3,Schatten-W^+ (W'_22+),W'_22-,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'+->f'fbar' (100.00%),Schatten
+C_22,Schale 3,Schatten-W^- (W'_22-),W'_22+,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'-->f'fbar' (100.00%),Schatten
 C_22,Schale 3,"Schatten-Gluon (g'_22,1..8)",Oktett,1,0.000000e+00,3.286715e-07,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_22,Schale 3,"B-L-Mediator (V'_{B-L},22)",selbstkonjugiert,1*,7.020884e-01,3.286715e-07,2.307565e-07,1.235069e-13,5.329352e-12,V'_{B-L}->3 nu'nubar' (60.08%); V'_{B-L}->e'+e'- (39.92%),Schatten
 C_22,Schale 3,"Schatten-Torus-Modulus (Phi'_T,22)",selbstkonjugiert,0,1.264508e+17,3.286715e-07,4.156076e+10,9.581370e-09,6.869706e-17,Phi'_T->C_c (100.00%),Schatten
 C_23,Schale 4,Schatten-Top (t'_23),Anti-t'_23,1/2,1.746371e+02,3.286715e-07,5.739824e-05,2.283803e-06,2.882087e-19,t'->W'b' (100.00%),Schatten
-C_23,Schale 4,Schatten-Bottom (b'_23),Anti-b'_23,1/2,7.012087e+01,3.286715e-07,2.304673e-05,1.257801e-11,5.233038e-14,b'->c'W'* (100.00%),Schatten
-C_23,Schale 4,Schatten-Charm (c'_23),Anti-c'_23,1/2,2.144905e+01,3.286715e-07,7.049693e-06,3.368341e-14,1.954113e-11,c'->s'W'* (100.00%),Schatten
-C_23,Schale 4,Schatten-Strange (s'_23),Anti-s'_23,1/2,1.562610e+00,3.286715e-07,5.135854e-07,3.498869e-21,1.881213e-04,s'->u'W'* (100.00%),Schatten
-C_23,Schale 4,Schatten-Down (d'_23),Anti-d'_23,1/2,2.179932e-01,3.286715e-07,7.164817e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_23,Schale 4,Schatten-Up (u'_23),Anti-u'_23,1/2,1.089966e-01,3.286715e-07,3.582409e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
-C_23,Schale 4,Schatten-Tau (tau'_23-),Anti-tau'_23+,1/2,2.988536e+01,3.286715e-07,9.822468e-06,1.768756e-13,3.721327e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
-C_23,Schale 4,Schatten-Myon (mu'_23-),Anti-mu'_23+,1/2,1.776994e+00,3.286715e-07,5.840474e-07,1.278566e-19,5.148048e-06,mu'->e'nu'nu' (100.00%),Schatten
-C_23,Schale 4,Schatten-Elektron (e'_23-),Positron e'_23+,1/2,1.056607e-01,3.286715e-07,3.472767e-08,0.000000e+00,inf,stabil (100.00%),Schatten
-C_23,Schale 4,"Schatten-nu_3 (nu'_23,3)","Anti-nu'_23,3",1/2,5.024681e-11,3.286715e-07,1.651469e-17,0.000000e+00,inf,stabil (100.00%),Schatten
-C_23,Schale 4,"Schatten-nu_2 (nu'_23,2)","Anti-nu'_23,2",1/2,8.962573e-12,3.286715e-07,2.945743e-18,0.000000e+00,inf,stabil (100.00%),Schatten
-C_23,Schale 4,"Schatten-nu_1 (nu'_23,1)","Anti-nu'_23,1",1/2,2.451376e-12,3.286715e-07,8.056976e-19,0.000000e+00,inf,stabil (100.00%),Schatten
-C_23,Schale 4,"Schatten-Majorana (nu'_R,23,3)",selbstkonjugiert,1/2,9.569919e+10,3.286715e-07,3.145360e+04,7.369100e+00,8.932053e-26,nu'_R3->H'nu' (100.00%),Schatten
-C_23,Schale 4,"Schatten-Majorana (nu'_R,23,2)",selbstkonjugiert,1/2,7.723942e+10,3.286715e-07,2.538640e+04,2.922370e+00,2.252322e-25,nu'_R2->H'nu' (100.00%),Schatten
-C_23,Schale 4,"Schatten-Majorana (nu'_R,23,1)",selbstkonjugiert,1/2,4.384669e+09,3.286715e-07,1.441116e+03,2.126225e-03,3.095684e-22,nu'_R1->H'nu' (100.00%),Schatten
-C_23,Schale 4,Schatten-Higgs (H'_23),selbstkonjugiert,0,1.252867e+02,3.286715e-07,4.117819e-05,2.631263e-10,2.501505e-15,H'->W'W'* (100.00%),Schatten
-C_23,Schale 4,Schatten-Z^0 (Z'_23),selbstkonjugiert,1*,9.109043e+01,3.286715e-07,2.993883e-05,3.240915e-07,2.030945e-18,Z'->f'fbar' (100.00%),Schatten
-C_23,Schale 4,Schatten-W^+ (W'_23+),W'_23-,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'+->f'fbar' (100.00%),Schatten
-C_23,Schale 4,Schatten-W^- (W'_23-),W'_23+,1*,8.030935e+01,3.286715e-07,2.639540e-05,2.220996e-07,2.963590e-18,W'-->f'fbar' (100.00%),Schatten
+C_23,Schale 4,Schatten-Bottom (b'_23),Anti-b'_23,1/2,7.009236e+01,3.286715e-07,2.303736e-05,1.255246e-11,5.243688e-14,b'->c'W'* (100.00%),Schatten
+C_23,Schale 4,Schatten-Charm (c'_23),Anti-c'_23,1/2,2.149782e+01,3.286715e-07,7.065721e-06,3.406806e-14,1.932050e-11,c'->s'W'* (100.00%),Schatten
+C_23,Schale 4,Schatten-Strange (s'_23),Anti-s'_23,1/2,1.562718e+00,3.286715e-07,5.136209e-07,3.500090e-21,1.880557e-04,s'->u'W'* (100.00%),Schatten
+C_23,Schale 4,Schatten-Down (d'_23),Anti-d'_23,1/2,2.179911e-01,3.286715e-07,7.164747e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_23,Schale 4,Schatten-Up (u'_23),Anti-u'_23,1/2,1.089955e-01,3.286715e-07,3.582374e-08,0.000000e+00,inf,stabil in n' (100.00%),Schatten
+C_23,Schale 4,Schatten-Tau (tau'_23-),Anti-tau'_23+,1/2,2.988541e+01,3.286715e-07,9.822484e-06,1.768771e-13,3.721296e-12,tau'->Hadr'/l' nu' (100.00%),Schatten
+C_23,Schale 4,Schatten-Myon (mu'_23-),Anti-mu'_23+,1/2,1.776997e+00,3.286715e-07,5.840484e-07,1.278576e-19,5.148007e-06,mu'->e'nu'nu' (100.00%),Schatten
+C_23,Schale 4,Schatten-Elektron (e'_23-),Positron e'_23+,1/2,1.056609e-01,3.286715e-07,3.472772e-08,0.000000e+00,inf,stabil (100.00%),Schatten
+C_23,Schale 4,"Schatten-nu_3 (nu'_23,3)","Anti-nu'_23,3",1/2,5.024613e-11,3.286715e-07,1.651447e-17,0.000000e+00,inf,stabil (100.00%),Schatten
+C_23,Schale 4,"Schatten-nu_2 (nu'_23,2)","Anti-nu'_23,2",1/2,8.960859e-12,3.286715e-07,2.945179e-18,0.000000e+00,inf,stabil (100.00%),Schatten
+C_23,Schale 4,"Schatten-nu_1 (nu'_23,1)","Anti-nu'_23,1",1/2,2.438449e-12,3.286715e-07,8.014488e-19,0.000000e+00,inf,stabil (100.00%),Schatten
+C_23,Schale 4,"Schatten-Majorana (nu'_R,23,3)",selbstkonjugiert,1/2,9.570047e+10,3.286715e-07,3.145402e+04,7.359161e+00,8.944117e-26,nu'_R3->H'nu' (100.00%),Schatten
+C_23,Schale 4,"Schatten-Majorana (nu'_R,23,2)",selbstkonjugiert,1/2,7.725460e+10,3.286715e-07,2.539139e+04,2.939778e+00,2.238985e-25,nu'_R2->H'nu' (100.00%),Schatten
+C_23,Schale 4,"Schatten-Majorana (nu'_R,23,1)",selbstkonjugiert,1/2,4.389406e+09,3.286715e-07,1.442673e+03,2.128515e-03,3.092353e-22,nu'_R1->H'nu' (100.00%),Schatten
+C_23,Schale 4,Schatten-Higgs (H'_23),selbstkonjugiert,0,1.252470e+02,3.286715e-07,4.116513e-05,2.619578e-10,2.512664e-15,H'->W'W'* (100.00%),Schatten
+C_23,Schale 4,Schatten-Z^0 (Z'_23),selbstkonjugiert,1*,9.109028e+01,3.286715e-07,2.993878e-05,3.240898e-07,2.030955e-18,Z'->f'fbar' (100.00%),Schatten
+C_23,Schale 4,Schatten-W^+ (W'_23+),W'_23-,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'+->f'fbar' (100.00%),Schatten
+C_23,Schale 4,Schatten-W^- (W'_23-),W'_23+,1*,8.030913e+01,3.286715e-07,2.639533e-05,2.220977e-07,2.963614e-18,W'-->f'fbar' (100.00%),Schatten
 C_23,Schale 4,"Schatten-Gluon (g'_23,1..8)",Oktett,1,0.000000e+00,3.286715e-07,0.000000e+00,0.000000e+00,inf,masselos (100.00%),Schatten
 C_23,Schale 4,"B-L-Mediator (V'_{B-L},23)",selbstkonjugiert,1*,1.000303e+00,3.286715e-07,3.287713e-07,3.575457e-13,1.840917e-12,V'_{B-L}->3 nu'nubar' (60.02%); V'_{B-L}->e'+e'- (39.98%),Schatten
 C_23,Schale 4,"Schatten-Torus-Modulus (Phi'_T,23)",selbstkonjugiert,0,1.264508e+17,3.286715e-07,4.156076e+10,9.581370e-09,6.869706e-17,Phi'_T->C_c (100.00%),Schatten
